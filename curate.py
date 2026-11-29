@@ -2785,8 +2785,9 @@ def curate_live(section):
     editorials = editorial_candidates() if section == "main" else []
     ntb = notthebee_pick(section) if section == "main" else []
     weird = weird_candidates() if section == "main" else []   # 'man bites dog' seasoning for main
+    espn = sports_news_candidates() if section == "sports" else []  # real games (ESPN+CBS+Yahoo+NBC)
     cands, seen = [], set()
-    for c in (trending[:40] + tops[:26] + ntb + weird[:16] + realclear[:18] + editorials[:24] + drudge[:28] + arcs[:45] + breaking[:45]):
+    for c in (trending[:40] + espn[:60] + tops[:26] + ntb + weird[:16] + realclear[:18] + editorials[:24] + drudge[:28] + arcs[:45] + breaking[:45]):
         if c["url"] in seen:
             continue
         seen.add(c["url"])
@@ -2806,7 +2807,7 @@ def curate_live(section):
         % (len(cands), len(tops), len(breaking), len(arcs), len(trending),
            len(trending) - _tr_nyt, _tr_nyt, len(realclear),
            (" drudge=%d editorials=%d notthebee=%d weird=%d" % (len(drudge), len(editorials), len(ntb), len(weird))
-            if section == "main" else "")))
+            if section == "main" else (" sportsnews=%d" % len(espn) if section == "sports" else ""))))
     print("  sources[%s]: %s" % (section, STATUS["_src_" + section]))
     # Coverage-driven narrative detection: cluster the live pool by subject and
     # score by distinct-outlet volume + freshness. Relabel emergent members (those
@@ -4113,6 +4114,116 @@ _SPORT_SEASON = {   # sport: (in-season months, camp/preseason months)
     "WNBA": (set(range(5, 11)), {4}),                # May-Oct - low national TV audience, never a hero
 }
 
+def _iso_ms(s):
+    """Parse an ISO-8601 timestamp (ESPN style) to Unix ms; now_ms() on failure."""
+    try:
+        return int(datetime.datetime.fromisoformat((s or "").replace("Z", "+00:00")).timestamp() * 1000)
+    except Exception:
+        return now_ms()
+
+# Season-aware ESPN news leagues - keyed by the _SPORT_POP/_SPORT_SEASON sport name so we only pull
+# leagues actually being played this month. Superset of ESPN_LEAGUES (adds college basketball).
+_ESPN_NEWS_LEAGUES = {
+    "football/nfl": "NFL", "football/college-football": "College football",
+    "basketball/nba": "NBA", "basketball/mens-college-basketball": "College basketball",
+    "baseball/mlb": "MLB", "hockey/nhl": "NHL", "soccer/usa.1": "MLS",
+}
+
+def espn_news_candidates(per_league=12, total=54):
+    """Real game/event stories straight from ESPN's per-league news API, for the leagues IN SEASON
+    or in camp right now. This GUARANTEES actual sporting events - above all NFL and COLLEGE FOOTBALL
+    in the fall - are in the sports candidate pool, instead of depending on Google's 'SPORTS' topic
+    (which skews to off-field drama and had been dropping college football entirely). Each story is
+    tagged with its sport as the arc. []-safe: a league that errors is simply skipped."""
+    m = datetime.date.today().month
+    out = []
+    for path, sport in _ESPN_NEWS_LEAGUES.items():
+        inseas, camp = _SPORT_SEASON.get(sport, (set(), set()))
+        if not (m in inseas or m in camp):
+            continue                               # offseason league - skip (no stale filler)
+        try:
+            obj = json.loads(_fetch_bytes(
+                "https://site.api.espn.com/apis/site/v2/sports/%s/news" % path,
+                timeout=15, ua=BROWSER_UA).decode("utf-8", "ignore") or "{}")
+        except Exception as e:
+            print("    espn news %s failed: %s" % (sport, str(e)[:60]))
+            continue
+        n = 0
+        for a in (obj.get("articles") or []):
+            if (a.get("type") or "").lower() in ("media", "gallery", "video"):
+                continue                           # skip photo galleries / video indexes
+            head = unescape((a.get("headline") or "").strip())
+            href = (((a.get("links") or {}).get("web") or {}).get("href") or "").strip()
+            if not head or not href.startswith("http"):
+                continue
+            out.append({"title": head, "url": href.split("?")[0], "source": "ESPN",
+                        "ts": _iso_ms(a.get("published") or ""), "arc": sport})
+            n += 1
+            if n >= per_league:
+                break
+        if len(out) >= total:
+            break
+    return out[:total]
+
+# Per-sport RSS feeds from the major sports sites BESIDES ESPN - so games coverage draws on several
+# popular outlets (CBS Sports, Yahoo Sports, NBC's ProFootballTalk), not one. All verified to parse
+# as clean RSS. Season-gated like the ESPN feed. NBC's non-NFL "Talk" blogs were discontinued and
+# their remaining per-league feeds don't return valid RSS, so NBC is represented by PFT (NFL) only.
+_SPORTS_RSS = {
+    "NFL": ["https://www.cbssports.com/rss/headlines/nfl/",
+            "https://sports.yahoo.com/nfl/rss.xml",
+            "https://profootballtalk.nbcsports.com/feed/"],
+    "College football": ["https://www.cbssports.com/rss/headlines/college-football/",
+            "https://sports.yahoo.com/college-football/rss.xml"],
+    "NBA": ["https://www.cbssports.com/rss/headlines/nba/",
+            "https://sports.yahoo.com/nba/rss.xml"],
+    "College basketball": ["https://www.cbssports.com/rss/headlines/college-basketball/",
+            "https://sports.yahoo.com/college-basketball/rss.xml"],
+    "MLB": ["https://www.cbssports.com/rss/headlines/mlb/",
+            "https://sports.yahoo.com/mlb/rss.xml"],
+    "NHL": ["https://www.cbssports.com/rss/headlines/nhl/",
+            "https://sports.yahoo.com/nhl/rss.xml"],
+    "MLS": ["https://www.cbssports.com/rss/headlines/soccer/",
+            "https://sports.yahoo.com/soccer/rss.xml"],
+}
+
+def sports_rss_candidates(per_source=8, total=80):
+    """Real game/event stories from CBS Sports, Yahoo Sports and NBC (ProFootballTalk), per league,
+    for the leagues IN SEASON or in camp now. Diversifies games sourcing beyond ESPN. Each feed is
+    fail-safe; a feed that errors is simply skipped. Tagged with its sport as the arc."""
+    m = datetime.date.today().month
+    out = []
+    for sport, feeds in _SPORTS_RSS.items():
+        inseas, camp = _SPORT_SEASON.get(sport, (set(), set()))
+        if not (m in inseas or m in camp):
+            continue
+        for u in feeds:
+            try:
+                got = _rss_items(ET.fromstring(_fetch_bytes(u, ua=BROWSER_UA, timeout=12)),
+                                 per_source, _outlet_name(u), sport)
+            except Exception as e:
+                print("    sports rss %s failed: %s" % (sport, str(e)[:55]))
+                got = []
+            for r in got:
+                r["arc"] = sport
+                out.append(r)
+            if len(out) >= total:
+                return out[:total]
+    return out[:total]
+
+def sports_news_candidates():
+    """Combined real-games pool for the sports page: ESPN's API plus CBS/Yahoo/NBC RSS, deduped by
+    URL. Guarantees actual sporting events - above all NFL and COLLEGE FOOTBALL in the fall - from
+    SEVERAL popular outlets, independent of Google's drama-skewed 'SPORTS' topic."""
+    out, seen = [], set()
+    for r in (espn_news_candidates() + sports_rss_candidates()):
+        k = _norm_url(r.get("url", ""))
+        if not k or k in seen:
+            continue
+        seen.add(k)
+        out.append(r)
+    return out
+
 def sports_emphasis():
     """Season-aware sports emphasis for the current month: in-season sports lead, camp/
     preseason sports next, offseason sports get only major news."""
@@ -4149,6 +4260,18 @@ def sports_emphasis():
             "ONLY for a genuine once-in-years global peak actively underway (a World Cup knockout/final, the "
             "Olympics) - never routine transfer or coaching news. Judge the lead by actual US AUDIENCE, not "
             "global buzz.\n"
+            "GAMES OVER DRAMA (hard rule): this is a SPORTS page about SPORT. Lead and fill it with actual "
+            "COMPETITION - games and their results, matchups and previews, rankings, playoff and title races, "
+            "standings, key performances, injuries with on-field stakes. OFF-FIELD DRAMA - locker-room feuds, "
+            "social-media spats, press-conference quotes, celebrity/relationship gossip, contract sniping, "
+            "coach-vs-player bickering, 'sources say' controversy - is NOT a lead and must stay a minor accent. "
+            "NEVER let drama displace real games: if there is a full college-football or NFL slate, the hero "
+            "and top stories are those GAMES, not a manufactured controversy. Specifically, do NOT let NFL "
+            "off-field drama crowd out COLLEGE FOOTBALL games that are actually being played - in the fall, "
+            "the week's marquee college matchups and results belong at the top alongside the NFL's, and a "
+            "Saturday slate of ranked college games outranks midweek NFL soap opera. A drama story earns a slot "
+            "only when it has genuine competitive consequence (a suspension that changes a playoff race); pure "
+            "gossip gets little or nothing.\n"
             "Lead the page with sports that are IN SEASON or in training camp; give OFFSEASON "
             "leagues only MAJOR news (big trades, signings, firings, injuries, retirements) and never "
             "fill the page with offseason speculation or mock drafts. Priority order for %s, highest "
