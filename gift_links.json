@@ -1,8 +1,4 @@
 {
-  "nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html": {
-    "url": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html?unlocked_article_code=1.PlE.GieR.RfRdXdIFO6_r&smid=url-share",
-    "ts": 1794768195838
-  },
   "nytimes.com/2026/11/13/world/americas/stephen-miller-mexico-immigration.html": {
     "url": "https://www.nytimes.com/2026/11/13/world/americas/stephen-miller-mexico-immigration.html?unlocked_article_code=1.QFE.Fzx2.uX0D1GYnmctP&smid=url-share",
     "ts": 1794831438043
@@ -18,5 +14,9 @@
   "nytimes.com/2026/11/22/business/procter-gamble-factory-automated.html": {
     "url": "https://www.nytimes.com/2026/11/22/business/procter-gamble-factory-automated.html?unlocked_article_code=1.SVE.0slY.hPxadPz_kWKr&smid=url-share",
     "ts": 1795522476018
+  },
+  "nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html": {
+    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html?unlocked_article_code=1.T1E.YGWa.f1uxhj5KjYEA&smid=url-share",
+    "ts": 1795979461590
   }
 }
