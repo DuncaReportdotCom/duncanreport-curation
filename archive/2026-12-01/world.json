@@ -1,0 +1,610 @@
+{
+  "lastUpdated": 1796128077176,
+  "heroSetDate": "2026-12-01",
+  "hero": {
+    "headline": "UN INVESTIGATION SAYS ISRAEL COMMITTED WAR CRIMES IN LEBANON CONFLICT WITH HEZBOLLAH",
+    "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+    "sublinks": [
+      {
+        "text": "AP: Investigators Cite Mass Civilian Deaths And Destruction Across South Lebanon",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcm1mZUEySS1UY1hfRUVBSWg2Q0dFdHprZWFqMERxVlZWMVV4N3YzUC1FSGpFZEg4YjBRUGJqR3U2S0MxVmVmM0hvMFRNTW1fOXQtcUdhTHhWMHJhNG1yLVZMVW9KVHRpTXdrLTJtalgyWFU1V0N6Q3FYSmVub3cwSWY1eVR4X1BPTDd5VE9BWnYxOTVtaDZFeDkxdmFpZw?oc=5"
+      },
+      {
+        "text": "Full OHCHR Report Details Allegations Of Murder And Forcible Transfer",
+        "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"
+      },
+      {
+        "text": "POLITICO: Finding Raises Pressure On Israel Amid Fragile Lebanon Ceasefire",
+        "url": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon/"
+      },
+      {
+        "text": "NPR: UN Says Evidence Threshold For 'Crimes Against Humanity' Was Met",
+        "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+      }
+    ],
+    "postedAt": 1796128077176,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "UKRAINE WAR: STRIKES, DEEP STRIKES AND DIPLOMACY",
+      "stories": [
+        {
+          "headline": "Ukraine's Deep Strikes Grow In Scale And Scope Across Russia And Beyond",
+          "url": "https://dengi.ua/en/society/9763789-ukraine-has-expanded-the-geography-of-its-attacks-why-the-kremlin-is-growing-more-concerned",
+          "timestamp": 1796126177000,
+          "postedAt": 1796128077176
+        },
+        {
+          "headline": "Russian Missile And Drone Strikes Kill Four In Kyiv",
+          "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+          "timestamp": 1796124715000,
+          "postedAt": 1796128077176
+        },
+        {
+          "headline": "Nine Countries, Including Ukraine, Sign Founding Charter For Canada-Led Defense Bank",
+          "url": "https://kyivindependent.com/founding-articles-for-canada-led-global-defense-bank-signed-by-9-countries-including-ukraine/",
+          "timestamp": 1796083582000,
+          "postedAt": 1796128077176
+        },
+        {
+          "headline": "Ukraine's Train Crews Keep Rails Running Under Constant Drone Threat",
+          "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks",
+          "timestamp": 1795977660000,
+          "postedAt": 1795980494555
+        },
+        {
+          "headline": "Zelensky Rejects US-Mediated Peace Plan He Says Makes Ukraine Pay",
+          "url": "https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks/",
+          "timestamp": 1795960860000,
+          "postedAt": 1795980494555
+        }
+      ]
+    },
+    {
+      "title": "CHINA'S DIPLOMATIC PUSH",
+      "stories": [
+        {
+          "headline": "Kim Jong Un Arrives In China On First State Visit",
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+          "timestamp": 1796125682000,
+          "postedAt": 1796128077176
+        },
+        {
+          "headline": "China Extends Visa-Free Entry Policy To 49 Countries",
+          "url": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191",
+          "timestamp": 1796114132000,
+          "postedAt": 1796128077176
+        },
+        {
+          "headline": "Polls Close In Tight Taipei Mayor Race As China Critic Leads",
+          "url": "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor",
+          "timestamp": 1795856762000,
+          "postedAt": 1795869019442
+        },
+        {
+          "headline": "Taiwan Counts Votes In Close Local Elections As China Watches",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
+          "timestamp": 1795853769000,
+          "postedAt": 1795869019442
+        }
+      ]
+    },
+    {
+      "title": "GERMANY: FORD ENDS COLOGNE CAR PRODUCTION",
+      "stories": [
+        {
+          "headline": "Ford To Stop Producing Cars In Germany, Citing Costs And Chinese Rivalry",
+          "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
+          "timestamp": 1796122951000,
+          "postedAt": 1796128077176
+        },
+        {
+          "headline": "Ford Says It Remains Committed To Germany Despite Ending Cologne Output In 2028",
+          "url": "http://www.afp.com/en/infos/ford-end-vehicle-production-cologne-niehl-june-2028-remains-committed-germany-and-competitive",
+          "timestamp": 1796121900000,
+          "postedAt": 1796128077176
+        }
+      ]
+    },
+    {
+      "title": "FRENCH ATHLETES' CHILE ARCHAEOLOGICAL SITE ROW",
+      "stories": [
+        {
+          "headline": "French Runners Await Fate After 'Giant Faux Pas' At Chilean Site",
+          "url": "https://www.rfi.fr/en/international/20261130-french-runners-await-fate-after-giant-faux-pas-at-chilean-archaeological-site",
+          "timestamp": 1796038785000,
+          "postedAt": 1796042130236
+        },
+        {
+          "headline": "Chile Arrests 14 French Athletes Over Alleged Site Desecration",
+          "url": "https://www.bbc.com/news/articles/cwe9kdjzex99o",
+          "timestamp": 1796020174000,
+          "postedAt": 1796042130236
+        }
+      ]
+    },
+    {
+      "title": "IRAN: BLOCKADE FALLOUT AND WAR TENSIONS",
+      "stories": [
+        {
+          "headline": "US Says It Repelled Drones From UK Base Amid Suspected Iran Operation",
+          "url": "https://www.breitbart.com/europe/2026/11/29/u-s-forces-repelled-drones-from-british-air-base-in-suspected-iranian-operation/",
+          "timestamp": 1795976993000,
+          "postedAt": 1795980494555
+        },
+        {
+          "headline": "SpaceX Calls WaPo Report Of Iran Using Starlink To Attack US Forces 'Patently False'",
+          "url": "https://www.timesofisrael.com/liveblog_entry/spacex-says-wapo-report-that-iran-used-starlink-to-attack-us-forces-is-patently-false/",
+          "timestamp": 1795974967000,
+          "postedAt": 1795980494555
+        },
+        {
+          "headline": "Iran's Currency Collapses To 3 Million Rials Per Dollar",
+          "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar",
+          "timestamp": 1795960334000,
+          "postedAt": 1795980494555
+        },
+        {
+          "headline": "Iran Repeatedly Targeting Same Ships To Deter Hormuz Traffic, Analysts Say",
+          "url": "https://sfg.media/en/a/iran-repeated-strikes-commercial-ships-strait-of-hormuz/",
+          "timestamp": 1795842041000,
+          "postedAt": 1795869019442
+        },
+        {
+          "headline": "ISW: Latest Iran Update Tracks Shifting Front Lines As War Grinds On",
+          "url": "https://understandingwar.org/research/middle-east/iran-update-november-27-2026/",
+          "timestamp": 1795841541000,
+          "postedAt": 1795869019442
+        }
+      ]
+    },
+    {
+      "title": "SWITZERLAND EASES ARMS EXPORT RULES",
+      "stories": [
+        {
+          "headline": "Swiss Voters Approve Easing Export Rules For Western Partners",
+          "url": "https://www.breitbart.com/europe/2026/11/29/swiss-voters-approve-easing-arms-export-rules-for-western-partners/",
+          "timestamp": 1795975149000,
+          "postedAt": 1795980494555
+        },
+        {
+          "headline": "Switzerland Votes To Ease Strict Arms Export Rules",
+          "url": "https://www.bbc.com/news/articles/cm93r0zgwnreo",
+          "timestamp": 1795961386000,
+          "postedAt": 1795980494555
+        }
+      ]
+    },
+    {
+      "title": "AFGHANISTAN SCHOOL BLAST",
+      "stories": [
+        {
+          "headline": "Afghan School Explosion Leaves Community In Mourning, Over 90 Injured",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
+          "timestamp": 1795864055000,
+          "postedAt": 1795869019442
+        },
+        {
+          "headline": "Officials Confirm Nearly 100 Hurt In Afghanistan School Explosion",
+          "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o",
+          "timestamp": 1795860877000,
+          "postedAt": 1795869019442
+        },
+        {
+          "headline": "Afghan School Blast Kills Seven Students, Injures Up To 99",
+          "url": "https://www.reuters.com/world/asia-pacific/explosion-reported-school-afghanistan-official-says-2026-11-28/",
+          "timestamp": 1795860772000,
+          "feature": true,
+          "postedAt": 1795869019442
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Le Pen And Meloni To Meet In Rome On EU's Future",
+        "url": "https://www.politico.eu/article/marine-le-pen-to-meet-giorgia-meloni-in-rome-to-discuss-eus-future/",
+        "timestamp": 1796124720000,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Stocks Rise As Traders Build On Tech Rebound",
+        "url": "https://www.afp.com/en/stocks-rise-traders-build-tech-rebound",
+        "timestamp": 1796126531000,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "When Does A Bad Job Become Modern Slavery?",
+        "url": "https://www.dw.com/en/when-does-a-bad-job-become-modern-slavery/video-80081435",
+        "timestamp": 1796124516000,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Canada: Quebec Can Keep Its Ban On Religious Symbols, Top Court Rules",
+        "url": "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants",
+        "timestamp": 1796123156000,
+        "feature": true,
+        "postedAt": 1796128077176,
+        "image": "/img/world-7.jpg"
+      },
+      {
+        "headline": "WEF Board Aims To Elect Christine Lagarde As Chair Friday",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWxKek5MMjlTd0Zwb0l2eEE5a0d3bGdPUWRmWkRhQTdZdUtRdHlpXy1zNDgwU0FwcU01SVJXOF9xMmZYd3RJcFhqbXd1akRWR3BSRU9SSTE3RnJTUnlTMkc5NXlJNjhWWWxHRThvV2sxTFppeDYxMDFTTFplY243Y1JNS3BGbWd5OTQtaklEUUgxRnlvUGVISi1ZYUdLaGhVZGtqZnpTNEM5LS1yZkNVdlpPNjBpeUQ0clpYX09JamFqUQ?oc=5",
+        "timestamp": 1796121718000,
+        "photo": true,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Israeli Settlers Attack Catholic Churches, Orthodox Monastery In West Bank",
+        "url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+        "timestamp": 1796108520000,
+        "photo": true,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Estonia To Shut Russia Border Over Alleged Sabotage Plot",
+        "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+        "timestamp": 1796009803000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Ebola Deaths In Congo Outbreak Soar Past 6,000",
+        "url": "https://www.breitbart.com/europe/2026/11/30/ebola-deaths-in-congos-runaway-outbreak-soar-to-6000-as-health-workers-attacked/",
+        "timestamp": 1796040696000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796042130236,
+        "image": "/img/world-1.jpg"
+      },
+      {
+        "headline": "Ugandan Activist Praise Aloikin Says Arrest Won't Silence Her",
+        "url": "https://www.dw.com/en/ugandan-activist-praise-aloikin-says-arrest-wont-silence-her/video-80054230",
+        "timestamp": 1796038356000,
+        "photo": true,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Rubio Tells Diplomats To Defend US Data Access Law",
+        "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/",
+        "timestamp": 1796037833000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Duterte Pleads Not Guilty At Start Of ICC Trial",
+        "url": "https://www.afp.com/en/duterte-pleads-not-guilty-start-blockbuster-icc-trial",
+        "timestamp": 1796037522000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Deutsche Bank: UK-EU Reset's Economic Boost May Be Half What Was Forecast",
+        "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+        "timestamp": 1795977360000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Jordan's Top Court Upholds Death Sentences For Deadly Church Attack",
+        "url": "https://www.reuters.com/world/middle-east/jordans-court-cassation-upholds-death-sentences-perpetrators-deadly-church-2026-11-29/",
+        "timestamp": 1795973961000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "China's Shenzhou-23 Craft With Pakistani Astronaut Heads Back To Earth",
+        "url": "https://www.reuters.com/science/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-2026-11-29/",
+        "timestamp": 1795969543000,
+        "photo": true,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Santiago Abascal Emerges As Spain's Far-Right Kingmaker",
+        "url": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/",
+        "timestamp": 1795862700000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "At Least Eight Migrants Die Off Spain's Canary Islands",
+        "url": "https://www.breitbart.com/europe/2026/11/28/at-least-eight-migrants-die-off-spains-canary-islands/",
+        "timestamp": 1795868063000,
+        "photo": true,
+        "postedAt": 1795869019442,
+        "image": "/img/world-5.jpg"
+      },
+      {
+        "headline": "Mongolian President Khurelsukh To Resign Amid Corruption Allegations",
+        "url": "https://www.dw.com/en/mongolian-president-khurelsukh-to-resign-amid-corruption-allegations/a-79964717?maca",
+        "timestamp": 1795858542000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Board Of Peace Warns Israeli PM It Will Quit Gaza Mandate",
+        "url": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/",
+        "timestamp": 1795854737000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Canada: Prosecutors Seek 25 Years For Man Who Sold Suicide Kits To 93 Victims",
+        "url": "https://apnews.com/article/canada-kenneth-law-suicide-lethal-substances-2b0e0f401017421016470a450366c749",
+        "timestamp": 1795853280000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Israeli Strike Kills Two Staff Outside Gaza Clinic, MSF Says",
+        "url": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
+        "timestamp": 1795862664000,
+        "feature": true,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Arsenal Survive VAR Storm To Draw With Manchester City",
+        "url": "https://www.afp.com/en/arsenal-survive-var-controversy-rescue-stormy-draw-man-city",
+        "timestamp": 1795979044000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Everton Battle Back To Draw With Liverpool In Merseyside Derby",
+        "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+        "timestamp": 1795977360000,
+        "postedAt": 1795980494555
+      }
+    ],
+    "center": [
+      {
+        "headline": "SPAIN'S SANCHEZ RESIGNS AS SOCIALIST LEADER AFTER ELECTION DEFEAT",
+        "url": "https://www.reuters.com/world/europe/spains-sanchez-quits-socialist-partys-leader-after-electoral-defeat-el-pais-2026-11-30/",
+        "timestamp": 1796042130236,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "UK: Wildfires Pose High Risk To Third Of England's Critical Infrastructure",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
+        "timestamp": 1796124420000,
+        "photo": true,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Trump Envoys To Give Classified Senate Briefing As New Ukraine Talks Loom",
+        "url": "https://www.reuters.com/world/us/trump-envoys-give-classified-us-senate-briefing-new-ukraine-talks-loom-2026-12-01/",
+        "timestamp": 1796123019000,
+        "feature": true,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "How Yemen's Houthis Are Besting The Better-Armed Saudi Coalition",
+        "url": "https://www.dw.com/en/how-yemens-houthis-are-besting-the-better-armed-saudi-coalition/svideo-80104360",
+        "timestamp": 1796122957000,
+        "photo": true,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Sarkozy Loses Appeal Against Conspiracy Conviction",
+        "url": "https://www.breitbart.com/europe/2026/12/01/former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction/",
+        "timestamp": 1796122674000,
+        "photo": true,
+        "postedAt": 1796128077176,
+        "image": "/img/world-0.jpg"
+      },
+      {
+        "headline": "Indian Home Minister Says Government Won't Influence Redrawing Of Constituencies",
+        "url": "https://www.straitstimes.com/asia/indian-home-minister-says-government-will-not-influence-redrawing-of-constituencies",
+        "timestamp": 1796121720000,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "SPANISH RIGHT-WING BLOC SET TO WIN MAJORITY AMID RECORD ELECTION TURNOUT",
+        "url": "https://www.dw.com/en/spain-elections-voters-come-out-in-historic-numbers-as-right-wing-bloc-eyes-victory/live-80088854",
+        "timestamp": 1795980494555,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "French MEP Rima Hassan Given Suspended Sentence For Glorifying Terrorism",
+        "url": "https://www.euronews.com/2026/11/30/french-mep-rima-hassan-handed-six-month-suspended-sentence-for-glorifying-terrorism",
+        "timestamp": 1796039412000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "French 'Patriotic Banquet' Trend Sparks Clashes And Controversy",
+        "url": "https://www.afp.com/en/french-patriotic-banquet-trend-sparks-clashes-controversy",
+        "timestamp": 1796036603000,
+        "photo": true,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Police Shoot Albanian MP With Rubber Bullet During Protest",
+        "url": "https://www.politico.eu/article/police-shoot-albanian-mp-kliti-hoti-with-rubber-bullet-during-anti-government-protest/",
+        "timestamp": 1795975860000,
+        "feature": true,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "South Sudanese Voice Alarm As Election Delayed Again To Next Year",
+        "url": "https://www.rfi.fr/ha/afrika/20261129-al-ummar-sudan-ta-kudu-sun-shiga-damuwa-bayan-sake-%C9%97age-za%C9%93e-zuwa-ba%C9%97i",
+        "timestamp": 1795975924000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Greece Faces 'Most Difficult' Migrant Influx As Hundreds Rescued Off Crete",
+        "url": "https://www.reuters.com/world/greece-faces-most-difficult-migrant-influx-1700-rescued-or-arrive-near-crete-2026-11-29/",
+        "timestamp": 1795974894000,
+        "photo": true,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Antonelli Wins Qatar Grand Prix As Debris Dashes Russell's Hopes",
+        "url": "https://www.straitstimes.com/sport/formula-one/antonelli-wins-in-qatar-as-debris-dashes-russells-hopes",
+        "timestamp": 1795974120000,
+        "photo": true,
+        "postedAt": 1795980494555,
+        "image": "/img/world-3.jpg"
+      },
+      {
+        "headline": "How Did COP31 Go So Wrong? Fossil Fuels And 'Hypocrisy' Take Center Stage",
+        "url": "https://www.theguardian.com/news/2026/nov/29/how-did-cop31-go-wrong-fossil-fuels-global-north-hypocrisy",
+        "timestamp": 1795966680000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Pakistan Sends Troops To Saudi Arabia Amid War With Houthis",
+        "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+        "timestamp": 1795953723000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Hong Kong Construction Sector Hit By Cyberattack Affecting 85% Of Workers",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers?module",
+        "timestamp": 1795862634000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Israeli Researcher Seeks Out Papua New Guinea Tribe's Jewish Roots",
+        "url": "https://www.timesofisrael.com/in-remote-papua-new-guinea-israeli-researcher-seeks-out-tribe-claiming-ancient-jewish-roots/",
+        "timestamp": 1795862488000,
+        "photo": true,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Israeli Officials Resisting Push To Curb Settler Violence, Report Says",
+        "url": "https://www.timesofisrael.com/katz-senior-idf-officers-said-resisting-proposed-steps-for-curbing-settler-violence/",
+        "timestamp": 1795861125000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Saudi Blockbuster '7 Dogs' Lands In China As Cultural Ties Grow",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3376012/saudi-blockbuster-7-dogs-lands-china-cultural-ties-grow",
+        "timestamp": 1795860014000,
+        "photo": true,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Eisenkot Calls Off Talks To Form Government With Netanyahu After Meeting",
+        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+        "timestamp": 1795978663000,
+        "postedAt": 1795980494555
+      }
+    ],
+    "right": [
+      {
+        "headline": "Prada And Versace Owner To Rebrand As 1913 Group",
+        "url": "https://www.reuters.com/business/retail-consumer/prada-owner-rebrand-1913-group-2026-12-01/",
+        "timestamp": 1796124551000,
+        "photo": true,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "EU Ministers Call For Global AI Safety Pact After Anthropic Warning",
+        "url": "https://www.politico.eu/article/eu-ministers-call-for-global-ai-safety-pact-after-new-anthropic-warning/",
+        "timestamp": 1796121660000,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Fewer Aircraft Carrier Extensions Could Mean More Airpower Options",
+        "url": "https://www.realcleardefense.com/us-navy/articles/fewer-aircraft-carrier-extensions-starts-with-more-airpower-options-2026-11-30",
+        "timestamp": 1796092552000,
+        "postedAt": 1796128077176
+      },
+      {
+        "headline": "Sarkozy Faces Return To Prison Over Alleged Gadhafi Deal",
+        "url": "https://www.breitbart.com/europe/2026/11/30/former-french-president-sarkozy-faces-return-to-prison-over-alleged-deal-with-dictator-gadhafi/",
+        "timestamp": 1796039485000,
+        "photo": true,
+        "postedAt": 1796042130236,
+        "image": "/img/world-2.jpg"
+      },
+      {
+        "headline": "EU Deploys Its Financial Firepower For Defence Spending",
+        "url": "https://www.france24.com/en/europe/20261130-defence-eu-deploys-its-financial-firepower",
+        "timestamp": 1796039220000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Belgian University Awards Degree To Jailed Erdogan Rival Imamoglu",
+        "url": "https://www.euronews.com/2026/11/30/belgian-university-says-awards-degree-to-jailed-erdogan-rival-ekrem-imamoglu",
+        "timestamp": 1796038346000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "Israel Approves Gaza Peace Force Deployment Under US Pressure",
+        "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+        "timestamp": 1796037422000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "7.4-Magnitude Earthquake Near Alaska Prompts Tsunami Alerts",
+        "url": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
+        "timestamp": 1796037045000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "EU Vows To Use 'Every Tool' To Stop Italy Interfering In Bank Mergers",
+        "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
+        "timestamp": 1796036279000,
+        "postedAt": 1796042130236
+      },
+      {
+        "headline": "ZELENSKY LIKENS TRUMP'S 'FRIEND' TIES TO PUTIN TO HITLER APPEASEMENT",
+        "url": "https://www.breitbart.com/europe/2026/11/28/trump-calling-putin-my-friend-is-like-cosying-up-to-hitler-says-zelensky/",
+        "timestamp": 1795869019442,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "France Slips Into Recession As Elections Loom, Raising Stakes For Economy",
+        "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom",
+        "timestamp": 1795963821000,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "WHO Warns Vaccine Shortage Is Reversing Progress Against Measles",
+        "url": "https://www.rfi.fr/ha/lafiya/20261129-%C6%99arancin-alluran-rigakafi-ya-mayar-da-hannun-agogo-baya-a-ya%C6%99i-da-%C6%99yanda-who",
+        "timestamp": 1795976564000,
+        "photo": true,
+        "postedAt": 1795980494555
+      },
+      {
+        "headline": "Russian Mediterranean Convoy Turns Back, Abandons Cryptographic Gear",
+        "url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
+        "timestamp": 1795956159000,
+        "photo": true,
+        "postedAt": 1795980494555,
+        "image": "/img/world-4.jpg"
+      },
+      {
+        "headline": "UK: Princess Catherine's Cancer Documentary 'Heal' - Key Takeaways",
+        "url": "https://www.daytondailynews.com/nation-world/princess-kate-takes-to-the-mountains-to-face-mortality-in-film-about-cancer-recovery/article_5ecd00c6-e817-57bf-868b-dac654875567.html",
+        "timestamp": 1795865160000,
+        "photo": true,
+        "postedAt": 1795869019442,
+        "image": "/img/world-6.jpg"
+      },
+      {
+        "headline": "UK: Woman 'Traumatised' By Sainsbury's Facial Recognition Shoplifting Error",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
+        "timestamp": 1795860120000,
+        "photo": true,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Dashcam Captures Boulder Smashing Into Car On China Mountain Road",
+        "url": "https://www.straitstimes.com/videos/6408477557112",
+        "timestamp": 1795856030000,
+        "photo": true,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Mexico: Formal Complaint Lodged Over US Cartel Tip Hotline",
+        "url": "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico",
+        "timestamp": 1795855154000,
+        "postedAt": 1795869019442
+      },
+      {
+        "headline": "Raphinha Hat-Trick Sends Barcelona Five Points Clear With Deportivo Rout",
+        "url": "https://www.straitstimes.com/sport/football/raphinha-hat-trick-sends-barcelona-five-points-clear-with-deportivo-rout",
+        "timestamp": 1795973820000,
+        "postedAt": 1795980494555
+      }
+    ]
+  }
+}

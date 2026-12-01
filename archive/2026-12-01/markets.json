@@ -1,0 +1,592 @@
+{
+  "lastUpdated": 1796128534383,
+  "heroSetDate": "2026-12-01",
+  "hero": {
+    "headline": "TRUMP ADMINISTRATION WEIGHING U.S. GOVERNMENT STAKE IN NVIDIA AMID HUANG SCRUTINY",
+    "url": "https://finance.yahoo.com/technology/articles/trump-serious-u-taking-potential-110648957.html",
+    "sublinks": [
+      {
+        "text": "Analysis: AI Boom's Fate May Hinge On What Huang Tells Lawmakers",
+        "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+      },
+      {
+        "text": "Huang Faces A Tightrope Walk Before Congress Amid Spy Scandal",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+      },
+      {
+        "text": "Rep. Khanna Denies Knowing Of Huang Allegations Before Selling Nvidia Stock",
+        "url": "https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/"
+      },
+      {
+        "text": "Nvidia Names New Compliance Chief Reporting Directly To Huang",
+        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+      }
+    ],
+    "postedAt": 1796128534383,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "NVIDIA'S GTC DC LAUNCHES AMID HUANG SCRUTINY",
+      "stories": [
+        {
+          "headline": "Nvidia Unveils Nemotron 4 Open AI Models At First GTC Since CEO Saga",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html",
+          "timestamp": 1796126067000,
+          "postedAt": 1796128534383
+        },
+        {
+          "headline": "Nvidia Launches Vera Rubin Space Computing Platform With SpaceX",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "timestamp": 1796120033000,
+          "postedAt": 1796128534383
+        },
+        {
+          "headline": "SpaceX Launches Northrop Grumman Cargo Ship To ISS With Holiday Supplies",
+          "url": "https://www.cbsnews.com/news/spacex-northrop-grumman-cargo-ship-international-space-station/",
+          "timestamp": 1795974120000,
+          "postedAt": 1795980989280
+        }
+      ]
+    },
+    {
+      "title": "ANTHROPIC'S ENCRYPTION WARNING",
+      "stories": [
+        {
+          "headline": "Anthropic Warns It Found A Way To Undo 'Extremely Complex Encryption'",
+          "url": "https://fortune.com/2026/12/01/anthropic-warns-it-has-found-a-way-to-undo-extremely-complex-encryption/",
+          "timestamp": 1796123520000,
+          "postedAt": 1796128534383
+        },
+        {
+          "headline": "Anthropic's Encryption Warning Sends 'Warning Shot' Through Cybersecurity World",
+          "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734",
+          "timestamp": 1796088720000,
+          "postedAt": 1796128534383
+        }
+      ]
+    },
+    {
+      "title": "MUSK CONSOLIDATES HIS AI EMPIRE",
+      "stories": [
+        {
+          "headline": "One Roof For Musk's Empire Could Mean A Bailout For Tesla Shareholders",
+          "url": "https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/",
+          "timestamp": 1796123340000,
+          "postedAt": 1796128534383
+        },
+        {
+          "headline": "Elon Musk Moves Closer To Consolidating His AI Business Empire",
+          "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
+          "timestamp": 1796122800000,
+          "postedAt": 1796128534383
+        }
+      ]
+    },
+    {
+      "title": "CYBER MONDAY SHOPPING SURGE",
+      "stories": [
+        {
+          "headline": "Early Data Shows Cyber Monday Spending Trends Positive",
+          "url": "https://community.triblive.com/news/4195457",
+          "timestamp": 1796041395000,
+          "postedAt": 1796042511479
+        },
+        {
+          "headline": "DHL US CEO Says Cyber Monday Volumes Stay Strong Despite Tariff Worries",
+          "url": "https://www.cnbc.com/video/2026/11/30/dhl-express-u-s-ceo-greg-hewitt-cyber-monday-volumes-stay-strong-despite-tariff-worries.html",
+          "timestamp": 1796040923000,
+          "postedAt": 1796042511479
+        },
+        {
+          "headline": "Walmart Cyber Monday Deals Cut Up To 60% On Vacuums, Coffee Makers",
+          "url": "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-save-up-to-60-on-vacuums-slow-cookers-headphones-coffee-makers-and-more-095143280.html",
+          "timestamp": 1796038084000,
+          "postedAt": 1796042511479
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "NVIDIA CEO JENSEN HUANG SET TO TESTIFY BEFORE CONGRESS THIS WEEK AMID CHINA SPY PROBE",
+        "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+        "timestamp": 1796042511479,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Oil Rises As Mideast Disruptions Counter Supply Glut Concerns",
+        "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
+        "timestamp": 1796121513000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "WEF Board Aims To Elect Christine Lagarde As Chair Friday",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWxKek5MMjlTd0Zwb0l2eEE5a0d3bGdPUWRmWkRhQTdZdUtRdHlpXy1zNDgwU0FwcU01SVJXOF9xMmZYd3RJcFhqbXd1akRWR3BSRU9SSTE3RnJTUnlTMkc5NXlJNjhWWWxHRThvV2sxTFppeDYxMDFTTFplY243Y1JNS3BGbWd5OTQtaklEUUgxRnlvUGVISi1ZYUdLaGhVZGtqZnpTNEM5LS1yZkNVdlpPNjBpeUQ0clpYX09JamFqUQ?oc=5",
+        "timestamp": 1796121718000,
+        "photo": true,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "42 Attorneys General Move To Stop Character.AI From Auctioning Minors' Chats",
+        "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/",
+        "timestamp": 1796121600000,
+        "photo": true,
+        "postedAt": 1796128534383,
+        "image": "/img/markets-1.jpg"
+      },
+      {
+        "headline": "Average Savings Account Interest Rate For November 2026",
+        "url": "https://www.bankrate.com/banking/savings/average-savings-interest-rates/",
+        "timestamp": 1796099551000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Iraq Considers Suspending OPEC Membership Amid Capacity Clash",
+        "url": "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html",
+        "timestamp": 1796041062000,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Bessent Vows US Will Keep Severing Iran's Financial Lifelines As Rial Plunges To Record Low",
+        "url": "https://www.foxbusiness.com/politics/bessent-vows-us-keep-severing-irans-financial-lifelines-rial-plunges-record-low",
+        "timestamp": 1796041380000,
+        "photo": true,
+        "postedAt": 1796042511479,
+        "image": "/img/markets-2.jpg"
+      },
+      {
+        "headline": "India's GDP Growth Beats Forecasts As Consumers Keep Spending",
+        "url": "https://www.reuters.com/world/india/indias-gdp-grows-79-july-september-2026-11-30/",
+        "timestamp": 1796038850000,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Gold Headed For Monthly Decline On Dollar, Rate Bets",
+        "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
+        "timestamp": 1796030760000,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Amazon Unveils AI-Powered Word Processor, Spreadsheet Apps To Challenge Microsoft",
+        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+        "timestamp": 1796025661000,
+        "photo": true,
+        "postedAt": 1796042511479,
+        "image": "/img/markets-4.jpg"
+      },
+      {
+        "headline": "Mathematicians Grapple With AI Systems Now Solving Their Proofs",
+        "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+        "timestamp": 1795977360000,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Black Friday Spending Rises Nearly 6%, Led By Tech Purchases",
+        "url": "https://www.upi.com/Top_News/US/2026/11/29/black-friday-spending/2231795985490/",
+        "timestamp": 1795973756000,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "China's Economic Downturn Becomes America's Problem",
+        "url": "https://www.msn.com/en-us/money/economy/ar-AA2isMpd",
+        "timestamp": 1795953242000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Regulators Close Indiana's United Fidelity Bank, Biggest Failure Since 2024",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+        "timestamp": 1795917799000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "RealClearMarkets: Building A Legacy Of Digital Asset Stewardship",
+        "url": "https://www.realclearmarkets.com/articles/2026/11/28/building_a_legacy_of_digital_asset_stewardship_1223823.html",
+        "timestamp": 1795807380000,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Small Business Saturday Puts Local Shops Front And Center",
+        "url": "https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center.amp",
+        "timestamp": 1795860000000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Ram Charan Warns CEOs Off China's Hit List: 'You're Next'",
+        "url": "https://fortune.com/2026/11/28/china-overcapacity-ceos-hit-list-industries-target/",
+        "timestamp": 1795865400000,
+        "photo": true,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Siemens Automation Chief Calls Silicon Valley's AI Jobs Story 'Toxic'",
+        "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
+        "timestamp": 1795860900000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Africa's Richest Man Takes Mega-Refinery Public In Blockbuster IPO",
+        "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+        "timestamp": 1795845601000,
+        "photo": true,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Americans Are More Exposed To The Stock Market Than Ever Before",
+        "url": "https://www.lsbr.uk/news/americans-are-more-exposed-to-the-stock-market-than-ever-before",
+        "timestamp": 1795831200000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Bitcoin Risks Dropping To $50K As Whales Capitulate, Analysts Warn",
+        "url": "https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-btc-risks-a-drop-to-50k-as-whales-capitulated-in-november-1647993",
+        "timestamp": 1795943408000,
+        "postedAt": 1795980989280
+      }
+    ],
+    "center": [
+      {
+        "headline": "FCC Chief Makes Bold SpaceX Prediction After Historic Approval",
+        "url": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
+        "timestamp": 1796113088000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Prada And Versace Owner To Rebrand As 1913 Group",
+        "url": "https://www.reuters.com/business/retail-consumer/prada-owner-rebrand-1913-group-2026-12-01/",
+        "timestamp": 1796124551000,
+        "photo": true,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Anthropic CEO Delays Model Training, Urges AI Guardrails",
+        "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+        "timestamp": 1796123402000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Euro Zone Inflation Eases From Three-Year High, But Rate Hike Still Looms",
+        "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+        "timestamp": 1796119689000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Some Democrats Embrace 'Trump Accounts' As Many Go Unclaimed",
+        "url": "https://www.cnn.com/2026/11/30/politics/democrats-trump-accounts-polis-newsom",
+        "timestamp": 1796085420000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "South Korea Jumps 6% As Asian Stocks Join Rally",
+        "url": "https://www.investing.com/news/stock-market-news/asian-stocks-extend-rebound-as-ai-recovery-korean-fund-plans-lift-sentiment-5054885",
+        "timestamp": 1796028803000,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Chemistry Raises $500 Million Second Fund To Back Physical AI, Robotics",
+        "url": "https://cryptobriefing.com/chemistry-500m-fund-physical-ai-robotics/",
+        "timestamp": 1796039580000,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "What Nvidia, OpenAI And A Resilient Consumer Mean For Markets This Week",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html",
+        "timestamp": 1795975126000,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "RealClearMarkets: Workplace-Dating Bans Don't Actually Help Workers",
+        "url": "https://www.realclearmarkets.com/articles/2026/11/28/who_is_helped_by_workplace-dating_restrictions_not_workers_1223762.html",
+        "timestamp": 1795847220000,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Iraq Pushes OPEC For Higher Oil Quota Ahead Of 2027 Talks",
+        "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-production-targets-steady-first-quarter-sources-say-2026-11-27/",
+        "timestamp": 1795797463000,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Bitcoin Falls Below $60,000 As Whales Buy Dip, ETF Outflows Mount",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-falls-below-60-062650457.html",
+        "timestamp": 1795847160000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Warren Buffett, 96, Speeds Up Giving Away His Billions",
+        "url": "https://finance.yahoo.com/small-business/articles/warren-buffett-96-giving-away-115900775.html",
+        "timestamp": 1795867140000,
+        "photo": true,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Iran War Has Companies Stockpiling Supplies Like The Pentagon",
+        "url": "https://fortune.com/2026/11/28/iran-war-companies-stockpile-just-in-case-inventory/",
+        "timestamp": 1795866420000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Activist Investor Pushes Defense Firm Chemring To Break Up",
+        "url": "https://www.cnbc.com/2026/11/28/defense-nato-activist-investor.html",
+        "timestamp": 1795845601000,
+        "photo": true,
+        "postedAt": 1795869443116,
+        "image": "/img/markets-6.jpg"
+      },
+      {
+        "headline": "Two American Airlines Jets Clip Wings At Reagan Airport",
+        "url": "https://www.cbsnews.com/news/american-airlines-jets-clip-wings-reagan-airport/",
+        "timestamp": 1795832544000,
+        "photo": true,
+        "postedAt": 1795869443116,
+        "image": "/img/markets-7.jpg"
+      },
+      {
+        "headline": "S&P Cuts France's Credit Outlook To Negative",
+        "url": "https://finance.yahoo.com/economy/policy/articles/p-cuts-frances-credit-outlook-224850240.html",
+        "timestamp": 1795815253000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "OPEC+ Fails To Make Progress On Key 2027 Production Decisions",
+        "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+        "timestamp": 1795973216000,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Wall Street Stages Comeback In Thanksgiving-Shortened Week",
+        "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
+        "timestamp": 1795831200000,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Wall Street Wrestles With Ghosts Of Two Decembers Past",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWpQTkpKMnpBUl9DOWd3NzZIX0ZJRW1sYmowSmF2Qzd2WlhqVV9lRU9Yd3pETDd6X2tXX2hnREt3ZGhnWXBWaTY4Q0lYdlNVdXE0bm1fOHBrRjFtc2RLOGpBV0E4YTE2elkyeklmN3VoTm5BYlduLWFLZlA3UHFrSVRuUlZtdzJLaFRfS1ZHT0Q0dWExSEVCX1Z0V0NMM3UwWkpfMi1aZVhubHFFZ2NVbF85MGFTTGl6SlROUDdFeWdScG5Ybk1JaDB3c2M3eWNwdmc?oc=5",
+        "timestamp": 1796122800000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "World Markets Mixed After Tech-Led Gains On Wall Street",
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+        "timestamp": 1796117700000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Musk Vows Free SpaceX Share For Every American Kid Annually",
+        "url": "https://fortune.com/2026/11/28/elon-musk-spacex-shares-trump-accounts-dilution/",
+        "timestamp": 1795864440000,
+        "postedAt": 1795869443116
+      }
+    ],
+    "right": [
+      {
+        "headline": "Trump Administration Warns US Businesses Of Heightened Risks In China",
+        "url": "https://www.foxbusiness.com/video/6409082875112",
+        "timestamp": 1796126536000,
+        "photo": true,
+        "postedAt": 1796128534383,
+        "image": "/img/markets-0.jpg"
+      },
+      {
+        "headline": "Ford To End 100-Year Car Production History In Germany",
+        "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
+        "timestamp": 1796122951000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Palantir Bears Are Winning In 2026, But One Analyst Isn't Buying It",
+        "url": "https://finance.yahoo.com/markets/stocks/article/palantir-bears-are-winning-in-2026-one-wall-street-analyst-isnt-buying-it-100620155.html",
+        "timestamp": 1796119580000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Canada: Government Detects Suspected AI-Assisted Cyberattack",
+        "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+        "timestamp": 1796106111000,
+        "postedAt": 1796128534383
+      },
+      {
+        "headline": "Micron Stock Rebounds, But A Rival Is Coming For The US Memory Market",
+        "url": "https://www.tradingview.com/news/gurufocus:12ccb9e34094b:0-micron-stock-faces-surprising-new-threat-from-huawei/",
+        "timestamp": 1796041080000,
+        "photo": true,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Spain: Conservatives Win Election As Far-Right's Rise Reverberates In Europe",
+        "url": "https://www.reuters.com/world/europe/spains-conservatives-win-election-far-right-surge-reverberates-across-europe-2026-11-30/",
+        "timestamp": 1796038748000,
+        "photo": true,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "Trump Allies Battle Over 'Extinction-Level Event' For US Hemp Industry",
+        "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+        "timestamp": 1796036401000,
+        "photo": true,
+        "postedAt": 1796042511479,
+        "image": "/img/markets-3.jpg"
+      },
+      {
+        "headline": "Why Beijing Is Starting To Worry About Sliding Stocks",
+        "url": "https://www.reuters.com/world/china/why-beijing-is-starting-worry-about-sliding-stocks-2026-11-30/",
+        "timestamp": 1796031754000,
+        "postedAt": 1796042511479
+      },
+      {
+        "headline": "RESTRICTED NVIDIA CHIPS FOUND AT CHINESE DATA CENTER LINKED TO ALICE HUANG",
+        "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
+        "timestamp": 1795869443116,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "What To Watch This Week: Jobs Report, Huang Testimony, Salesforce Earnings",
+        "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+        "timestamp": 1795978800000,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "NASA Opens Moon Reactor Bidding As Guggenheim Sees Upside In BWXT",
+        "url": "https://www.zerohedge.com/energy/nasa-opens-moon-reactor-bidding-guggenheim-sees-upside-bwxt",
+        "timestamp": 1795975800000,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Sweetgreen CEO: 'American Dream Is Alive And Well'",
+        "url": "https://www.foxbusiness.com/business-leaders/ceo-sunday-from-college-gamble-national-chain-sweetgreen-boss-says-american-dream-alive-well",
+        "timestamp": 1795953600000,
+        "photo": true,
+        "postedAt": 1795980989280,
+        "image": "/img/markets-5.jpg"
+      },
+      {
+        "headline": "Gas Prices Fall Nationally, But A Few States Brace For A Spike",
+        "url": "https://www.newsweek.com/us-gas-prices-are-falling-but-these-states-face-a-spike-12775780",
+        "timestamp": 1795887720000,
+        "photo": true,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "RealClearMarkets: Even California Voters Rejected Higher Taxes",
+        "url": "https://www.realclearmarkets.com/articles/2026/11/28/even_in_california_voters_rejected_higher_taxes_on_november_3rd_1223392.html",
+        "timestamp": 1795806600000,
+        "postedAt": 1795980989280
+      },
+      {
+        "headline": "Stocks Swing From $6 Trillion Washout To $3.5 Trillion Surge",
+        "url": "https://finance.yahoo.com/markets/article/stocks-snap-from-a-6-trillion-washout-to-a-3-trillion-surge-as-nvidia-micron-and-spacex-bounce-back-151218930.html",
+        "timestamp": 1795804342000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Lands' End CEO's 4:30 A.M. Starts And 14-Hour Workdays",
+        "url": "https://fortune.com/2026/11/28/lands-end-ceo-charlie-cole-career-climb-work-life-balance-effort-underrated-gen-z-advice/",
+        "timestamp": 1795863780000,
+        "photo": true,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Corporate Profits Hit 13.5% Of GDP, Raising Risk Concerns",
+        "url": "https://fortune.com/2026/11/28/corporate-profits-gdp-wall-street-bad-bet/",
+        "timestamp": 1795856400000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Saudi Arabia Shifts Vision 2030 Spending Amid Pressure",
+        "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+        "timestamp": 1795845601000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "OpenAI Countersues Apple Over Alleged Trade Secret Theft",
+        "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
+        "timestamp": 1795805809000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Expected Oil Glut Fails To Materialize Despite Forecasts",
+        "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
+        "timestamp": 1795799040000,
+        "postedAt": 1795869443116
+      },
+      {
+        "headline": "Global Markets Rally As Bruising Month Nears Its End",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/",
+        "timestamp": 1795784808000,
+        "postedAt": 1795980989280
+      }
+    ]
+  },
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,344.73",
+      "change": "+47.24",
+      "changePct": "+0.65%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Dow",
+      "value": "50,823.73",
+      "change": "+48.79",
+      "changePct": "+0.10%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,479.21",
+      "change": "+349.71",
+      "changePct": "+1.45%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "10-Yr",
+      "value": "4.92%",
+      "change": "-0.01",
+      "changePct": "-0.26%",
+      "up": false,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Gold",
+      "value": "$3,688.90",
+      "change": "+23.10",
+      "changePct": "+0.63%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Oil",
+      "value": "$83.88",
+      "change": "+1.48",
+      "changePct": "+1.80%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$61,136.28",
+      "change": "+1,594.27",
+      "changePct": "+2.68%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    }
+  ]
+}
