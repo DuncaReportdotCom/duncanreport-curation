@@ -1,19 +1,63 @@
 {
-  "lastUpdated": 1796127200808,
-  "heroSetDate": "2026-12-01",
+  "lastUpdated": 1796212195017,
+  "heroSetDate": "2026-12-02",
   "hero": {
-    "headline": "JUDGE HALTS FIRING SQUAD EXECUTION OF FORT HOOD SHOOTER NIDAL HASAN",
-    "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
+    "headline": "WARREN BUFFETT, THE 'ORACLE OF OMAHA,' DEAD",
+    "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0",
     "sublinks": [
       {
-        "text": "Daily Mail: Execution Had Been Set For Death By Firing Squad Before Stay",
-        "url": "https://www.dailymail.com/news/article-16332857"
+        "text": "Colleagues remember his unshakable optimism through market crashes",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-investing-titan-appealed-233357028.html"
+      },
+      {
+        "text": "Retrospective compares Buffett's 1950s Omaha start to his final years",
+        "url": "https://live.euronext.com/en/financial-news/then-and-now-warren-buffetts-america-1956"
       }
     ],
-    "postedAt": 1796127200808,
+    "postedAt": 1796212195017,
     "img": true
   },
   "groups": [
+    {
+      "title": "POWERFUL STORM SLAMS SOUTHERN CALIFORNIA",
+      "stories": [
+        {
+          "headline": "Surfers Ride Through Flooded Streets As Storm Batters Coast",
+          "url": "https://www.yahoo.com/news/weather-news/articles/surfers-ride-flooded-streets-powerful-080403206.html",
+          "timestamp": 1796211603112,
+          "postedAt": 1796212195017
+        },
+        {
+          "headline": "Mudslides Force New Evacuations As Storm Intensifies",
+          "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78",
+          "timestamp": 1796211603112,
+          "postedAt": 1796212195017
+        },
+        {
+          "headline": "Massive Storm Unleashes Mudslides And Widespread Flooding Across Southern California",
+          "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322",
+          "timestamp": 1796203257000,
+          "postedAt": 1796212195017
+        }
+      ]
+    },
+    {
+      "title": "FAA GROUND STOP: CAUSE REVEALED",
+      "stories": [
+        {
+          "headline": "FAA Says November Ground Stop Caused By Botched Router And Fiber-Line Installation",
+          "url": "https://apnews.com/f2aaaa3cde2fe6af57298ee59b9bd686",
+          "timestamp": 1796211603111,
+          "postedAt": 1796212195017
+        },
+        {
+          "headline": "FAA Chief Details Full Timeline Behind Ground Stop In Congressional Testimony",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXI1YVVscFk4YkxTMVhWbkVfZWRXOGdwT0RpM0J4VHZHdG83Y1E0X1Zkb29fVUU1cy1kYkFVRzFJMzhjcUhaMFJMSzNnNHNzS0doN3IyY1dmV0ZkV3F3MVRHQk9hemlsWFBmVHlsaElBQU1XcXgwQm9xV0FlN0F2RWg0a3RGZVJ5OTk2OENyblVoYTI3VUhNYU9JekFMRU1kSVl2V3pnbUVjQQ?oc=5",
+          "timestamp": 1796169937000,
+          "postedAt": 1796212195017
+        }
+      ]
+    },
     {
       "title": "NVIDIA CHIP-SMUGGLING SCANDAL REACHES CAPITOL HILL",
       "stories": [
@@ -45,18 +89,6 @@
           "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
           "timestamp": 1795873851000,
           "postedAt": 1795979458257
-        },
-        {
-          "headline": "U.S. Forces Strike Vessel Attempting To Run Blockade",
-          "url": "https://newscord.org/article/us-forces-disable-commercial-vessel-allegedly-trying-to-breach-us-blockade-of-ir--Story_20261128_26fb3db5_e2c2d8662ccd",
-          "timestamp": 1795867458335,
-          "postedAt": 1795868064279
-        },
-        {
-          "headline": "Iran Threatens Tech Giants With Retaliation, Report Says",
-          "url": "https://www.dailymail.com/news/article-16325373/",
-          "timestamp": 1795867458335,
-          "postedAt": 1795868064279
         }
       ]
     }
@@ -64,11 +96,64 @@
   "columns": {
     "left": [
       {
+        "headline": "Senate Democrats Move To Curb Iran War Funding As Oil Slips Past Blockade",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+        "timestamp": 1796193534000,
+        "postedAt": 1796212195017,
+        "image": "/img/main-7.jpg"
+      },
+      {
+        "headline": "China Tests New Space Weapon In Orbit",
+        "url": "http://yahoo.com/news/us/articles/exclusive-china-tested-space-weapon-160525962.html",
+        "timestamp": 1796211603112,
+        "photo": true,
+        "postedAt": 1796212195017,
+        "image": "/img/main-0.jpg"
+      },
+      {
+        "headline": "US Faces Likely Population Loss For First Time In Nation's History",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+        "timestamp": 1796205600000,
+        "feature": true,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Christa Pike's Attorneys Say Tennessee Will Move Her After Failed Execution",
+        "url": "https://apnews.com/article/christa-pike-tennessee-failed-execution-prison-isolation-23c24d4309ebe08f6dd3d9287d9893b4",
+        "timestamp": 1796173080000,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "House Passes Another Epstein Files Bill, Defying GOP Leaders",
+        "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/",
+        "timestamp": 1796166772000,
+        "feature": true,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Congress Lets America Build Again",
+        "url": "https://www.nationalreview.com/article/congress-lets-america-build-again",
+        "timestamp": 1796162400000,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Teen Arrested In Brooklyn Subway Attack On Commuter",
+        "url": "https://abc7ny.com/post/teen-arrested-brooklyn-subway-attack-jie-cai-liang/20106773/",
+        "timestamp": 1796155605000,
+        "photo": true,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Xerox Replacing Printer Labels After QR Codes Led To Adult Site",
+        "url": "https://www.upi.com/Odd_News/2026/12/01/xerox-qr-code-printers-service-adult-site/8941796150348/",
+        "timestamp": 1796150823000,
+        "postedAt": 1796212195017
+      },
+      {
         "headline": "Farewell to the Department of Education, a 50-Year Failure",
         "url": "https://www.nationalreview.com/article/farewell-to-the-department-of-education-a-50-year-failure",
         "timestamp": 1796076000000,
-        "postedAt": 1796127246305,
-        "image": "/img/main-7.jpg"
+        "postedAt": 1796127246305
       },
       {
         "headline": "[UK] DAILY MAIL",
@@ -80,8 +165,7 @@
         "headline": "Congress Faces Packed Year-End To-Do List",
         "url": "https://www.nbcnews.com/politics/politics-news/congress-year-end-list-politics-desk-rcna612064",
         "timestamp": 1796077961000,
-        "postedAt": 1796127200808,
-        "image": "/img/main-6.jpg"
+        "postedAt": 1796127200808
       },
       {
         "headline": "Fewer Customers, Fewer Jobs: The Economic Price Of Mass Deportations",
@@ -94,13 +178,6 @@
         "url": "https://www.nbcboston.com/news/local/taunton-ma-home-invasion-shooting/4055866/",
         "timestamp": 1796108823000,
         "photo": true,
-        "postedAt": 1796127200808
-      },
-      {
-        "headline": "FAA Contractor Blames Router 'Incompatibility' For Nationwide Ground Stop",
-        "url": "https://www.reuters.com/business/aerospace-defense/l3harris-blames-router-incompatibility-us-ground-stop-2026-12-01/",
-        "timestamp": 1796105400000,
-        "feature": true,
         "postedAt": 1796127200808
       },
       {
@@ -220,57 +297,6 @@
         "postedAt": 1795979458257
       },
       {
-        "headline": "Newly Released Docs Suggest CIA Did More Post-9/11 Waterboarding Than Disclosed",
-        "url": "https://www.theguardian.com/us-news/2026/nov/27/newly-released-documents-cia-waterboarding-9-11",
-        "timestamp": 1795867458336,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Trump Officials Plan Special Meeting To Speed Projects Before New Congress",
-        "url": "https://www.msn.com/en-us/news/other/ar-AA2inwN3",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "ICE Detainees Allege Rape, Forced Labor At Immigration Facility",
-        "url": "https://www.nbcnews.com/news/rcna611006",
-        "timestamp": 1795867458335,
-        "feature": true,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Bay Area Man Suspected Of Killing Wife, Shooting Stepdaughter On Thanksgiving",
-        "url": "https://www.sfchronicle.com/bayarea/article/oakley-shooting-wife-stepdaughter-22552558.php",
-        "timestamp": 1795836537000,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Postponed Macy's Parade Finally Marches, With LL Cool J And Gloria Gaynor",
-        "url": "https://apnews.com/article/macys-thanksgiving-day-parade-rescheduled-ba6b05f16873b2b8966de38d5be8444d",
-        "timestamp": 1795829280000,
-        "photo": true,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "The Unelected Government: How Bureaucracy Escapes Accountability",
-        "url": "https://www.realclearinvestigations.com/video/2026/11/28/the_unelected_government_with_ronald_j_pestritto_1223833.html",
-        "timestamp": 1795826820000,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Purse Found Belonging To Woman Swept From California Beach Three Weeks Ago",
-        "url": "https://www.theguardian.com/us-news/2026/nov/27/purse-found-woman-california-beach-wave",
-        "timestamp": 1795825740000,
-        "photo": true,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Zelenskyy Presses US To Pressure Putin, Questions Trump's 'Friend' Remark",
-        "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d",
-        "timestamp": 1795807980000,
-        "postedAt": 1795868064279
-      },
-      {
         "headline": "Van Hollen Explains To The Bulwark Why He Thinks Schumer's 'Gotta Go'",
         "url": "https://www.thebulwark.com/p/senator-chris-van-hollen-tells-the-bulwark-why-he-thinks-chuck-schumer-majority-leader-gotta-go",
         "timestamp": 1795997286000,
@@ -284,6 +310,51 @@
       }
     ],
     "center": [
+      {
+        "headline": "British court overturns conviction of Christian man who silently prayed outside abortion mill",
+        "url": "https://notthebee.com/article/british-court-overturns-conviction-of-christian-man-who-silently-prayed-outside-abortion-mill/",
+        "timestamp": 1796153252000,
+        "postedAt": 1796212236717
+      },
+      {
+        "headline": "JUDGE HALTS FIRING SQUAD EXECUTION OF FORT HOOD SHOOTER NIDAL HASAN",
+        "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
+        "timestamp": 1796127200808,
+        "postedAt": 1796127200808
+      },
+      {
+        "headline": "Justice Jackson Questions 'Inequity' Of Pilot Losing $95,000 Plane Over Six-Pack",
+        "url": "https://reason.com/2026/12/01/ketanji-brown-jackson-says-it-may-lead-to-inequity-if-a-pilot-doesnt-lose-his-95000-plane-over-a-6-pack/",
+        "timestamp": 1796163074000,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Canada: PM Says Government Data Compromised In AI-Enabled Hack",
+        "url": "https://www.reuters.com/legal/litigation/carney-says-hackers-breached-some-canadian-government-data-2026-12-01/",
+        "timestamp": 1796211603111,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "House Sends Energy Permitting Overhaul Bill To Trump's Desk",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOREZaUWFoNWNLRjJuRWtGWnEwd2pCVVNwMTBIMzVPTFZvaldCUzV6Mm91clJxbFlteTZkdlNKU3VERWloRUZfWUdsUGRwcURETmFmbjZMVmQxZkxqcVZEQmxSSlg1ZThoVzdoWHhJUWg1Z3JOQjVlU0NnX0w5SGxFRkdMUjJpVTg1RUFLQTFJU2hTY3RlY0N0cQ?oc=5",
+        "timestamp": 1796199237000,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Rep. Ayanna Pressley Hospitalized With 'Debilitating Head Pain'",
+        "url": "https://www.cbsnews.com/news/rep-ayanna-pressley-transported-to-hospital-debilitating-head-pain/",
+        "timestamp": 1796188697000,
+        "photo": true,
+        "postedAt": 1796212195017,
+        "image": "/img/main-1.jpg"
+      },
+      {
+        "headline": "Trump Receives Rug Bearing His Own Face As Gift From Azerbaijan",
+        "url": "https://www.politico.eu/article/ilham-aliyev-azerbaijan-donald-trump-face-rug/",
+        "timestamp": 1796184249000,
+        "photo": true,
+        "postedAt": 1796212195017
+      },
       {
         "headline": "Cambridge Dictionary's 2026 Word Signals Trouble For AI-Only Startups",
         "url": "https://www.inc.com/sneha-saigal/cambridge-dictionary-just-named-its-2026-word-of-the-year-and-its-bad-news-for-ai-only-startups/91443853",
@@ -327,7 +398,7 @@
         "timestamp": 1796061994000,
         "photo": true,
         "postedAt": 1796127200808,
-        "image": "/img/main-0.jpg"
+        "image": "/img/main-3.jpg"
       },
       {
         "headline": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures",
@@ -366,7 +437,7 @@
         "timestamp": 1796040509792,
         "photo": true,
         "postedAt": 1796041149530,
-        "image": "/img/main-2.jpg"
+        "image": "/img/main-5.jpg"
       },
       {
         "headline": "President's Ties To Nvidia Draw Questions And Criticism",
@@ -398,8 +469,7 @@
         "url": "https://www.yahoo.com/news/videos/drone-swarm-uk-details-emerge-012040238.html",
         "timestamp": 1795978871517,
         "photo": true,
-        "postedAt": 1795979458257,
-        "image": "/img/main-4.jpg"
+        "postedAt": 1795979458257
       },
       {
         "headline": "Six Trump Cabinet Members Face Scrutiny As Democrats Prepare To Take Control",
@@ -434,49 +504,6 @@
         "postedAt": 1795979458257
       },
       {
-        "headline": "Savvy Showmanship Helps Huang Always Come Out on Top",
-        "url": "https://www.livemint.com/global/the-savvy-showmanship-that-helps-jensen-huang-always-come-out-on-top-11795748449711.html",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868083650
-      },
-      {
-        "headline": "Sen. Markwayne Mullin Regrets Taking Job, Report Says",
-        "url": "https://nypost.com/2026/11/27/us-news/dhs-chief-markwayne-mullin-expresses-regret-on-leaving-senate-as-white-house-aides-sour-on-him-sources/",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Lutnick In Hot Seat As Senators Vow Crackdown On Chip Exports",
-        "url": "https://thehill.com/homenews/6243590",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Sen. Deb Fischer's Husband Died By Suicide, Her Office Says",
-        "url": "https://thehill.com/homenews/senate/6245545-deb-fischer-nebraska/",
-        "timestamp": 1795840569000,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Car Crash Into Gas Pump Sparks Fiery West Hollywood Blaze",
-        "url": "https://abc7.com/post/dramatic-fire-erupts-west-hollywood-gas-station-engulfs-pump-3-vehicles/20091938/",
-        "timestamp": 1795825529000,
-        "photo": true,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "French Man Flew To Omaha For 'Gruesome' Attack, Police Say",
-        "url": "https://www.newser.com/story/400735/police-say-french-man-flew-to-omaha-to-kill-woman.html",
-        "timestamp": 1795816800000,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Mexico: Government Blasts DEA Crime Tip Line As 'Foreign Interference'",
-        "url": "https://apnews.com/article/mexico-dea-us-tip-line-sheinbaum-cartel-sinaloa-5c00a0448b600fae2e4ae4e2f08f0425",
-        "timestamp": 1795814580000,
-        "postedAt": 1795868064279
-      },
-      {
         "headline": "Flooded Community Defies Evacuation Orders: 'Everybody Stayed'",
         "url": "https://www.sfgate.com/northcoast/article/flooded-town-defies-evacuation-22550341.php",
         "timestamp": 1795954231000,
@@ -490,6 +517,52 @@
       }
     ],
     "right": [
+      {
+        "headline": "Oregon to pay $580,000 for refusing to let woman adopt because of her Christian beliefs regarding gender identity",
+        "url": "https://notthebee.com/article/oregon-to-pay-580000-for-refusing-to-let-woman-adopt-because-of-her-christian-beliefs-regarding-gender-identity/",
+        "timestamp": 1796141741000,
+        "postedAt": 1796212236717
+      },
+      {
+        "headline": "'ORACLE OF OMAHA'",
+        "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=hp_onevizplusstories_pos_1",
+        "timestamp": 1796211603111,
+        "postedAt": 1796212236717
+      },
+      {
+        "headline": "Brazilian Court Upholds Passport Suspension For Flávio Bolsonaro",
+        "url": "https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/brazilian-court-upholds-suspension-of-flavio-bolsonaros-passports.shtml",
+        "timestamp": 1796163060000,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Violent Brawl Erupts At Costco Over Pokémon Cards",
+        "url": "https://www.dailymail.com/news/article-16336643/Violent-brawl-erupts-Costco-group-men-throw-kicks-punches-row-Pokemon-cards.html",
+        "timestamp": 1796211603112,
+        "photo": true,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Nvidia's Huang Admits Chips Were Diverted To China, Reversing Earlier Denials",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "timestamp": 1796184360000,
+        "postedAt": 1796212195017
+      },
+      {
+        "headline": "Annapolis Woman Arrested After Video Shows Confrontation With Utility Workers",
+        "url": "https://foxbaltimore.com/news/local/annapolis-woman-arrested-video-confrontation-utility-workers",
+        "timestamp": 1796180668000,
+        "photo": true,
+        "postedAt": 1796212195017,
+        "image": "/img/main-2.jpg"
+      },
+      {
+        "headline": "Ohio County Finds Hundreds Of Missing Ballots That Appear To Flip Election Result",
+        "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274",
+        "timestamp": 1796177340000,
+        "feature": true,
+        "postedAt": 1796212195017
+      },
       {
         "headline": "Bond Market Flashing New Warning on AI",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bond-markets-flash-warning-ai-210139511.html",
@@ -546,7 +619,7 @@
         "timestamp": 1796040509793,
         "photo": true,
         "postedAt": 1796041149530,
-        "image": "/img/main-1.jpg"
+        "image": "/img/main-4.jpg"
       },
       {
         "headline": "Democrats Won Texas. Can They Govern It?",
@@ -567,19 +640,13 @@
         "feature": true,
         "photo": true,
         "postedAt": 1796041149530,
-        "image": "/img/main-3.jpg"
+        "image": "/img/main-6.jpg"
       },
       {
         "headline": "Americans More Exposed to Stock Market Than Ever Before",
         "url": "https://www.lsbr.uk/news/americans-are-more-exposed-to-the-stock-market-than-ever-before",
         "timestamp": 1795978871517,
         "postedAt": 1795979483237
-      },
-      {
-        "headline": "HUNDREDS OF THOUSANDS WITHOUT POWER AS THANKSGIVING STORMS BATTER BOTH COASTS",
-        "url": "https://www.nbcnews.com/news/us-news/much-country-thanksgiving-featured-nasty-weather-rcna611521",
-        "timestamp": 1795868064279,
-        "postedAt": 1795868064279
       },
       {
         "headline": "Federal Regulators Shut $6 Billion Indiana Lender In Biggest Bank Failure In Years",
@@ -600,8 +667,7 @@
         "url": "https://notthebee.com/article/hundreds-lie-dead-as-pennsylvania-woman-crashes-car-into-cemetery/",
         "timestamp": 1795973166000,
         "photo": true,
-        "postedAt": 1795979458257,
-        "image": "/img/main-5.jpg"
+        "postedAt": 1795979458257
       },
       {
         "headline": "One Dead, Two Injured In Corona, Queens Shooting",
@@ -617,44 +683,6 @@
         "postedAt": 1795979458257
       },
       {
-        "headline": "Air Force Networks Hacked, Officials Confirm",
-        "url": "https://www.yahoo.com/news/us/articles/exclusive-hackers-breach-us-air-110252874.html",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Vance And Rubio Learn The Price Of Loyalty To Trump",
-        "url": "https://www.axios.com/2026/11/27/vance-rubio-trump-downside-2028",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "MAGA Backlash Erupts Over Judge Jeanine's Vacation Photo",
-        "url": "https://www.msn.com/en-us/entertainment/general/ar-AA2iolqa",
-        "timestamp": 1795867458335,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "SF Police Vehicle Crashes Into Same Mission Restaurant Hit Three Years Ago",
-        "url": "https://www.sfchronicle.com/sf/article/police-vehicle-crash-mission-22552711.php",
-        "timestamp": 1795853667000,
-        "photo": true,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Colorado Driver Blocks, Eggs Dozens Of Waymos In Bizarre Spree",
-        "url": "https://nypost.com/2026/11/27/us-news/colorado-driver-blocking-egging-waymos-in-bizarre-spree/",
-        "timestamp": 1795841220000,
-        "photo": true,
-        "postedAt": 1795868064279
-      },
-      {
-        "headline": "Maine Court Bars Mom From Taking Daughter To Church Over 'Harmful' Teachings",
-        "url": "https://notthebee.com/article/maine-court-bans-mom-from-taking-daughter-to-church-because-the-biblical-teachings-could-be-psychologically-harmful-to-the-girl/",
-        "timestamp": 1795796710000,
-        "postedAt": 1795868064279
-      },
-      {
         "headline": "ICE Deploys Flock Surveillance Cameras To Track Down Immigrants",
         "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
         "timestamp": 1795978871517,
@@ -664,12 +692,6 @@
         "headline": "Afghan Women In U.S. Fear Being Sent Back To Taliban Rule",
         "url": "https://www.cbsnews.com/news/afghan-women-us-deportation-threat-taliban/",
         "timestamp": 1795978871517,
-        "postedAt": 1795979458257
-      },
-      {
-        "headline": "Forecasters Warn Of Powerful New Storm Set To Inundate Southern California",
-        "url": "https://cwibc.co.id/en/atmospheric-river-southern-california-storm",
-        "timestamp": 1795966560000,
         "postedAt": 1795979458257
       },
       {
@@ -705,8 +727,8 @@
     ]
   },
   "balance": {
-    "left": 725,
-    "right": 716,
+    "left": 724,
+    "right": 717,
     "independent": 0,
     "days": 30,
     "total": 1441,
