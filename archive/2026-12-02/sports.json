@@ -1,35 +1,88 @@
 {
-  "lastUpdated": 1796127566023,
-  "heroSetDate": "2026-12-01",
+  "lastUpdated": 1796216172552,
+  "heroSetDate": "2026-12-02",
   "hero": {
-    "headline": "PANTHERS ROUT BUCCANEERS 38-20, TIGHTEN GRIP ON NFC SOUTH",
-    "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+    "headline": "COLLEGE FOOTBALL PLAYOFF FIELD SHAKEN: ALABAMA OUT, IOWA IN AFTER PENULTIMATE RANKINGS",
+    "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-week-14-2026/",
     "sublinks": [
       {
-        "text": "Monday Night Recap: Panthers Cruise To 38-20 Win",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20"
+        "text": "See The Full 12-Team Bracket After The Shake-Up",
+        "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-rankings-top-25-penultimate-reveal-2026/"
       },
       {
-        "text": "Hubbard: 'Monday Night Was Big For What We're Building'",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-monday-night-was-big-for-what-were-trying-to-build"
+        "text": "Alabama's Snub Puts Kalen DeBoer's Tenure At A Crossroads",
+        "url": "https://sports.yahoo.com/college-football/article/alabamas-college-football-playoff-failure-puts-kalen-deboers-post-saban-era-at-a-crossroads-014005031.html"
       },
       {
-        "text": "Mayfield: 'Field Was Horrible, Couldn't Get Footing'",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-the-field-was-horrible-i-wasnt-able-to-get-great-footing-on-monday-night"
+        "text": "Iowa Climbs Into The Top 10 For The First Time This Season",
+        "url": "https://247sports.com/college/iowa/article/iowa-football-inside-top-10-of-college-football-playoff-rankings-293724979/"
       },
       {
-        "text": "Mayfield Denies Knee Injury Explains Second-Half Struggles",
-        "url": "https://bleacherreport.com/articles/25539903-cut-s-t-out-baker-mayfield-denies-injury-impacted-struggles-bucs-loss-panthers"
-      },
-      {
-        "text": "Grades: Buccaneers Flunk NFC South Showdown",
-        "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/"
+        "text": "Who Else Is Still On The Playoff Bubble Entering Final Week",
+        "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking"
       }
     ],
-    "postedAt": 1796127566023,
+    "postedAt": 1796212547673,
     "img": true
   },
   "groups": [
+    {
+      "title": "NOTRE DAME FLIPS TOP LB RECRUIT FROM TEXAS A&M",
+      "stories": [
+        {
+          "headline": "Texas A&M Reshapes 2027 LB Room After Losing Henderson",
+          "url": "https://sports.yahoo.com/college-football/articles/projecting-texas-ms-2027-lb-104613372.html",
+          "timestamp": 1796208373000,
+          "postedAt": 1796212547673
+        },
+        {
+          "headline": "Notre Dame Flips No. 1 OLB Kaden Henderson From Texas A&M",
+          "url": "https://www.espn.com/college-football/story/_/id/50659150/notre-dame-flips-no-1-olb-kaden-henderson-texas-am",
+          "timestamp": 1796180671000,
+          "postedAt": 1796212547673
+        }
+      ]
+    },
+    {
+      "title": "MLB LOCKOUT HITS AS SALARY CAP FIGHT ESCALATES",
+      "stories": [
+        {
+          "headline": "Red Sox Trade Jarren Duran To Padres Hours Before Lockout",
+          "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
+          "timestamp": 1796196634000,
+          "postedAt": 1796212547673
+        },
+        {
+          "headline": "Lockout Risks 2027 Season Amid Salary Cap Fight",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+          "timestamp": 1796189372000,
+          "postedAt": 1796212547673
+        }
+      ]
+    },
+    {
+      "title": "COLORADO STATE FIRES JIM MORA",
+      "stories": [
+        {
+          "headline": "Mora Fired After 'Intimidating, Demeaning' Staff Treatment",
+          "url": "https://www.coloradoan.com/story/sports/csu/football/2026/12/01/csu-football-coach-jim-mora-fired/93038141007/",
+          "timestamp": 1796186880000,
+          "postedAt": 1796212547673
+        },
+        {
+          "headline": "Colorado State Fires Jim Mora For Cause",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-fires-jim-mora-for-cause",
+          "timestamp": 1796172500000,
+          "postedAt": 1796212547673
+        },
+        {
+          "headline": "Sources: CSU Puts Mora, AD Weber On Administrative Leave",
+          "url": "https://www.espn.com/college-football/story/_/id/50649195/sources-csu-places-mora-ad-weber-administrative-leave",
+          "timestamp": 1796102246000,
+          "postedAt": 1796127566023
+        }
+      ]
+    },
     {
       "title": "PHILLIES ADD GLEYBER TORRES IN OFFSEASON MOVE",
       "stories": [
@@ -66,23 +119,6 @@
           "headline": "Ngata Won Super Bowl XLVII With Baltimore",
           "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
           "timestamp": 1796094854000,
-          "postedAt": 1796127566023
-        }
-      ]
-    },
-    {
-      "title": "COLORADO STATE PLACES COACH JIM MORA ON LEAVE AMID PROBE",
-      "stories": [
-        {
-          "headline": "Sources: CSU Puts Mora, AD Weber On Administrative Leave",
-          "url": "https://www.espn.com/college-football/story/_/id/50649195/sources-csu-places-mora-ad-weber-administrative-leave",
-          "timestamp": 1796102246000,
-          "postedAt": 1796127566023
-        },
-        {
-          "headline": "Lawyer Says Mora Weighing Legal Action Against Colorado State",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state",
-          "timestamp": 1796099786000,
           "postedAt": 1796127566023
         }
       ]
@@ -126,33 +162,65 @@
           "postedAt": 1795979971545
         }
       ]
-    },
-    {
-      "title": "LAKERS IN FLUX AS DONCIC TRADE TALK SWIRLS",
-      "stories": [
-        {
-          "headline": "Doncic Caught In Testy Exchange With Fan After Loss To Spurs",
-          "url": "https://bleacherreport.com/articles/25538353-lakers-luka-doncic-involved-exchange-fan-trending-video-after-loss-spurs",
-          "timestamp": 1795844601000,
-          "postedAt": 1795868459168
-        },
-        {
-          "headline": "Lakers Crumble In Second Half, Fall To Spurs In Marquee Showdown",
-          "url": "https://www.silverscreenandroll.com/lakers-scores-results/129479/lakers-vs-spurs-recap-box-score-stats-final-luka-doncic-austin-reaves",
-          "timestamp": 1795842960000,
-          "postedAt": 1795868459168
-        },
-        {
-          "headline": "Lakers Eye Trade Market As Buyers While Clippers Look To Sell",
-          "url": "https://fansided.com/nba/nba-trade-rumors-lakers-are-buying-clippers-are-selling-and-one-backup-big-man-has-become-a-hot-name",
-          "timestamp": 1795821874000,
-          "postedAt": 1795868459168
-        }
-      ]
     }
   ],
   "columns": {
     "left": [
+      {
+        "headline": "Warren Sapp Arrested After Confrontation With Florida Officers, Bodycam Released",
+        "url": "https://www.cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police/",
+        "timestamp": 1796215489000,
+        "feature": true,
+        "postedAt": 1796216172552
+      },
+      {
+        "headline": "Inside Details Of Chesney's New UCLA Contract",
+        "url": "https://www.on3.com/sites/bruin-report-online/news/more-insider-tidbits-on-the-bob-chesneys-ucla-deal/",
+        "timestamp": 1796168662000,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Improved Defense Fuels Commanders' Playoff Surge",
+        "url": "https://www.espn.com/nfl/story/_/id/50657594/commanders-nfc-east-contenders-reasons-defense-daniels",
+        "timestamp": 1796210290000,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Titans' Cam Ward Responds To Breaking Ugly NFL Record",
+        "url": "https://sports.yahoo.com/nfl/articles/titans-cam-ward-perfect-answer-110757364.html",
+        "timestamp": 1796209677000,
+        "photo": true,
+        "postedAt": 1796212547673,
+        "image": "/img/sports-0.jpg"
+      },
+      {
+        "headline": "Gamecocks' Fan Loyalty Faces Test After Beamer Decision",
+        "url": "https://sports.yahoo.com/college-football/articles/cloninger-gamecocks-fans-legendary-loyalty-104600028.html",
+        "timestamp": 1796208360000,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Hall Of Famer Warren Sapp Jailed On Battery Charges",
+        "url": "https://cbs12.com/news/local/warren-sapp-arrested-after-alleged-battery-at-hcso-operations-center-in-ybor-city-tuesday-florida-news-florida-crime-nfl-news",
+        "timestamp": 1796194467000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796212547673,
+        "image": "/img/sports-3.jpg"
+      },
+      {
+        "headline": "Troy Polamalu's Son Flips Commitment From Stanford To USC",
+        "url": "https://www.espn.com/college-football/story/_/id/50660860/paisios-polamalu-son-troy-flips-stanford-usc",
+        "timestamp": 1796192210000,
+        "photo": true,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Pritzker Backs Legislation To Keep Bears In Chicago",
+        "url": "https://abc7chicago.com/post/bears-stadium-news-today-pritzker-backs-legislation-could-keep-nfl-team-chicago-veto-session-enters-final-days/20107939/",
+        "timestamp": 1796172599000,
+        "postedAt": 1796212547673
+      },
       {
         "headline": "49ERS SWEEP SEAHAWKS, SEIZE CONTROL OF NFC PLAYOFF PICTURE",
         "url": "https://www.usatoday.com/story/sports/nfl/2026/11/29/nfl-playoff-picture-week-12-nfc-afc-seeds-49ers-seahawks-panthers-bucs/93010401007/",
@@ -171,7 +239,7 @@
         "timestamp": 1796091831000,
         "photo": true,
         "postedAt": 1796127566023,
-        "image": "/img/sports-2.jpg"
+        "image": "/img/sports-6.jpg"
       },
       {
         "headline": "Who Could Replace Lupoi? Cal's Candidates And Roster Priorities",
@@ -192,12 +260,6 @@
         "timestamp": 1796029897000,
         "photo": true,
         "postedAt": 1796041470201
-      },
-      {
-        "headline": "RODGERS SAYS STEELERS BARRED HIM FROM FACILITY AFTER DEMOTION",
-        "url": "https://www.profootballrumors.com/2026/11/aaron-rodgers-steelers-barred-me-from-the-facility-after-demotion",
-        "timestamp": 1795868459168,
-        "postedAt": 1795868459168
       },
       {
         "headline": "Wizards Fire Coach, Citing Lack Of Effort And Accountability",
@@ -225,47 +287,6 @@
         "timestamp": 1795948200000,
         "feature": true,
         "postedAt": 1795979971545
-      },
-      {
-        "headline": "Can San Francisco Stay Hot? Experts Predict Seahawks-49ers Outcome",
-        "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-our-experts-face-off-on-bears-at-lions-chiefs-at-bills-and-more/",
-        "timestamp": 1795867203000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Cavaliers' Defensive Regression Should Worry Title Contenders",
-        "url": "https://www.si.com/nba/cavaliers/onsi/the-numbers-behind-cleveland-s-defensive-regression-should-concern-every-cavaliers-fan-01m8f8hwzex0",
-        "timestamp": 1795867201000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Mets Lose First Baseman Freddie Freeman To Dodgers",
-        "url": "https://sports.yahoo.com/mlb/articles/mets-lose-first-baseman-dodgers-113000458.html",
-        "timestamp": 1795865400000,
-        "photo": true,
-        "postedAt": 1795868459168,
-        "image": "/img/sports-7.jpg"
-      },
-      {
-        "headline": "Williams Reveals How It Breached F1's 2025 Cost Cap",
-        "url": "https://sports.yahoo.com/f1/articles/why-williams-breached-2025-f1-104010182.html",
-        "timestamp": 1795862410000,
-        "photo": true,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Joel Embiid Returns As Sixers Win NBA Cup Group With Blowout",
-        "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-pacers-lebron-james-joel-embiid-vj-edgecombe-tyrese-maxey-nba-cup-standings/",
-        "timestamp": 1795834734000,
-        "photo": true,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Chargers Turn To DJ Uiagalelei With Herbert In Concussion Protocol",
-        "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-        "timestamp": 1795821660000,
-        "photo": true,
-        "postedAt": 1795868459168
       },
       {
         "headline": "Kyle Whittingham Downplays Concerns Over His Future After Historic Michigan Loss",
@@ -300,6 +321,52 @@
     ],
     "center": [
       {
+        "headline": "MLB Lockout: Day One Brings No Talks And No Deal",
+        "url": "https://frontofficesports.com/newsletter/mlb-lockout-day-1/",
+        "timestamp": 1796214281000,
+        "postedAt": 1796216172552
+      },
+      {
+        "headline": "How The Aaron Rodgers-Mike McCarthy Reunion Imploded Again",
+        "url": "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
+        "timestamp": 1796213906000,
+        "postedAt": 1796216172552
+      },
+      {
+        "headline": "PANTHERS ROUT BUCCANEERS 38-20, TIGHTEN GRIP ON NFC SOUTH",
+        "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+        "timestamp": 1796127566023,
+        "postedAt": 1796127566023
+      },
+      {
+        "headline": "What Caleb Williams Was Yelling Before Bears' Comeback",
+        "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-sideline-outburst-yelling-105900648.html",
+        "timestamp": 1796209140000,
+        "photo": true,
+        "postedAt": 1796212547673,
+        "image": "/img/sports-1.jpg"
+      },
+      {
+        "headline": "Chuba Hubbard Steals Show In Panthers' Monday Night Win",
+        "url": "https://www.espn.com/espn/story/_/id/50660974/chuba-hubbard-steals-show-mnf-continues-phenomenal-run-carolina-panthers",
+        "timestamp": 1796194773000,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "USWNT Eliminated By Jamaica In CONCACAF W Semifinal",
+        "url": "https://bleacherreport.com/articles/25540318-uswnt-eliminated-jamaica-top-stats-highlights-reaction-concacaf-w-championship-semifinal",
+        "timestamp": 1796183179000,
+        "photo": true,
+        "postedAt": 1796212547673,
+        "image": "/img/sports-4.jpg"
+      },
+      {
+        "headline": "Sixers Pull Off Another Clutch Comeback Over Grizzlies",
+        "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-vs-grizzlies-lebron-james-joel-embiid-tyrese-maxey-vj-edgecombe-dominick-barlow-nba/",
+        "timestamp": 1796178229000,
+        "postedAt": 1796212547673
+      },
+      {
         "headline": "Victor Wembanyama's Case As NBA's Greatest Defensive Player Ever",
         "url": "https://www.espn.com/nba/story/_/id/50598680/victor-wembanyama-defense-best-ever-spurs",
         "timestamp": 1796126451000,
@@ -312,7 +379,7 @@
         "timestamp": 1796126402000,
         "photo": true,
         "postedAt": 1796127566023,
-        "image": "/img/sports-0.jpg"
+        "image": "/img/sports-5.jpg"
       },
       {
         "headline": "Reid Leads Memphis Against Jackson State After 21-Point Outing",
@@ -325,8 +392,7 @@
         "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-reached-out-after-wristband-incident-with-fan-who-wont-face-discipline-from-spurs-or-nba-after-shove-020334880.html",
         "timestamp": 1796097054000,
         "photo": true,
-        "postedAt": 1796127566023,
-        "image": "/img/sports-1.jpg"
+        "postedAt": 1796127566023
       },
       {
         "headline": "Seven Biggest Surprises Of The NBA Season So Far",
@@ -353,8 +419,7 @@
         "url": "https://www.cbssports.com/college-basketball/news/updated-rankings-louisville-players-era-16-top-25-and-1/",
         "timestamp": 1795971240000,
         "photo": true,
-        "postedAt": 1795979971545,
-        "image": "/img/sports-5.jpg"
+        "postedAt": 1795979971545
       },
       {
         "headline": "Ducks' Cutter Gauthier Ties NHL Record With 20th Goal Of The Month",
@@ -371,56 +436,6 @@
         "postedAt": 1795979971545
       },
       {
-        "headline": "College Football Playoff Top 12 Projection After Week 13",
-        "url": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
-        "timestamp": 1795929300000,
-        "postedAt": 1795979971545
-      },
-      {
-        "headline": "Jerry Jones Vows To 'Question Everything' After Eagles Loss",
-        "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-jerry-jones-everything-120000593.html",
-        "timestamp": 1795867200000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "UFC Saudi Arabia: Adesanya Faces Magomedov In Main Event",
-        "url": "https://sports.yahoo.com/mma/articles/live-ufc-saudi-arabia-adesanya-120000902.html",
-        "timestamp": 1795867200000,
-        "photo": true,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Hellebuyck Moves Closer To Closure With Start Against Jets",
-        "url": "https://sports.yahoo.com/general/videos/opinion-hellebuyck-moves-closer-closure-111711106.html",
-        "timestamp": 1795864631000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Bengals' Joe Burrow Pushing To Break NFL Passing Record",
-        "url": "https://sports.yahoo.com/nfl/articles/bengals-news-joe-burrow-pushing-111200584.html",
-        "timestamp": 1795864320000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Georgia Faces Georgia Tech In Rivalry Clash Today",
-        "url": "https://sports.yahoo.com/college-football/articles/where-watch-georgia-vs-georgia-100625901.html",
-        "timestamp": 1795860385000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Mark Pope's OT Blunders Doom Kentucky In Rock-Bottom Loss To Wichita State",
-        "url": "https://www.cbssports.com/college-basketball/news/mark-pope-overtime-coaching-blunders-kentucky-wichita-state/",
-        "timestamp": 1795845480000,
-        "photo": true,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Oddsmakers Set Lines For Georgia-Texas SEC Championship Showdown",
-        "url": "https://www.si.com/college/georgia/odds-released-for-georgia-football-s-showdown-with-texas-longhorns-in-sec-championship-game-01m8g8np48rw",
-        "timestamp": 1795867201000,
-        "postedAt": 1795868459168
-      },
-      {
         "headline": "Arizona Routs Rival Arizona State In Blowout Territorial Cup Win",
         "url": "https://arizonasports.com/ncaa/arizona-wildcats/uofa-football/territorial-cup-noah-fifita-blowout",
         "timestamp": 1795931434000,
@@ -433,13 +448,46 @@
         "postedAt": 1795979971545
       },
       {
-        "headline": "Raiders' Fernando Mendoza Notches First Win As Starter In Comeback",
-        "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-        "timestamp": 1796024523000,
-        "postedAt": 1796041470201
+        "headline": "Fernando Mendoza Turning Las Vegas Into A Raiders Town",
+        "url": "https://sports.yahoo.com/nfl/articles/hes-guy-fernando-mendoza-turning-113100798.html",
+        "timestamp": 1796211060000,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Saints' Kellen Moore Faces Pressure As Shough Goes Down",
+        "url": "https://www.espn.com/nfl/story/_/id/50657304/tyler-shough-heat-coach-kellen-moore-new-orleans-saints",
+        "timestamp": 1796169287000,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Rams Cite 'Pattern Of Unprofessional Conduct' In Firing",
+        "url": "https://www.cbssports.com/college-football/news/jim-mora-fired-colorado-state-football-coach/",
+        "timestamp": 1796179858000,
+        "postedAt": 1796212547673
       }
     ],
     "right": [
+      {
+        "headline": "Lionel Messi Named To MLS Best XI For Third Straight Year",
+        "url": "https://www.espn.com/soccer/story/_/id/50662265/lionel-messi-mls-best-xi-2026",
+        "timestamp": 1796208846000,
+        "photo": true,
+        "postedAt": 1796212547673
+      },
+      {
+        "headline": "Steph Curry Set To Scrimmage This Weekend In Injury Return",
+        "url": "https://sports.yahoo.com/nba/articles/steph-curry-scrimmage-friday-saturday-074356859.html",
+        "timestamp": 1796197436000,
+        "photo": true,
+        "postedAt": 1796212547673,
+        "image": "/img/sports-2.jpg"
+      },
+      {
+        "headline": "Kuminga Leads Shorthanded Timberwolves Past Trail Blazers",
+        "url": "http://www.espn.com/nba/recap",
+        "timestamp": 1796196212000,
+        "postedAt": 1796212547673
+      },
       {
         "headline": "Heisman Race: Jeremiah Smith Hard To Catch After Week 13",
         "url": "https://www.espn.com/college-football/story/_/id/50646496/heisman-race-week-13-jeremiah-smith",
@@ -473,7 +521,7 @@
         "timestamp": 1796040000000,
         "photo": true,
         "postedAt": 1796041470201,
-        "image": "/img/sports-3.jpg"
+        "image": "/img/sports-7.jpg"
       },
       {
         "headline": "Burrow Strengthens MVP Case Despite Subpar Day",
@@ -501,16 +549,14 @@
         "url": "https://sports.yahoo.com/soccer/articles/arsenal-survive-var-controversy-rescue-184558316.html",
         "timestamp": 1795977958000,
         "photo": true,
-        "postedAt": 1795979971545,
-        "image": "/img/sports-4.jpg"
+        "postedAt": 1795979971545
       },
       {
         "headline": "Henry Cejudo Calls Out Arman Tsarukyan After Quick Win At RAF 15",
         "url": "https://www.mmafighting.com/ufc/523865/henry-cejudo-calls-out-arman-tsarukyan-after-quick-technical-fall-victory-over-song-yadong-in-raf-15-main-event",
         "timestamp": 1795926840000,
         "photo": true,
-        "postedAt": 1795979971545,
-        "image": "/img/sports-6.jpg"
+        "postedAt": 1795979971545
       },
       {
         "headline": "Former NBA Star Chris Bosh's Texas Home Burns In Massive Fire",
@@ -518,39 +564,6 @@
         "timestamp": 1795896791000,
         "photo": true,
         "postedAt": 1795979971545
-      },
-      {
-        "headline": "WWE Survivor Series: WarGames Set For Saturday Night",
-        "url": "https://www.si.com/fannation/wrestling/wwe/wwe-survivor-series-wargames-2026-start-time-match-card-how-to-watch-live-stream",
-        "timestamp": 1795867224000,
-        "photo": true,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "The Good News For Chiefs After Thanksgiving Heartbreaker In Buffalo",
-        "url": "https://www.si.com/nfl/chiefs/onsi/the-good-news-about-the-chiefs-after-thanksgiving-heartbreaker-in-buffalo",
-        "timestamp": 1795867200000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "UNC Falls To West Virginia In Uninspiring Defeat",
-        "url": "https://www.si.com/college/unc/tar-heels-biggest-winners-and-losers-from-uninspiring-loss-to-west-virginia",
-        "timestamp": 1795863600000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Pastrnak Injury Deepens Bruins' Slump",
-        "url": "https://sports.yahoo.com/nhl/articles/david-pastrnak-injury-makes-bruins-100118691.html",
-        "timestamp": 1795860078000,
-        "postedAt": 1795868459168
-      },
-      {
-        "headline": "Columbus Crew Eliminate Messi's Inter Miami With Stoppage-Time Strike",
-        "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
-        "timestamp": 1795838100000,
-        "photo": true,
-        "feature": true,
-        "postedAt": 1795868459168
       },
       {
         "headline": "UCLA Routed By USC 45-10 In Regular-Season Finale",

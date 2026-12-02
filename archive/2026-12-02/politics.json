@@ -1,38 +1,85 @@
 {
-  "lastUpdated": 1796129141773,
-  "heroSetDate": "2026-12-01",
+  "lastUpdated": 1796217681962,
+  "heroSetDate": "2026-12-02",
   "hero": {
-    "headline": "SENATE DEMOCRATS SPLIT OVER SCHUMER VS. VAN HOLLEN FOR MAJORITY LEADER",
-    "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+    "headline": "SCHUMER LEADS SENATE PUSH TO CURB IRAN WAR FUNDING AS CONFLICT ENTERS NINTH MONTH",
+    "url": "https://www.politico.com/news/2026/12/02/chuck-schumer-iran-war-funding-01188178",
     "sublinks": [
       {
-        "text": "Van Hollen Could Boost His 2028 Profile Even In A Losing Bid",
-        "url": "https://www.politico.com/newsletters/playbook/2026/12/01/what-van-hollen-wins-even-if-he-loses-01185988"
+        "text": "Oil Continues Flowing Past US Naval Blockade Despite Sanctions Push",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
       },
       {
-        "text": "Duckworth, Van Hollen Float Christmas Shutdown Over Iran War Policy",
-        "url": "https://townhall.com/news/jeff-charles/2026/12/01/duckworth-and-van-hollen-threaten-a-christmas-shutdown-unless-trump-caves-on-iran-war-n2687239"
+        "text": "Iran Now Attacking Tugboats That Keep Strait Of Hormuz Open, Report Says",
+        "url": "https://www.realclearinvestigations.com/2026/12/02/iran_is_now_attacking_the_tugboats_keeping_hormuz_open_1224332.html"
       },
       {
-        "text": "Fox Commentator: Democrats Struggle To Fund Their Agenda",
-        "url": "https://www.foxnews.com/opinion/liz-peek-democrats-stumble-pay-socialist-agenda"
+        "text": "Trump Says US No Longer Needs A Deal As Iran Vows To Break War Stalemate",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
       },
       {
-        "text": "Congress Faces Packed Year-End Agenda Amid Leadership Fight",
-        "url": "https://www.nbcnews.com/politics/politics-news/congress-year-end-list-politics-desk-rcna612064"
+        "text": "GOP Senator Floats Subpoena After Commerce Secretary Lutnick Skips War-Funding Testimony",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHdXSDAtZ3JNdk9JS21DRnBYRUNUZ3ppU3pveHhtbkdlRFc0eldsOWVxVmkyR05jTTFqVTNvNU5hMGxYWUVncnp2Q1NpXy1iWGdjdFZSYlVyS05JTWpnWF9PU3VIcEZPWV9PVVlpNzFkTVpnTW5GTExoeVBBTDFMV2YtRVBSYmNjcE1BTEQ2V2c?oc=5"
       },
       {
-        "text": "Van Hollen Weighed As Potential 2028 Contender",
-        "url": "https://www.politico.com/video/2026/12/01/is-van-hollen-a-progressive-2028-catch-2239171"
+        "text": "Conservatives Warn Iran War Is Driving Up US Housing Costs",
+        "url": "https://thefederalist.com/2026/12/02/how-iran-made-a-bad-housing-market-much-worse/"
       }
     ],
-    "postedAt": 1796129141773,
+    "liveUpdates": [
+      {
+        "source": "Trump administration",
+        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      }
+    ],
+    "postedAt": 1796217681962,
     "img": true
   },
   "groups": [
     {
-      "title": "TRUMP'S DC GOLF COURSE FLOODING CLAIM FACES SCRUTINY",
+      "title": "SUPREME COURT WEIGHS AR-15 BAN",
       "stories": [
+        {
+          "headline": "Supreme Court Hears Arguments On Banning AR-15s",
+          "url": "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/",
+          "timestamp": 1796211427000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Daily Wire: Democratic Senator Accused Of Pressuring Court On Gun Case",
+          "url": "https://www.dailywire.com/news/dem-senator-plays-mob-boss-with-the-supreme-court-over-hot-button-issue",
+          "timestamp": 1796206725000,
+          "postedAt": 1796214128992
+        }
+      ]
+    },
+    {
+      "title": "CONGRESS SENDS PERMITTING REFORM BILL TO TRUMP",
+      "stories": [
+        {
+          "headline": "Congress Passes Landmark Bipartisan Permitting Reform Bill",
+          "url": "https://www.nationalreview.com/article/congress-lets-america-build-again",
+          "timestamp": 1796209200000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Permitting Fight Isn't Over Even As Bill Heads To Trump",
+          "url": "https://www.politico.com/news/2026/12/02/democrats-permitting-reform-baaja-passage-01187939",
+          "timestamp": 1796204700000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "House Sends Energy Permitting Overhaul To Trump's Desk",
+          "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+          "timestamp": 1796199237000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Energy Bill Headed To Trump Could Threaten Historic Preservation Rules",
+          "url": "https://www.motherjones.com/environment/2026/12/house-baaja-energy-clean-power-permit-reform-nepa-controversy/",
+          "timestamp": 1796197104000,
+          "postedAt": 1796214128992
+        },
         {
           "headline": "Golfers Return To East Potomac Despite Trump's 'Completely Destroyed' Claim",
           "url": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
@@ -44,18 +91,6 @@
           "url": "https://www.upi.com/Top_News/US/2026/11/29/dc-trump-east-potomac-golf-course/2751795977625/",
           "timestamp": 1795932360000,
           "postedAt": 1795981703765
-        },
-        {
-          "headline": "Trump Officials Plan Special Meeting To Speed Projects Before New Congress Is Seated",
-          "url": "https://www.spokesman.com/stories/2026/nov/27/trump-officials-to-speed-presidents-projects-with-/",
-          "timestamp": 1795839971000,
-          "postedAt": 1795870355205
-        },
-        {
-          "headline": "Trump Allies Plot Year-End Blitz To Ram Through Pet Projects",
-          "url": "https://www.msn.com/en-us/news/other/trump-allies-plot-year-end-blitz-to-ram-through-pet-projects/ar-AA2ipnwN",
-          "timestamp": 1795827675000,
-          "postedAt": 1795870355205
         },
         {
           "headline": "Haley Says Trump Made 'Right Call' On Iran Despite Election Setbacks",
@@ -92,6 +127,53 @@
   "columns": {
     "left": [
       {
+        "headline": "AR-15 Owners Watch As Supreme Court Takes Up Landmark Gun Rights Case",
+        "url": "https://www.dailywire.com/news/americas-favorite-rifle-faces-landmark-supreme-court-test",
+        "timestamp": 1796216649000,
+        "postedAt": 1796217681962
+      },
+      {
+        "headline": "National Review: Vance's Economic Populism Out Of Step With Workers",
+        "url": "https://www.nationalreview.com/article/the-failure-of-trumponomics",
+        "timestamp": 1796209200000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Report: Ro Khanna Made False Claims About Wife's Nvidia Stock Trades",
+        "url": "https://freebeacon.com/democrats/ro-khanna-makes-false-claims-on-ms-now-about-his-heiress-wifes-nvidia-stock-trades-amid-scrutiny-of-his-vast-fortune-thousands-of-trades/",
+        "timestamp": 1796205941000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "House Democrat Warns Party After Winning Seat No. 260",
+        "url": "https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948",
+        "timestamp": 1796205600000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Trump-Backed Arizona Businesswoman Launches Bid For Governor",
+        "url": "https://www.dailywire.com/news/trump-backed-arizona-businesswoman-launches-bid-for-governor?author",
+        "timestamp": 1796201288000,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-1.jpg"
+      },
+      {
+        "headline": "Rep. Ayanna Pressley Hospitalized For 'Debilitating Head Pain'",
+        "url": "https://www.nbcnews.com/politics/congress/ayanna-pressley-hospitalized-debilitating-head-pain-house-votes-rcna612278",
+        "timestamp": 1796191920000,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-2.jpg"
+      },
+      {
+        "headline": "Nvidia's Huang Admits Chips Were Diverted To China, Reversing Earlier Denials",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "timestamp": 1796184360000,
+        "feature": true,
+        "postedAt": 1796214128992
+      },
+      {
         "headline": "US MILITARY DESTROYS IRANIAN DRONE VESSEL LAYING MINES IN STRAIT OF HORMUZ",
         "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
         "timestamp": 1796043168477,
@@ -108,12 +190,6 @@
         "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985",
         "timestamp": 1796126100000,
         "photo": true,
-        "postedAt": 1796129141773
-      },
-      {
-        "headline": "Permitting Reform Bill Reaches Fever Pitch In Congress",
-        "url": "https://www.politico.com/newsletters/new-york-playbook/2026/12/01/permitting-bill-hits-a-fever-pitch-01185816",
-        "timestamp": 1796122800000,
         "postedAt": 1796129141773
       },
       {
@@ -141,7 +217,7 @@
         "timestamp": 1796040555000,
         "photo": true,
         "postedAt": 1796043168477,
-        "image": "/img/politics-3.jpg"
+        "image": "/img/politics-7.jpg"
       },
       {
         "headline": "Three Lawmakers Vie For Top GOP Spot On House Judiciary As Democrats Plan Oversight Push",
@@ -167,8 +243,7 @@
         "url": "https://www.breitbart.com/europe/2026/11/29/russian-attacks-kill-at-least-three-in-ukraine-as-moscow-downs-2000-drones-in-two-days/",
         "timestamp": 1795975266000,
         "photo": true,
-        "postedAt": 1795981703765,
-        "image": "/img/politics-6.jpg"
+        "postedAt": 1795981703765
       },
       {
         "headline": "Trump's Immigration Crackdown Chokes Off White-Collar Talent Pipeline",
@@ -185,31 +260,6 @@
         "postedAt": 1795981703765
       },
       {
-        "headline": "How A Taxpayer-Funded 'Boomer Bailout' Is Squeezing Younger Workers",
-        "url": "https://www.dailywire.com/news/how-a-taxpayer-funded-boomer-bailout-is-fleecing-a-generation-of-american-workers",
-        "timestamp": 1795864062000,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Sen. Deb Fischer's Husband Died By Suicide, Her Office Says",
-        "url": "https://thehill.com/homenews/senate/6245545-deb-fischer-nebraska/",
-        "timestamp": 1795840569000,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Trump's Approval Rating Erodes Among His Core Coalition",
-        "url": "https://cssh.northeastern.edu/nate-silver-warns-trumps-struggling-approval-rating-could-get-even-worse/",
-        "timestamp": 1795831200000,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Mexico: Government Slams DEA Crime Tip Line As 'Foreign Interference'",
-        "url": "https://apnews.com/article/mexico-dea-us-tip-line-sheinbaum-cartel-sinaloa-5c00a0448b600fae2e4ae4e2f08f0425",
-        "timestamp": 1795814580000,
-        "photo": true,
-        "postedAt": 1795870355205
-      },
-      {
         "headline": "UK: U.S. Forces Repel Drones At British Base Amid Suspected Iran Operation",
         "url": "https://www.breitbart.com/europe/2026/11/29/u-s-forces-repelled-drones-from-british-air-base-in-suspected-iranian-operation/",
         "timestamp": 1795976993000,
@@ -222,13 +272,54 @@
         "postedAt": 1796129141773
       },
       {
-        "headline": "Alaska Dry-Town Liquor Case Lands Before The Supreme Court",
-        "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-plane-seizure-alaska-beer-eighth-amendment-rcna610035",
-        "timestamp": 1796119322000,
-        "postedAt": 1796129141773
+        "headline": "U.S. Faces Likely Population Loss For First Time In History",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+        "timestamp": 1796205600000,
+        "postedAt": 1796214128992
       }
     ],
     "center": [
+      {
+        "headline": "SENATE DEMOCRATS SPLIT OVER SCHUMER VS. VAN HOLLEN FOR MAJORITY LEADER",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+        "timestamp": 1796129141773,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Ohio Election Board Error That Flipped A Race Triggers State Takeover, Firings",
+        "url": "https://www.wtol.com/article/news/politics/elections/ohio-house-district-44-david-fournier-ed-schimmel-lucas-county-early-votes/512-d6aeeec5-a827-4d08-bcff-6738a8bb652a",
+        "timestamp": 1796182679000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Warren Buffett And Donald Trump's Frosty Relationship",
+        "url": "https://www.newsweek.com/warren-buffett-donald-trump-frosty-relationship-12785300",
+        "timestamp": 1796181240000,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-3.jpg"
+      },
+      {
+        "headline": "Lutnick Will Skip Senate Nvidia Hearing, Kennedy Says",
+        "url": "https://finance.biggo.com/news/d64a5425-839d-4eb7-8f36-efa163d204b2",
+        "timestamp": 1796179860000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Trump, Hegseth Comments Could Help Fort Hood Shooter Avoid Execution",
+        "url": "https://apnews.com/article/fort-hood-shooter-execution-pause-6d7d60f9671cffad785ea3ec508887ef",
+        "timestamp": 1796174423000,
+        "photo": true,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "House Passes Another Epstein Files Bill, Defying GOP Leaders",
+        "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/",
+        "timestamp": 1796166772000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796214128992
+      },
       {
         "headline": "FAA Chief To Face Congress Over Nationwide Ground Stop",
         "url": "https://apnews.com/article/ground-stop-faa-bedford-duffy-f2aaaa3cde2fe6af57298ee59b9bd686",
@@ -248,7 +339,7 @@
         "timestamp": 1796086140000,
         "photo": true,
         "postedAt": 1796129141773,
-        "image": "/img/politics-2.jpg"
+        "image": "/img/politics-6.jpg"
       },
       {
         "headline": "National Park Service Contradicts Trump On 'Garden Of Heroes'",
@@ -280,8 +371,7 @@
         "url": "https://www.huffpost.com/entry/barron-trump-mar-a-lago-thanksgiving_n_6b0d20c6e4b0944088254639",
         "timestamp": 1795996500000,
         "photo": true,
-        "postedAt": 1796043168477,
-        "image": "/img/politics-5.jpg"
+        "postedAt": 1796043168477
       },
       {
         "headline": "Dem gov urges families to open Trump accounts: 'A very good idea'",
@@ -294,8 +384,7 @@
         "url": "https://www.breitbart.com/clips/2026/11/29/abrams-trumps-authoritarianism-is-still-a-risk/",
         "timestamp": 1795974351000,
         "photo": true,
-        "postedAt": 1795981703765,
-        "image": "/img/politics-7.jpg"
+        "postedAt": 1795981703765
       },
       {
         "headline": "How A Trade War Became A War Of Words",
@@ -315,38 +404,6 @@
         "timestamp": 1795950000000,
         "photo": true,
         "postedAt": 1795981703765
-      },
-      {
-        "headline": "Rep. Byron Donalds Pushes Florida Nuclear Power Revival Despite Industry Headwinds",
-        "url": "https://www.politico.com/news/2026/11/28/donalds-florida-nuclear-energy-01183823",
-        "timestamp": 1795867200000,
-        "photo": true,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Democratic State AGs Build Legal Muscle With Ex-Federal Prosecutors",
-        "url": "https://www.politico.com/newsletters/the-enforcers-by-politico/2026/11/28/state-ags-build-muscle-with-ex-feds-01184216",
-        "timestamp": 1795867200000,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Analysis: The Unelected Government, With Ronald J. Pestritto",
-        "url": "https://www.realclearinvestigations.com/video/2026/11/28/the_unelected_government_with_ronald_j_pestritto_1223833.html",
-        "timestamp": 1795826820000,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Sea-Tac Airport Gave Advance Notice Of ICE Arrest, Rep. Jayapal Says",
-        "url": "https://www.seattletimes.com/seattle-news/politics/sea-tac-got-advance-notice-of-ice-arrest-jayapal-is-told/",
-        "timestamp": 1795788000000,
-        "photo": true,
-        "postedAt": 1795870355205
-      },
-      {
-        "headline": "Legacy Of Jan. 6 Will Follow Trump To The End Of His Presidency",
-        "url": "https://www.politico.com/news/2026/11/27/january-6-congress-legal-cases-01183293",
-        "timestamp": 1795759200000,
-        "postedAt": 1795870355205
       },
       {
         "headline": "Democratic Wave Set To Change Abortion Laws In Several States",
@@ -369,12 +426,47 @@
     ],
     "right": [
       {
+        "headline": "Trump Admin Uses Grand Juries To Unmask Online Critics, Investigation Finds",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbDFBTWtSYkQ5RWlmVmM5LXpiLUdUUnBTamRTOHdkWVBDa2ZMSUlLOEN1a1NpV1FXTkU5R2Y2VnhtaVBhWERtemJlaGtpVGduX0M4d084bmFXclVEdmtiS2R3cWcwYjN2ZFFsQ0c0Q19UY2c2c2FxMkZDQjVYajlBM2tuaU1RQkxsbWtrRFlESFlfZmxiUW9pdmJkRkZsY2JBUXcxZ0ZQb3dBeFFYQ0I2RXREODZJNXB6d1E?oc=5",
+        "timestamp": 1796216343000,
+        "feature": true,
+        "postedAt": 1796217681962
+      },
+      {
+        "headline": "Did John Cornyn Vote For James Talarico? His Answer Irritated Voters",
+        "url": "https://townhall.com/news/mattvespa/2026/12/02/did-john-cornyn-vote-for-james-talarico-his-response-was-annoying-n2687263",
+        "timestamp": 1796212500000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Sen. Britt Talks Midterm Losses, 2028 Strategy Over Alabama BBQ",
+        "url": "https://www.politico.com/video/2026/12/02/sen-britt-talks-midterm-losses-and-2028-strategy-over-alabama-bbq-2242954",
+        "timestamp": 1796207065000,
+        "photo": true,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Freshman Rep. Hamawy's New Comms Hire Drew Fire Over 'Jewish Supremacy' Remarks",
+        "url": "https://freebeacon.com/democrats/blind-sheikhs-former-aide-adam-hamawy-newly-elected-to-congress-hires-radical-police-hating-comms-director-who-denounces-jewish-supremacy/",
+        "timestamp": 1796205941000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-0.jpg"
+      },
+      {
+        "headline": "Democrats Eye $46 Billion Welfare Spending To Counter AI 'Dislocation'",
+        "url": "https://freebeacon.com/democrats/democrats-eye-46-billion-welfare-spending-blowout-to-combat-ai-dislocation/",
+        "timestamp": 1796205941000,
+        "postedAt": 1796214128992
+      },
+      {
         "headline": "Democrats' Push To Strip John Wayne's Name From Airport",
         "url": "https://thefederalist.com/2026/12/01/dems-move-to-take-john-waynes-name-off-airport-is-a-humiliation-ritual-targeting-americans/",
         "timestamp": 1796127581000,
         "photo": true,
         "postedAt": 1796129141773,
-        "image": "/img/politics-0.jpg"
+        "image": "/img/politics-4.jpg"
       },
       {
         "headline": "Mississippi's New Democratic Senator Breaks With Party On Visas",
@@ -388,7 +480,7 @@
         "timestamp": 1796124600000,
         "photo": true,
         "postedAt": 1796129141773,
-        "image": "/img/politics-1.jpg"
+        "image": "/img/politics-5.jpg"
       },
       {
         "headline": "NYC Billionaires Face Next Court Battle Over Pied-A-Terre Tax",
@@ -404,14 +496,6 @@
         "postedAt": 1796129141773
       },
       {
-        "headline": "Judge Pauses Firing Squad Execution Of Fort Hood Attacker",
-        "url": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
-        "timestamp": 1796119135000,
-        "feature": true,
-        "photo": true,
-        "postedAt": 1796129141773
-      },
-      {
         "headline": "Pulte Busted the Credit Score Monopoly",
         "url": "https://www.realclearpolicy.com/articles/2026/11/23/pulte_busted_the_credit_score_monopoly_1223114.html",
         "timestamp": 1795418220000,
@@ -422,8 +506,7 @@
         "url": "https://www.foxnews.com/politics/trumps-dc-crime-crackdown-tops-20000-arrests-more-americans-say-capital-safe",
         "timestamp": 1796036447000,
         "photo": true,
-        "postedAt": 1796043168477,
-        "image": "/img/politics-4.jpg"
+        "postedAt": 1796043168477
       },
       {
         "headline": "With Gaza Cease-Fire Stalled, Trump Convenes Board Of Peace",
@@ -437,12 +520,6 @@
         "url": "https://www.realclearpolicy.com/articles/2026/11/25/america_must_break_chinas_grip_on_critical_minerals_1223473.html",
         "timestamp": 1795585140000,
         "postedAt": 1795981749788
-      },
-      {
-        "headline": "ZELENSKYY URGES U.S. TO RAMP UP PRESSURE ON PUTIN, QUESTIONS TRUMP'S 'FRIEND' REMARK",
-        "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d",
-        "timestamp": 1795870355205,
-        "postedAt": 1795870355205
       },
       {
         "headline": "MS NOW Host Claims Georgia Still Has A Racism Problem, Daily Wire Says",
@@ -471,13 +548,6 @@
         "postedAt": 1795981703765
       },
       {
-        "headline": "Report: Indictment For Rep. Ilhan Omar Said To Be Coming",
-        "url": "https://townhall.com/news/mattvespa/2026/11/28/got-her-on-two-fronts-an-indictment-for-ilhan-omar-is-reportedly-coming-n2687132",
-        "timestamp": 1795866600000,
-        "photo": true,
-        "postedAt": 1795870355205
-      },
-      {
         "headline": "Haley Says Republicans Need To 'Self-Correct,' Rules Out 2028 Run",
         "url": "https://www.politico.com/news/2026/11/29/nikki-haley-republicans-self-correct-midterms-01184679",
         "timestamp": 1795980480000,
@@ -501,6 +571,12 @@
         "timestamp": 1796119560000,
         "feature": true,
         "postedAt": 1796129141773
+      },
+      {
+        "headline": "Trump Pledges To 'Clean Up' Virginia County Over Illegal Immigration, Crime",
+        "url": "https://thefederalist.com/2026/12/02/trump-pledges-to-clean-up-virginia-county-overrun-by-illegals-and-crime/",
+        "timestamp": 1796212147000,
+        "postedAt": 1796214128992
       }
     ]
   },
@@ -528,11 +604,11 @@
     }
   ],
   "balance": {
-    "left": 594,
-    "right": 727,
+    "left": 597,
+    "right": 734,
     "independent": 0,
     "days": 30,
-    "total": 1321,
+    "total": 1331,
     "pctLeft": 45,
     "pctRight": 55
   }

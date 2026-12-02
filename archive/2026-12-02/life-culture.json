@@ -1,19 +1,32 @@
 {
-  "lastUpdated": 1796129852270,
-  "heroSetDate": "2026-12-01",
+  "lastUpdated": 1796218259591,
+  "heroSetDate": "2026-12-02",
   "hero": {
-    "headline": "GRAND THEFT AUTO VI SETS SALES RECORD NO VIDEO GAME HAS MATCHED",
-    "url": "https://www.polygon.com/gta-6-album-billboard-200-chart/",
-    "sublinks": [
-      {
-        "text": "The Verge Explores How The Open-World Blockbuster Is Reshaping Gaming Culture",
-        "url": "https://www.theverge.com/entertainment/1035847/grand-theft-auto-6-launch-review-news"
-      }
-    ],
-    "postedAt": 1796129852270,
+    "headline": "PRINCETON SCIENTISTS BUILD COMPUTER WITH LIVING BRAIN CELLS THAT COULD TRANSFORM AI",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+    "sublinks": [],
+    "postedAt": 1796214661063,
     "img": true
   },
   "groups": [
+    {
+      "title": "MICHAEL CAINE, 1933-2026",
+      "stories": [
+        {
+          "headline": "How The Korean War Shaped Michael Caine's View That Heroes Aren't Upper Class",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wajNFdHg2dEUzcm1iZ3ZRWmtTMGVTNVI5R3hMZm42Y1pQN0NKZ3lJME5JU1NvSkZqQldZOTdvenR2VnpuWVFFaE42YnA4dUJhZVdmVnN6LWM4YW0tSVBkLW9IMUpucUxzYzhuVGxST09yelE?oc=5",
+          "timestamp": 1796205738000,
+          "postedAt": 1796214661063
+        },
+        {
+          "headline": "Michael Caine Dies At 93; Sandra Bullock, Mike Myers And Muppets Pay Tribute",
+          "url": "https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/",
+          "timestamp": 1796151120000,
+          "feature": true,
+          "postedAt": 1796214661063
+        }
+      ]
+    },
     {
       "title": "HOLIDAY BOX OFFICE: WINNERS AND LOSERS",
       "stories": [
@@ -30,27 +43,54 @@
           "postedAt": 1796129852270
         }
       ]
-    },
-    {
-      "title": "VERUSCHKA, PIONEERING SUPERMODEL, DIES AT 87",
-      "stories": [
-        {
-          "headline": "Industry Remembers Veruschka's Role In Breaking Open 1960s Modeling",
-          "url": "https://www.khou.com/article/news/nation-world/veruschka-fashion-model-supermodel-germany/507-2418300a-ba65-4380-8c4a-216a10066be3",
-          "timestamp": 1795722975000,
-          "postedAt": 1795870770258
-        },
-        {
-          "headline": "Veruschka, One Of Fashion's First Supermodels, Dead At 87",
-          "url": "https://www.tmz.com/2026/11/26/veruschka-dead-at-87/",
-          "timestamp": 1795707397000,
-          "postedAt": 1795870770258
-        }
-      ]
     }
   ],
   "columns": {
     "left": [
+      {
+        "headline": "Kia's 2027 SUV Lineup Is Changing Fast",
+        "url": "https://www.motortrend.com/features/2027-kia-suvs-lineup-updates-changes",
+        "timestamp": 1796216792000,
+        "postedAt": 1796218259591
+      },
+      {
+        "headline": "Mizzou Researchers: Losing DNA May Help Drive Evolution",
+        "url": "https://showme.missouri.edu/2026/when-less-is-more-mizzou-researchers-discover-how-losing-dna-may-drive-evolution/",
+        "timestamp": 1796216964000,
+        "postedAt": 1796218259591
+      },
+      {
+        "headline": "How A Mad Scientist Became King Of The Ironman",
+        "url": "https://www.insidehook.com/fitness/magnus-ditlev-became-king-ironman-triathlon",
+        "timestamp": 1796209380000,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "Silver Soup Dish Shatters Records, Sells For Nearly $16 Million At Auction",
+        "url": "https://apnews.com/article/silver-tureen-christies-auction-record-meissonnier-1b273fadcc516e345576af083c95c113",
+        "timestamp": 1796207160000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "Warren Buffett's Final Lesson Wasn't Investing — It Was Giving",
+        "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/02/warren-buffett-final-lesson-giving/93045138007/",
+        "timestamp": 1796206140000,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "SpaceX Rebrands Its Cursor AI Coding Tool 'Grok Build'",
+        "url": "https://www.varindia.com/news/elon-musk-renames-cursor-as-grok-build-after-its-60-billion-acquisition",
+        "timestamp": 1796203590000,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "UK: Channel 4 Pulls Huw Edwards Documentary After Fierce Backlash",
+        "url": "https://deadline.com/2026/12/channel-4-drops-huw-edwards-documentary-backlash-bbc-1237237438/",
+        "timestamp": 1796152140000,
+        "postedAt": 1796214661063
+      },
       {
         "headline": "Gotham Film Awards: 'The Invite' Wins Best Feature",
         "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/",
@@ -79,11 +119,10 @@
       },
       {
         "headline": "UK: Princess Kate Opens Up About Cancer Conspiracy Theories",
-        "url": "https://www.newsweek.com/princess-kate-cancer-confessions-cruel-conspiracies-12777696",
+        "url": "https://www.cbsnews.com/video/sneak-peek-of-princess-kates-documentary-about-her-cancer-journey/",
         "timestamp": 1796050920000,
         "photo": true,
-        "postedAt": 1796129852270,
-        "image": "/img/life-culture-3.jpg"
+        "postedAt": 1796129852270
       },
       {
         "headline": "My 17 Favorite Books Of 2026",
@@ -170,36 +209,52 @@
         "timestamp": 1795804525000,
         "photo": true,
         "postedAt": 1795982283291
-      },
-      {
-        "headline": "New Study Finds Rattlesnakes Have Distinct Personalities",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6047742/new-study-finds-rattlesnakes-have-distinct-personalities-and-a-social-side",
-        "timestamp": 1795869563000,
-        "photo": true,
-        "postedAt": 1795870770258
-      },
-      {
-        "headline": "Good 1K Rowing Times For Men In Their 60s, And How To Improve Yours",
-        "url": "https://www.menshealth.com/uk/fitness/cardio-exercise/a74508244/1k-rowing-benchmarks-men-60s/",
-        "timestamp": 1795867471000,
-        "photo": true,
-        "postedAt": 1795870770258
-      },
-      {
-        "headline": "UK: Princess Catherine's Cancer Documentary 'Heal' Reveals New Details",
-        "url": "https://oncodaily.com/stories/celebrities/princess-catherine-heal-642007",
-        "timestamp": 1795865160000,
-        "photo": true,
-        "postedAt": 1795870770258
-      },
-      {
-        "headline": "Why Rotisserie Chickens Stay Cheap As Grocery Prices Climb",
-        "url": "https://www.seriouseats.com/why-rotisserie-chicken-is-so-cheap-12280730",
-        "timestamp": 1795863600000,
-        "postedAt": 1795870770258
       }
     ],
     "center": [
+      {
+        "headline": "Photographer Captures Caribou Carrying Dead Rival In Its Antlers",
+        "url": "https://nautil.us/photographer-captures-dramatic-shots-of-a-caribou-carrying-a-dead-rival-in-its-antlers-1287270",
+        "timestamp": 1796216527000,
+        "photo": true,
+        "postedAt": 1796218259591,
+        "image": "/img/life-culture-0.jpg"
+      },
+      {
+        "headline": "At 61, Robert Downey Jr. Swears By This 35-Minute Workout Rule",
+        "url": "https://www.menshealth.com/uk/building-muscle/a74585348/robert-downey-jr-workout-rule/",
+        "timestamp": 1796211878000,
+        "photo": true,
+        "postedAt": 1796214661063,
+        "image": "/img/life-culture-1.jpg"
+      },
+      {
+        "headline": "Job Hunting? Employers Still Prefer Critical Thinking Over AI Skills",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+        "timestamp": 1796205600000,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "Gaia Telescope Has Now Spotted 26 Hidden Black Holes By Tracking Stars",
+        "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+        "timestamp": 1796202055000,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "Netflix's Joke About Michelangelo's David Comes With A $445,000 Fine",
+        "url": "https://www.nbcnews.com/world/italy/netflix-joke-size-michelangelo-david-italy-fine-rcna612319",
+        "timestamp": 1796200566000,
+        "photo": true,
+        "postedAt": 1796214661063,
+        "image": "/img/life-culture-3.jpg"
+      },
+      {
+        "headline": "Alicia Keys Named Pregame Performer For Super Bowl LXI",
+        "url": "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+        "timestamp": 1796142840000,
+        "photo": true,
+        "postedAt": 1796214661063
+      },
       {
         "headline": "GERMAN JOURNALIST UNCOVERS GRANDFATHER'S ROLE IN NAZI MASSACRE OF 25,000 JEWS",
         "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
@@ -217,8 +272,7 @@
         "url": "https://www.motortrend.com/features/2027-toyota-cars-lineup-updates-changes",
         "timestamp": 1796126763000,
         "photo": true,
-        "postedAt": 1796129852270,
-        "image": "/img/life-culture-0.jpg"
+        "postedAt": 1796129852270
       },
       {
         "headline": "'Irma Thomas: Soul Queen Of New Orleans' Book Events Set For December",
@@ -243,16 +297,14 @@
         "url": "https://www.menshealth.com/uk/fitness/cardio-exercise/a74562148/gordon-ramsay-5k-time/",
         "timestamp": 1796043292000,
         "photo": true,
-        "postedAt": 1796043820280,
-        "image": "/img/life-culture-4.jpg"
+        "postedAt": 1796043820280
       },
       {
         "headline": "2027 Mini Lineup Adds New Special Editions",
         "url": "https://www.motortrend.com/features/2027-mini-lineup-updates-changes",
         "timestamp": 1796040345000,
         "photo": true,
-        "postedAt": 1796043820280,
-        "image": "/img/life-culture-5.jpg"
+        "postedAt": 1796043820280
       },
       {
         "headline": "Esquire Names The Best New Restaurants In America For 2026",
@@ -271,12 +323,6 @@
         "url": "https://www.npr.org/player/embed/nx-s1-6036800/nx-s1-10023352",
         "timestamp": 1796034973000,
         "postedAt": 1796043820280
-      },
-      {
-        "headline": "ROCKER THE COONHOUND WINS BEST IN SHOW AT NATIONAL DOG SHOW",
-        "url": "https://www.cbsnews.com/news/2026-national-dog-show-winner-rocker-coonhound/",
-        "timestamp": 1795870770258,
-        "postedAt": 1795870770258
       },
       {
         "headline": "Heaven Hill's New Grain-To-Glass Bourbon Takes A Cue From Cognac",
@@ -300,19 +346,6 @@
         "postedAt": 1795982283291
       },
       {
-        "headline": "Linguist Uncovers Oldest Known Louisiana Creole Recordings",
-        "url": "https://www.npr.org/2026/11/28/nx-s1-6032641/linguist-finds-oldest-louisiana-creole-recordings-offering-hope-to-save-the-language",
-        "timestamp": 1795869557000,
-        "postedAt": 1795870770258
-      },
-      {
-        "headline": "Could 5 Million Americans A Year Soon Be Cruising With MSC?",
-        "url": "https://thepointsguy.com/cruise/msc-cruises-north-american-growth/",
-        "timestamp": 1795864993000,
-        "photo": true,
-        "postedAt": 1795870770258
-      },
-      {
         "headline": "'Hunger Games: Sunrise On The Reaping' Tops Thanksgiving Box Office With $84 Million",
         "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
         "timestamp": 1795968840000,
@@ -327,13 +360,39 @@
     ],
     "right": [
       {
+        "headline": "GRAND THEFT AUTO VI SETS SALES RECORD NO VIDEO GAME HAS MATCHED",
+        "url": "https://www.polygon.com/gta-6-album-billboard-200-chart/",
+        "timestamp": 1796129852270,
+        "postedAt": 1796129852270
+      },
+      {
+        "headline": "Staying Gold Is A Blessing And A Burden For A Local Celebrity In India",
+        "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+        "timestamp": 1796209260000,
+        "postedAt": 1796214661063
+      },
+      {
+        "headline": "Fujifilm's New X-T6 Has An Upgraded Sensor For Better Autofocus",
+        "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+        "timestamp": 1796205600000,
+        "photo": true,
+        "postedAt": 1796214661063,
+        "image": "/img/life-culture-2.jpg"
+      },
+      {
+        "headline": "Why AI's Advances In Math Should Concern Us All",
+        "url": "https://www.realclearscience.com/articles/2026/12/01/why_ai_advances_in_math_should_concern_us_all_1224063.html",
+        "timestamp": 1796090292000,
+        "postedAt": 1796214661063
+      },
+      {
         "headline": "The Sky-High Cost Of Meat: Inside The Family That Controls US Beef",
         "url": "https://www.esquire.com/news-politics/a74481291/price-of-beef-corruption/",
         "timestamp": 1796126502000,
         "feature": true,
         "photo": true,
         "postedAt": 1796129852270,
-        "image": "/img/life-culture-1.jpg"
+        "image": "/img/life-culture-4.jpg"
       },
       {
         "headline": "Ferretti's New 95-Foot Yacht Gives Owner An Entire Deck",
@@ -348,7 +407,7 @@
         "timestamp": 1796126400000,
         "photo": true,
         "postedAt": 1796129852270,
-        "image": "/img/life-culture-2.jpg"
+        "image": "/img/life-culture-5.jpg"
       },
       {
         "headline": "Valve Cancels Indie Game Showcase Amid Deluge Of AI Slop",
@@ -432,19 +491,6 @@
         "timestamp": 1795946400000,
         "photo": true,
         "postedAt": 1795982283291
-      },
-      {
-        "headline": "Gayle King's Son-In-Law Virgil Miller Dies After Cancer Battle",
-        "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/27/gayle-king-virgil-miller-death-cause-kirby-bumpas-cancer/92980618007/",
-        "timestamp": 1795821720000,
-        "postedAt": 1795870770258
-      },
-      {
-        "headline": "Police Link Mystery Substance Release At Don Toliver Concert To Robbery Attempts",
-        "url": "https://abcnews.com/Entertainment/wireStory/british-police-link-substance-release-don-tolivers-recent-138483807",
-        "timestamp": 1795821615000,
-        "photo": true,
-        "postedAt": 1795870770258
       }
     ]
   }
