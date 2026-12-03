@@ -1,0 +1,468 @@
+{
+  "lastUpdated": 1796306138188,
+  "heroSetDate": "2026-12-03",
+  "hero": {
+    "headline": "JUDGE GRILLS DOJ OFFICIAL OVER MISCONDUCT CLAIMS IN FAILED ICE PROTESTER CASE",
+    "url": "https://www.nbcnews.com/politics/justice-department/judge-grills-doj-official-misconduct-claims-failed-caseagainst-ice-pro-rcna612401",
+    "sublinks": [
+      {
+        "text": "How The Case Against Minnesota ICE Protesters Collapsed Entirely",
+        "url": "https://www.theguardian.com/us-news/2026/jun/08/chicago-broadview-six-trump-administration"
+      }
+    ],
+    "postedAt": 1796302538358,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "NVIDIA CEO JENSEN HUANG TESTIFIES BEFORE SENATE BANKING COMMITTEE",
+      "stories": [
+        {
+          "headline": "Nvidia CEO Jensen Huang Appears Before Senate Banking Committee",
+          "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
+          "timestamp": 1796299200000,
+          "postedAt": 1796302538358
+        },
+        {
+          "headline": "Sen. Tim Scott Issues Warning To Huang Ahead Of Hearing",
+          "url": "https://www.politico.com/newsletters/playbook/2026/12/03/scotts-warning-for-huang-01190948",
+          "timestamp": 1796296262000,
+          "postedAt": 1796302538358
+        },
+        {
+          "headline": "How Commerce Secretary Lutnick Reversed Course To Allow Huang's Testimony",
+          "url": "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
+          "timestamp": 1796258884000,
+          "postedAt": 1796302538358
+        }
+      ]
+    },
+    {
+      "title": "CONGRESS SENDS PERMITTING REFORM BILL TO TRUMP",
+      "stories": [
+        {
+          "headline": "Congress Passes Landmark Bipartisan Permitting Reform Bill",
+          "url": "https://www.nationalreview.com/article/congress-lets-america-build-again",
+          "timestamp": 1796209200000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Permitting Fight Isn't Over Even As Bill Heads To Trump",
+          "url": "https://www.politico.com/news/2026/12/02/democrats-permitting-reform-baaja-passage-01187939",
+          "timestamp": 1796204700000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "House Sends Energy Permitting Overhaul To Trump's Desk",
+          "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+          "timestamp": 1796199237000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Energy Bill Headed To Trump Could Threaten Historic Preservation Rules",
+          "url": "https://www.motherjones.com/environment/2026/12/house-baaja-energy-clean-power-permit-reform-nepa-controversy/",
+          "timestamp": 1796197104000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Trump Administration Flags New Risks For US Firms In China",
+          "url": "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/",
+          "timestamp": 1796082960000,
+          "postedAt": 1796129141773
+        },
+        {
+          "headline": "Trump Administration Signals It Will Stop Blocking Renewable Energy Projects",
+          "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+          "timestamp": 1796237190000,
+          "postedAt": 1796302538358
+        }
+      ]
+    },
+    {
+      "title": "SUPREME COURT WEIGHS AR-15 BAN",
+      "stories": [
+        {
+          "headline": "Supreme Court Hears Arguments On Banning AR-15s",
+          "url": "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/",
+          "timestamp": 1796211427000,
+          "postedAt": 1796214128992
+        },
+        {
+          "headline": "Daily Wire: Democratic Senator Accused Of Pressuring Court On Gun Case",
+          "url": "https://www.dailywire.com/news/dem-senator-plays-mob-boss-with-the-supreme-court-over-hot-button-issue",
+          "timestamp": 1796206725000,
+          "postedAt": 1796214128992
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Fort Hood Shooter Asks Supreme Court To Halt Firing Squad Execution",
+        "url": "https://www.usatoday.com/story/news/nation/2026/12/02/nidal-hasan-fort-hood-shooting-execution-appeal/93057073007/",
+        "timestamp": 1796303760000,
+        "postedAt": 1796306138188
+      },
+      {
+        "headline": "Trump Asks Allies Who Could Replace Hegseth At Pentagon",
+        "url": "https://www.facebook.com/washingtonpost/photos/exclusive-president-trump-has-asked-aides-and-allies-about-potential-replacement/1529456095712927/",
+        "timestamp": 1796305321000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796306138188
+      },
+      {
+        "headline": "Supreme Court Appears Divided Over Assault-Style Rifle Bans",
+        "url": "https://www.bbc.com/news/articles/c3174x15x75wo",
+        "timestamp": 1796295860000,
+        "feature": true,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Trump Administration Calls For Probe Of Contractor Behind Air-Traffic Outage",
+        "url": "https://www.democracynow.org/2026/11/30/headlines/trump_warns_federal_contractors_over_cooperating_with_congressional_probes",
+        "timestamp": 1796266020000,
+        "photo": true,
+        "postedAt": 1796302538358,
+        "image": "/img/politics-1.jpg"
+      },
+      {
+        "headline": "Immigration Policy Now A Structural Determinant Of Health, Emory Study Finds",
+        "url": "https://news.emory.edu/stories/2026/12/immigration-policy-now-structural-determinant-health-emory-study-finds",
+        "timestamp": 1796243128000,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Bernie Sanders Declares AI 'National Emergency' In Senate Speech",
+        "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+        "timestamp": 1796237400000,
+        "photo": true,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "AR-15 Owners Watch As Supreme Court Takes Up Landmark Gun Rights Case",
+        "url": "https://www.dailywire.com/news/americas-favorite-rifle-faces-landmark-supreme-court-test",
+        "timestamp": 1796216649000,
+        "postedAt": 1796217681962
+      },
+      {
+        "headline": "National Review: Vance's Economic Populism Out Of Step With Workers",
+        "url": "https://www.nationalreview.com/article/the-failure-of-trumponomics",
+        "timestamp": 1796209200000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Report: Ro Khanna Made False Claims About Wife's Nvidia Stock Trades",
+        "url": "https://freebeacon.com/democrats/ro-khanna-makes-false-claims-on-ms-now-about-his-heiress-wifes-nvidia-stock-trades-amid-scrutiny-of-his-vast-fortune-thousands-of-trades/",
+        "timestamp": 1796205941000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Trump-Backed Arizona Businesswoman Launches Bid For Governor",
+        "url": "https://www.dailywire.com/news/trump-backed-arizona-businesswoman-launches-bid-for-governor?author",
+        "timestamp": 1796201288000,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-4.jpg"
+      },
+      {
+        "headline": "Rep. Ayanna Pressley Hospitalized For 'Debilitating Head Pain'",
+        "url": "https://www.nbcnews.com/politics/congress/ayanna-pressley-hospitalized-debilitating-head-pain-house-votes-rcna612278",
+        "timestamp": 1796191920000,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-5.jpg"
+      },
+      {
+        "headline": "Nvidia's Huang Admits Chips Were Diverted To China, Reversing Earlier Denials",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "timestamp": 1796184360000,
+        "feature": true,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Newsom Trolls Trump With Jab At Viral Christmas Tree",
+        "url": "https://www.huffpost.com/entry/gavin-newsom-melania-trump-hologram_n_6b0e7195e4b0d91a180406eb",
+        "timestamp": 1796094900000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Macron Awaits US Clarification On Jensen Huang's Status",
+        "url": "https://www.politico.com/news/2026/12/01/emmanuel-macron-waiting-for-clarification-from-us-on-jensen-huang-01185985",
+        "timestamp": 1796126100000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Democrats Target Trump's Crypto Businesses In New Probe",
+        "url": "https://www.politico.com/news/2026/12/01/democrats-target-trump-crypto-businesses-01185922",
+        "timestamp": 1796090400000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Justice Department, Alabama Settle Over Troubled Prison System",
+        "url": "https://apnews.com/article/alabama-prisons-justice-department-9f58f6f7a1e25de127b3372c9c183dc9",
+        "timestamp": 1796088420000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Admin Warns Businesses Of 'Heightened Risks' Doing China Deals",
+        "url": "https://justthenews.com/world/asia/trump-admin-issues-warning-us-companies-doing-business-china-heightened-risks",
+        "timestamp": 1796126604000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "U.S. Faces Likely Population Loss For First Time In History",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+        "timestamp": 1796205600000,
+        "postedAt": 1796214128992
+      }
+    ],
+    "center": [
+      {
+        "headline": "Reagan Foundation Poll Finds Declining Trust In Military",
+        "url": "https://www.realclearpolling.com/stories/takeaway/reagan-presidential-foundation-poll-trust-in-military-down",
+        "timestamp": 1796272363000,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Senate Passes Bill To Compel Release Of More Epstein Documents",
+        "url": "https://www.bbc.com/news/articles/cm0evdypv4yno",
+        "timestamp": 1796247089000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Trump Administration Invokes Executive Privilege Over Qatari Air Force One Memo",
+        "url": "https://apnews.com/article/trump-qatari-air-force-one-bondi-e9dc31a698d3f8e340fd9edcc6776d1a",
+        "timestamp": 1796229300000,
+        "photo": true,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Canada Eyes Trade Deal With Trump Within Two Weeks",
+        "url": "https://www.newsweek.com/canada-carney-trade-deal-trump-two-weeks-12787942",
+        "timestamp": 1796222400000,
+        "photo": true,
+        "postedAt": 1796302538358,
+        "image": "/img/politics-2.jpg"
+      },
+      {
+        "headline": "SENATE DEMOCRATS SPLIT OVER SCHUMER VS. VAN HOLLEN FOR MAJORITY LEADER",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+        "timestamp": 1796129141773,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Ohio Election Board Error That Flipped A Race Triggers State Takeover, Firings",
+        "url": "https://www.wtol.com/article/news/politics/elections/ohio-house-district-44-david-fournier-ed-schimmel-lucas-county-early-votes/512-d6aeeec5-a827-4d08-bcff-6738a8bb652a",
+        "timestamp": 1796182679000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Warren Buffett And Donald Trump's Frosty Relationship",
+        "url": "https://www.newsweek.com/warren-buffett-donald-trump-frosty-relationship-12785300",
+        "timestamp": 1796181240000,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-6.jpg"
+      },
+      {
+        "headline": "Lutnick Will Skip Senate Nvidia Hearing, Kennedy Says",
+        "url": "https://finance.biggo.com/news/d64a5425-839d-4eb7-8f36-efa163d204b2",
+        "timestamp": 1796179860000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "FAA Chief To Face Congress Over Nationwide Ground Stop",
+        "url": "https://apnews.com/article/ground-stop-faa-bedford-duffy-f2aaaa3cde2fe6af57298ee59b9bd686",
+        "timestamp": 1796123820000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Trump's Last-Minute GAO Pick Sparks Fury Among Republicans",
+        "url": "https://www.msn.com/en-us/news/other/trump-s-last-minute-scramble-to-confirm-gao-pick-sparks-gop-fury/ar-AA2iCH1M",
+        "timestamp": 1796095998000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Jimmy Kimmel Doubles Down On Trump, Dares FCC To Act",
+        "url": "https://www.huffpost.com/entry/jimmy-kimmel-trump-fcc-lawsuit_n_6b0e79a9e4b06187a5454005",
+        "timestamp": 1796086140000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "National Park Service Contradicts Trump On 'Garden Of Heroes'",
+        "url": "https://www.newsweek.com/national-park-service-contradicts-trump-garden-of-heroes-12781490",
+        "timestamp": 1796083800000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "NYC Democrat Emerges As Surprise Pick For State Senate Leader",
+        "url": "https://nypost.com/2026/11/30/us-news/zellnor-myrie-in-running-to-lead-ny-senate-after-andrea-stewart-cousins-death/",
+        "timestamp": 1796081700000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Ketanji Brown Jackson Grills Pro-Immigration Plaintiffs In Green Card Case",
+        "url": "https://nypost.com/2026/11/30/us-news/ketanji-brown-jackson-grills-pro-immigration-plaintiffs-in-supreme-court-green-card-case/",
+        "timestamp": 1796080680000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Democrat Flips Ohio State House Seat After County Finds Uncounted Ballots",
+        "url": "https://thehill.com/homenews/campaign/6255241-lucas-county-uncounted-ballots/",
+        "timestamp": 1796249760000,
+        "postedAt": 1796302538358
+      }
+    ],
+    "right": [
+      {
+        "headline": "SCHUMER LEADS SENATE PUSH TO CURB IRAN WAR FUNDING AS CONFLICT ENTERS NINTH MONTH",
+        "url": "https://www.politico.com/news/2026/12/02/chuck-schumer-iran-war-funding-01188178",
+        "timestamp": 1796217681962,
+        "postedAt": 1796217681962
+      },
+      {
+        "headline": "Inside Bessent's Push To Hit Iran's Next Economic Pressure Point",
+        "url": "https://www.dailywire.com/news/exclusive-how-hard-did-trumps-treasury-hit-iran-check-the-thermostat",
+        "timestamp": 1796296424000,
+        "photo": true,
+        "postedAt": 1796302538358,
+        "image": "/img/politics-0.jpg"
+      },
+      {
+        "headline": "Trump's Approval Rating Shifts On 10 Key Issues In New Poll",
+        "url": "https://www.msn.com/en-us/news/other/trump-s-approval-rating-changes-direction-on-10-key-issues-in-new-poll/ar-AA2iMsX5",
+        "timestamp": 1796264744000,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Right-Wing Agitator Jake Lang Kicked Out Of Pistons Game On Muslim Heritage Night",
+        "url": "https://www.woodtv.com/news/michigan/right-wing-agitator-kicked-out-of-pistons-game-on-muslim-heritage-night/",
+        "timestamp": 1796142776000,
+        "photo": true,
+        "postedAt": 1796302538358
+      },
+      {
+        "headline": "Did John Cornyn Vote For James Talarico? His Answer Irritated Voters",
+        "url": "https://townhall.com/news/mattvespa/2026/12/02/did-john-cornyn-vote-for-james-talarico-his-response-was-annoying-n2687263",
+        "timestamp": 1796212500000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Sen. Britt Talks Midterm Losses, 2028 Strategy Over Alabama BBQ",
+        "url": "https://www.politico.com/video/2026/12/02/sen-britt-talks-midterm-losses-and-2028-strategy-over-alabama-bbq-2242954",
+        "timestamp": 1796207065000,
+        "photo": true,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Freshman Rep. Hamawy's New Comms Hire Drew Fire Over 'Jewish Supremacy' Remarks",
+        "url": "https://freebeacon.com/democrats/blind-sheikhs-former-aide-adam-hamawy-newly-elected-to-congress-hires-radical-police-hating-comms-director-who-denounces-jewish-supremacy/",
+        "timestamp": 1796205941000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796214128992,
+        "image": "/img/politics-3.jpg"
+      },
+      {
+        "headline": "Democrats Eye $46 Billion Welfare Spending To Counter AI 'Dislocation'",
+        "url": "https://freebeacon.com/democrats/democrats-eye-46-billion-welfare-spending-blowout-to-combat-ai-dislocation/",
+        "timestamp": 1796205941000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Democrats' Push To Strip John Wayne's Name From Airport",
+        "url": "https://thefederalist.com/2026/12/01/dems-move-to-take-john-waynes-name-off-airport-is-a-humiliation-ritual-targeting-americans/",
+        "timestamp": 1796127581000,
+        "photo": true,
+        "postedAt": 1796129141773,
+        "image": "/img/politics-7.jpg"
+      },
+      {
+        "headline": "Mississippi's New Democratic Senator Breaks With Party On Visas",
+        "url": "https://townhall.com/news/mattvespa/2026/12/01/mississippis-new-dem-senator-sounds-awfully-republican-regarding-visas-n2687226",
+        "timestamp": 1796126100000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Colorado Gov. Polis Signed Kids Up For Trump Savings Program",
+        "url": "https://townhall.com/news/mattvespa/2026/12/01/progressive-colorado-governor-signed-his-kids-up-for-this-trump-initiative-n2687176",
+        "timestamp": 1796124600000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "NYC Billionaires Face Next Court Battle Over Pied-A-Terre Tax",
+        "url": "https://nypost.com/2026/12/01/us-news/nycs-pied-a-terre-tax-faces-next-huge-court-battle-against-billionaires/",
+        "timestamp": 1796122800000,
+        "photo": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Lame-Duck Lawmakers Plot $50 Million Annual Nonprofit Giveaway",
+        "url": "https://www.dailywire.com/news/lame-duck-lawmakers-plot-50-million-annual-taxpayer-giveaway-to-an-untouchable-nonprofit",
+        "timestamp": 1796119440000,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Netanyahu Backed Off Iran Strike After Failing To Get US Backing",
+        "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7",
+        "timestamp": 1796119560000,
+        "feature": true,
+        "postedAt": 1796129141773
+      },
+      {
+        "headline": "Trump Pledges To 'Clean Up' Virginia County Over Illegal Immigration, Crime",
+        "url": "https://thefederalist.com/2026/12/02/trump-pledges-to-clean-up-virginia-county-overrun-by-illegals-and-crime/",
+        "timestamp": 1796212147000,
+        "postedAt": 1796214128992
+      },
+      {
+        "headline": "Alaska Finalizes Its 2026 Midterm Election Results",
+        "url": "https://apnews.com/projects/elections-2026/alaska-results/",
+        "timestamp": 1796112000000,
+        "postedAt": 1796302538358
+      }
+    ]
+  },
+  "polls": [
+    {
+      "name": "Trump Approval",
+      "value": "38%/60%",
+      "sub": "",
+      "url": "https://ballotpedia.org/Ballotpedia's_Polling_Index:_Presidential_approval_rating",
+      "asOf": "December 2, 2026"
+    },
+    {
+      "name": "Generic Congressional Vote",
+      "value": "Dem +8",
+      "sub": "",
+      "url": "https://www.realclearpolling.com/polls/state-of-the-union/generic-congressional-vote",
+      "asOf": "Nov 3, 2026"
+    },
+    {
+      "name": "Right Direction",
+      "value": "29%",
+      "sub": "",
+      "url": "https://www.rasmussenreports.com/public_content/politics/mood_of_america/right_direction_or_wrong_track",
+      "asOf": "Nov 24, 2026"
+    }
+  ],
+  "balance": {
+    "left": 600,
+    "right": 736,
+    "independent": 0,
+    "days": 30,
+    "total": 1336,
+    "pctLeft": 45,
+    "pctRight": 55
+  }
+}
