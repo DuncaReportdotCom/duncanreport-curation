@@ -1,0 +1,522 @@
+{
+  "lastUpdated": 1796473591511,
+  "heroSetDate": "2026-12-05",
+  "hero": {
+    "headline": "MILITANTS KILL 5, HOLD HOSTAGES AT PAKISTAN GOLD MINE AS 950 RESCUED",
+    "url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+    "sublinks": [
+      {
+        "text": "Pakistani Official Says Attack Hit Remote Balochistan Mine Camp",
+        "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+      },
+      {
+        "text": "Fighters Seized Foreign And Local Workers In Overnight Raid On Copper-Gold Mine",
+        "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+      }
+    ],
+    "postedAt": 1796473591511,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "MI6 CHIEF'S RARE WARNING ON RUSSIA AND AI",
+      "stories": [
+        {
+          "headline": "AI In Warfare Is Bringing The Frontline Closer To Home, MI6 Chief Warns",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "timestamp": 1796470320000,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "UK Spy Chief Warns Of AI Peril, Says Conflict With Russia Not 'Inexorable'",
+          "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+          "timestamp": 1796469511000,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "Britain Isn't Seeking 'Strategic Defeat' On Russia, UK Spy Chief Says",
+          "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/",
+          "timestamp": 1796469420000,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "MI6 Chief Urges AI Crisis Hotlines For 'Unprecedented Danger'",
+          "url": "https://inews.co.uk/news/politics/west-ai-crisis-hotline-china-unprecedented-danger-mi6-chief-4952931",
+          "timestamp": 1796462705000,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "Russia Pummels Kyiv With Ballistic Missiles, Killing Two, Wounding 17",
+          "url": "https://www.breitbart.com/europe/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-two-and-wounding-17/",
+          "timestamp": 1796472730000,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "Crimean Bridge Attacked Again, Russian Official Says",
+          "url": "https://www.dw.com/en/crimean-bridge-has-been-attacked-again-russian-official-says/a-79986700?maca",
+          "timestamp": 1796466320000,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "Ukraine's Battlefield Tech Gives Rare Edge Heading Into Bleak Winter",
+          "url": "https://www.cnn.com/2026/12/05/europe/ukraine-russia-operation-bear-trap-intl",
+          "timestamp": 1796446816000,
+          "postedAt": 1796473591511
+        }
+      ]
+    },
+    {
+      "title": "IRAN WAR: HORMUZ TENSIONS ESCALATE",
+      "stories": [
+        {
+          "headline": "Iran Claims More Tankers Struck By Sea Mines In Strait Of Hormuz Despite US Protection",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "timestamp": 1796297940000,
+          "feature": true,
+          "postedAt": 1796301279046
+        },
+        {
+          "headline": "ISW: Iran War Update Tracks Latest Military Developments",
+          "url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+          "timestamp": 1796276141000,
+          "postedAt": 1796301279046
+        },
+        {
+          "headline": "Report: US Army Made 'Every Effort' To Prevent Deaths From Iranian Drone Strike In Kuwait",
+          "url": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
+          "timestamp": 1796266260000,
+          "postedAt": 1796301279046
+        },
+        {
+          "headline": "US F-16 Crashes Into Strait Of Hormuz, Trump Confirms Pilot Rescued",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208",
+          "timestamp": 1796463328000,
+          "feature": true,
+          "postedAt": 1796473591511
+        },
+        {
+          "headline": "Trump Strongly Defends Iran War Even After Midterms Drubbing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+          "timestamp": 1796438280000,
+          "postedAt": 1796473591511
+        }
+      ]
+    },
+    {
+      "title": "INDONESIA'S PAPUA UNREST TURNS DEADLY",
+      "stories": [
+        {
+          "headline": "Indonesia's Deadly Papuan Riots: Why Now?",
+          "url": "https://www.afp.com/en/indonesias-deadly-papuan-riots-why-now",
+          "timestamp": 1796385752000,
+          "postedAt": 1796387043016
+        },
+        {
+          "headline": "Indonesian Police Report At Least 62 Killed In Papua Unrest",
+          "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+          "timestamp": 1796371697000,
+          "postedAt": 1796387043016
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA'S HUANG FACES SENATE GRILLING, GLOBAL FALLOUT",
+      "stories": [
+        {
+          "headline": "Nvidia Investors Ignore Huang Senate Drama As Earnings Boom",
+          "url": "https://www.channelnewsasia.com/world/nvidia-ceo-jensen-huang-senate-hearing-analysts-reaction-6604731",
+          "timestamp": 1796383885000,
+          "postedAt": 1796387043016
+        },
+        {
+          "headline": "The Public Interrogation Of Jensen Huang",
+          "url": "https://www.bbc.com/news/articles/cw1l0r63np6qo",
+          "timestamp": 1796382031000,
+          "postedAt": 1796387043016
+        },
+        {
+          "headline": "Under Fire In Washington, Nvidia's Huang Finds Sympathy In China",
+          "url": "https://www.reuters.com/world/china/under-fire-washington-nvidias-huang-finds-sympathy-china-2026-12-04/",
+          "timestamp": 1796381197000,
+          "postedAt": 1796387043016
+        },
+        {
+          "headline": "Senators Grill Jensen Huang On AI Threat To Encryption, Strait Of Hormuz Fighting",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064745/senators-grill-jensen-huang-ai-threat-to-encryption-strait-of-hormuz-fighting",
+          "timestamp": 1796381194000,
+          "postedAt": 1796387043016
+        },
+        {
+          "headline": "OECD Warns World Economy Faces AI Crash And Middle East War Risks",
+          "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+          "timestamp": 1796383380000,
+          "postedAt": 1796387043016
+        }
+      ]
+    },
+    {
+      "title": "SPAIN'S RIGHT AND FAR RIGHT NEGOTIATE NEW GOVERNMENT",
+      "stories": [
+        {
+          "headline": "Spain's Far Right Clashes With Business Lobby Over Migrant Workers",
+          "url": "https://www.politico.eu/article/spain-far-right-vox-clashes-with-major-business-lobby-ceoe-over-migrant-workers/",
+          "timestamp": 1796299800000,
+          "postedAt": 1796301279046
+        },
+        {
+          "headline": "Spain's Right, Far Right Begin Talks To Form Next Government",
+          "url": "https://www.afp.com/en/spanish-right-far-right-begin-talks-form-next-govt",
+          "timestamp": 1796296691000,
+          "feature": true,
+          "postedAt": 1796301279046
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Eisenkot Plans To Declare He Can Form Government Without Haredi Deal",
+        "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/",
+        "timestamp": 1796463421000,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Could France Trigger Europe's Next Financial Crisis?",
+        "url": "https://www.dw.com/en/could-france-trigger-europes-next-financial-crisis/video-80146819",
+        "timestamp": 1796472071000,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "US Says It Deported A Nicaraguan To Mexico; He Ended Up In Africa",
+        "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+        "timestamp": 1796464800000,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Dozens Killed As Truck Catches Fire Inside Chinese Tunnel",
+        "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833",
+        "timestamp": 1796460631000,
+        "photo": true,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Hezbollah Supporters Block Beirut Roads Over Weapons Dispute",
+        "url": "https://www.nbcnews.com/world/lebanon/hezbollah-supporters-block-beirut-roads-tension-rises-weapons-case-rcna612889",
+        "timestamp": 1796419921000,
+        "postedAt": 1796473591511,
+        "image": "/img/world-4.jpg"
+      },
+      {
+        "headline": "King Felipe Calls On Brussels To Defend Ceuta As EU's 'Southern Border'",
+        "url": "https://www.breitbart.com/europe/2026/12/04/spanish-king-felipe-vi-calls-brussels-to-defend-ceuta-and-melilla-as-europes-southern-border/",
+        "timestamp": 1796386499000,
+        "postedAt": 1796387043016,
+        "image": "/img/world-5.jpg"
+      },
+      {
+        "headline": "More Than 3,000 'Honour-Based' Crimes Recorded In Britain, Including FGM",
+        "url": "https://www.breitbart.com/europe/2026/12/04/more-than-3000-honour-based-crimes-recorded-in-britain-including-female-genital-mutilation/",
+        "timestamp": 1796385314000,
+        "postedAt": 1796387043016,
+        "image": "/img/world-6.jpg"
+      },
+      {
+        "headline": "Ethiopia's PM Abiy To Become President Following Constitutional Changes",
+        "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/",
+        "timestamp": 1796381511000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "Five Staff Dead At Russian Nuclear Arms Research Facility",
+        "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+        "timestamp": 1796380615000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "'Groundbreaking' Japan Court Ruling Recognises Overseas Same-Sex Marriage",
+        "url": "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/",
+        "timestamp": 1796380520000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "Le Pen Vows To Revoke France's Recognition Of Palestinian State If Elected",
+        "url": "https://www.breitbart.com/europe/2026/12/03/le-pen-says-would-revoke-french-recognition-of-palestinian-state-if-elected/",
+        "timestamp": 1796303991000,
+        "postedAt": 1796305146784
+      },
+      {
+        "headline": "EU Countries Agree To Curb Visas For Russian Tourists 'To The Minimum'",
+        "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+        "timestamp": 1796295914000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Mongolian President Khurelsukh To Resign Amid Corruption Allegations",
+        "url": "https://www.dw.com/en/mongolian-president-khurelsukh-to-resign-amid-corruption-allegations/a-79964717?maca",
+        "timestamp": 1796294748000,
+        "photo": true,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Trump Wants ICC To Change Rome Statute Rules, Sparking Controversy",
+        "url": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial",
+        "timestamp": 1796274519000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Nobel Peace Prize Chair Ousted In Shock Move Days Before Ceremony",
+        "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair",
+        "timestamp": 1796265780000,
+        "photo": true,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "NATO Allies Divided Over How Far To Respond To Russia",
+        "url": "https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/",
+        "timestamp": 1796250780000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Eastern Europe Not Ready For Mass Casualties, Estonian Health Chief Warns",
+        "url": "https://www.politico.eu/article/europe-mass-casualty-preparedness-birgit-lao/",
+        "timestamp": 1796216008000,
+        "postedAt": 1796216563825
+      }
+    ],
+    "center": [
+      {
+        "headline": "Gambia's Barrow Seeks Third Term As President",
+        "url": "https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/",
+        "timestamp": 1796471890000,
+        "photo": true,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "As China's Population Ages, A Young, Growing India Eyes The Future",
+        "url": "https://amp.dw.com/en/as-chinas-population-ages-a-young-and-growing-india-eyes-the-future/video-80145176",
+        "timestamp": 1796469330000,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "UK Inheritance Tax Changes Fuel Boom In Family Gifts To Grandchildren",
+        "url": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+        "timestamp": 1796466060000,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Sudan's War Looms Over The Race To Lead The United Nations",
+        "url": "https://www.clickorlando.com/business/2026/12/02/united-arab-emirates-quits-us-led-sudan-peace-group-citing-lack-of-consensus-as-war-grinds-on/",
+        "timestamp": 1796446878000,
+        "postedAt": 1796473591511,
+        "image": "/img/world-3.jpg"
+      },
+      {
+        "headline": "Shipwreck Off Cuba's North Coast Kicks Off 'Treasure' Hunt",
+        "url": "https://www.reuters.com/world/americas/shipwreck-off-cubas-north-coast-kicks-off-treasure-hunt-2026-12-04/",
+        "timestamp": 1796433154000,
+        "photo": true,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Benjamin Day Sentenced To 25 Years For Dexter-Style Murder Of Maria Saceanu",
+        "url": "https://www.bbc.com/news/live/cmqx52y077r2t?page",
+        "timestamp": 1796423661000,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Allies To Discuss Targeting Fuel Supplies To Russia, France Says",
+        "url": "https://www.reuters.com/world/allies-discuss-targeting-fuel-supplies-russia-france-says-2026-12-04/",
+        "timestamp": 1796381804000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "Iran-Linked Hackers Steal US Inmate Data, Send Bomb Threats To Jails",
+        "url": "https://www.reuters.com/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/",
+        "timestamp": 1796383438000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "Indian Stocks Rise, Bonds Fall As RBI Intensifies Inflation Fight With Jumbo Hike",
+        "url": "https://www.reuters.com/world/india/indian-shares-set-open-higher-ahead-expected-rbi-rate-hike-2026-12-04/",
+        "timestamp": 1796381027000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "Ex-Husband, Two Former In-Laws Convicted Of Murdering Hong Kong Socialite Abby Choi",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+        "timestamp": 1796378691000,
+        "photo": true,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "France Set For Hottest Year On Record After Heatwaves",
+        "url": "https://www.rfi.fr/en/france/20261203-france-is-set-for-its-hottest-year-on-record-after-heatwaves-and-wildfires",
+        "timestamp": 1796304272000,
+        "postedAt": 1796305146784
+      },
+      {
+        "headline": "India's Upper House Passes Divisive Parliament Expansion Bill",
+        "url": "https://www.dw.com/en/india-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171",
+        "timestamp": 1796297151000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "UK Bans Public Sector From Paying Off Ransomware Hackers",
+        "url": "https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers/",
+        "timestamp": 1796294760000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Cubans Brave The Sea To Scavenge Goods From Sunken Cargo Ship",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+        "timestamp": 1796280171000,
+        "photo": true,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Court Upholds Five-Year Sentence For Former South Korean First Lady",
+        "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951",
+        "timestamp": 1796270880000,
+        "photo": true,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "EU Naval Force Boards Vessel, Tightening Net On Russian Shadow Fleet",
+        "url": "https://www.nbcnews.com/world/europe/eu-naval-force-boards-vessel-indian-ocean-tightening-net-russian-shado-rcna612496",
+        "timestamp": 1796251041000,
+        "postedAt": 1796301279046,
+        "image": "/img/world-7.jpg"
+      },
+      {
+        "headline": "Brazil's Economy Shrinks As New Security Law Advances",
+        "url": "https://www.riotimesonline.com/the-big-read-brazil-3-december-2026/",
+        "timestamp": 1796250840000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Spanish Police Ask To Investigate Outgoing PM Pedro Sánchez",
+        "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations",
+        "timestamp": 1796283180000,
+        "postedAt": 1796301279046
+      }
+    ],
+    "right": [
+      {
+        "headline": "FRANCE SUMMONS RUSSIAN ENVOY OVER 'FAKE' MACRON-BURNHAM CALL TRANSCRIPT",
+        "url": "https://www.rfi.fr/en/france/20261204-france-summons-russian-envoy-over-macron-burnham-fake-transcript",
+        "timestamp": 1796387043016,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "France Expels Swedish Academic Over Alleged Praise Of Oct. 7 Attacks",
+        "url": "https://www.breitbart.com/europe/2026/12/05/france-expels-swedish-academic-over-alleged-praise-of-oct-7-attacks/",
+        "timestamp": 1796472664000,
+        "postedAt": 1796473591511,
+        "image": "/img/world-2.jpg"
+      },
+      {
+        "headline": "TSMC To Boost US Investment By $100 Billion As Trump Breaks Ground In Arizona",
+        "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+        "timestamp": 1796470935000,
+        "photo": true,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Bali's Garbage Crisis: A Paradise Drowning In Waste",
+        "url": "https://www.dw.com/en/balis-garbage-crisis-a-paradise-drowning-in-waste/video-80148935",
+        "timestamp": 1796467242000,
+        "photo": true,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "Chained Monkeys Filmed Picking Coconuts Spark Calls For Thai Milk Ban",
+        "url": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk",
+        "timestamp": 1796437800000,
+        "photo": true,
+        "postedAt": 1796473591511
+      },
+      {
+        "headline": "GERMANY SUMMONS RUSSIAN AMBASSADOR AFTER 'PROVOCATIVE' STRIKE NEAR KYIV EMBASSY",
+        "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/",
+        "timestamp": 1796305146784,
+        "postedAt": 1796305146784
+      },
+      {
+        "headline": "Philippines' Duterte Takes The Stand In 'Politicised' Impeachment Trial",
+        "url": "https://www.reuters.com/world/asia-pacific/philippine-vice-president-duterte-set-take-stand-impeachment-trial-2026-12-03/",
+        "timestamp": 1796382942000,
+        "photo": true,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "New Cultural Row Between Morocco And Algeria Over UNESCO Ceramic Art Listing",
+        "url": "https://www.africanews.com/amp/2026/12/04/new-cultural-row-between-morocco-and-algeria-over-unesco-ceramic-art-listing/",
+        "timestamp": 1796380612000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "They Left Iraq For A Better Life. They Died On The Front Lines Of Russia's War",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+        "timestamp": 1796378400000,
+        "postedAt": 1796387043016
+      },
+      {
+        "headline": "RUSSIAN STRIKES KILL AT LEAST 24 ACROSS UKRAINE, FOUR DEAD IN KYIV MALL ATTACK",
+        "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-",
+        "timestamp": 1796301279046,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Bitcoin Tumbles Nearly 14% As Encryption Alert Spooks Markets",
+        "url": "https://www.afp.com/en/bitcoin-tumbles-nearly-14-encryption-alert-dents-sentiment",
+        "timestamp": 1796304037000,
+        "postedAt": 1796305146784
+      },
+      {
+        "headline": "Six Israeli MPs Defect From Bennett's Party, Enter Talks With Eisenkot",
+        "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot",
+        "timestamp": 1796297850000,
+        "photo": true,
+        "postedAt": 1796301279046,
+        "image": "/img/world-0.jpg"
+      },
+      {
+        "headline": "Italy To Open State-Funded Savings Account For Every Child Born From 2027",
+        "url": "https://www.breitbart.com/europe/2026/12/03/italy-to-open-state-funded-savings-account-for-every-child-born-from-2027/",
+        "timestamp": 1796296129000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "AI-Manipulated Video Falsely Claims Indian Spokesperson Announced Hasina's Death",
+        "url": "https://factcheck.afp.com/doc.afp.com.D96G4WE",
+        "timestamp": 1796296058000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Nepal Declares Nearly 3,915 Dead Months After Himalayan Flash Flood",
+        "url": "https://www.dw.com/en/nepal-declares-3915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183",
+        "timestamp": 1796275261000,
+        "photo": true,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "Why China Rolled Out The Red Carpet For Kim Jong Un",
+        "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+        "timestamp": 1796266327000,
+        "postedAt": 1796301279046
+      },
+      {
+        "headline": "BBC Loses Urgent Appeal To Dismiss Trump's $10bn Defamation Lawsuit",
+        "url": "https://www.breitbart.com/europe/2026/12/02/bbc-loses-urgent-appeal-to-have-trumps-10bn-defamation-lawsuit-dismissed/",
+        "timestamp": 1796215792000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796216563825,
+        "image": "/img/world-1.jpg"
+      }
+    ]
+  }
+}
