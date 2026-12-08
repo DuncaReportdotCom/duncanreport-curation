@@ -1,0 +1,439 @@
+{
+  "lastUpdated": 1796734547702,
+  "heroSetDate": "2026-12-08",
+  "hero": {
+    "headline": "NEW YORK'S FIRST CIVIL RIGHTS MUSEUM OPENS ON HARLEM'S 125TH STREET",
+    "url": "https://nul.org/news/national-urban-league-opens-new-yorks-first-civil-rights-museum",
+    "sublinks": [],
+    "postedAt": 1796734547702,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "2027 AWARDS SEASON TAKES SHAPE",
+      "stories": [
+        {
+          "headline": "2027 Golden Globe Nominations Announced",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/golden-globes-2027-nominations-full-list-1235670206/",
+          "timestamp": 1796646644000,
+          "postedAt": 1796648788268
+        },
+        {
+          "headline": "'Possible Love' Wins Best Picture At LA Film Critics Awards",
+          "url": "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/",
+          "timestamp": 1796601300000,
+          "postedAt": 1796648788268
+        }
+      ]
+    },
+    {
+      "title": "SNL: AMANDA SEYFRIED HOSTS WITH MEAN GIRLS TWIST",
+      "stories": [
+        {
+          "headline": "SNL: Amanda Seyfried's Ghost Story Sketch Falls Flat, Critics Say",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-amanda-seyfried-ghost-story-is-scary-bad-1235670483/",
+          "timestamp": 1796542912000,
+          "postedAt": 1796561720534
+        },
+        {
+          "headline": "SNL: Amanda Seyfried Gives Mean Girls' Elizabeth Holmes Twist, Sings Mamma Mia",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/",
+          "timestamp": 1796535416000,
+          "postedAt": 1796561720534
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "UK: The £50 Whisky Named Best In The World",
+        "url": "https://www.esquire.com/uk/food-drink/a74629249/best-whisky-2026/",
+        "timestamp": 1796730973000,
+        "photo": true,
+        "postedAt": 1796734547702,
+        "image": "/img/life-culture-2.jpg"
+      },
+      {
+        "headline": "New York Times Sues Elon Musk's SpaceX Over Grok Copyright Claims",
+        "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+        "timestamp": 1796729734000,
+        "feature": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "The Costume Secrets Behind Netflix's 'Pride And Prejudice'",
+        "url": "https://www.esquire.com/uk/style/a74630882/pride-and-prejudice-costumes/",
+        "timestamp": 1796728273000,
+        "photo": true,
+        "postedAt": 1796734547702,
+        "image": "/img/life-culture-3.jpg"
+      },
+      {
+        "headline": "The Secret To Silkier Cheese Sauces Comes In A Can",
+        "url": "https://www.seriouseats.com/evaporated-milk-love-letter-12354852",
+        "timestamp": 1796727600000,
+        "photo": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Mariah Carey, John Legend, Lainey Wilson Join Super Bowl LXI Lineup",
+        "url": "https://www.espn.com/nfl/story/_/id/50718972/super-bowl-lxi-adds-mariah-carey-john-legend-lainey-wilson",
+        "timestamp": 1796699760000,
+        "photo": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Mountain Lion Lurks In Bushes As California Schoolgirl Strolls By",
+        "url": "https://nypost.com/2026/12/07/us-news/terrifying-moment-young-schoolgirl-strolls-past-massive-mountain-lion-lurking-in-bushes-on-affluent-california-street/",
+        "timestamp": 1796697300000,
+        "photo": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "We're Getting Closer To The Greatest Discovery In History",
+        "url": "https://www.realclearscience.com/video/2026/12/08/were_getting_closer_to_the_greatest_discovery_in_history_1225216.html",
+        "timestamp": 1796680342000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "'Wheel Of Fortune' Contestant Sets Record With $193,000 Win",
+        "url": "https://www.tvinsider.com/1307558/wheel-of-fortune-contestant-sets-new-record-with-193000-win/",
+        "timestamp": 1796662004000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Poetry Review: Were Roman Poets Secretly Queer?",
+        "url": "https://artsfuse.org/338609/poetry-review-dorothy-parker-was-right-roman-poets-were-queer/",
+        "timestamp": 1796659670000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Meta's AI Companion 'Muse' Arrives In The EU",
+        "url": "https://shattered.io/meta-muse-ai-agent-shelved-smartwatches-phone-like-device-zero-dates-dec-5/",
+        "timestamp": 1796647799000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Owen Wilson's Golf Coach Shares 6 Moves For A Stronger Swing",
+        "url": "https://www.menshealth.com/fitness/a74412395/owen-wilson-stick-golf-moves/",
+        "timestamp": 1796642940000,
+        "photo": true,
+        "postedAt": 1796648788268,
+        "image": "/img/life-culture-7.jpg"
+      },
+      {
+        "headline": "Ancient Indigenous Art Of Grass Weaving Still Yields Striking Beauty",
+        "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+        "timestamp": 1796641260000,
+        "photo": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Broadway's 'Galileo' Review: Raúl Esparza Gets Lost In Space",
+        "url": "https://1minutecritic.com/galileo-broadway-raul-esparza-review/",
+        "timestamp": 1796617968000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "UK: Kate Hints At Cancer Struggle In Christmas Service Message",
+        "url": "https://www.independent.co.uk/news/uk/home-news/kate-middleton-cancer-christmas-message-b3097587.html",
+        "timestamp": 1796594400000,
+        "photo": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Minimalist Composer La Monte Young Dies At 91",
+        "url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+        "timestamp": 1796568960000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Your Brain Is Begging You To Memorize Something",
+        "url": "https://www.insidehook.com/mental-health/your-brain-begging-you-memorize-something",
+        "timestamp": 1796560800000,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Could Iguanas Hold A Treatment For West Nile And Dengue?",
+        "url": "https://www.npr.org/player/embed/nx-s1-6066552/nx-s1-10029494",
+        "timestamp": 1796558558000,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Marlyne Barrett, Star Of 'Chicago Med,' Dies At 48",
+        "url": "https://ktla.com/entertainment/chicago-med-star-marlyne-barrett-dies/",
+        "timestamp": 1796521035000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Roscoe's House Of Chicken 'N Waffles Chain Shutting Down",
+        "url": "https://abc7.com/story/los-angeles-staple-restaurant-chain-roscoes-house-chicken-waffles-announces-is-suspending-operations/20122885/",
+        "timestamp": 1796520120000,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Glenn Close And John Malkovich Reunite To Revisit 'Dangerous Liaisons' Set Stories",
+        "url": "https://variety.com/2026/film/features/glenn-close-john-malkovich-hunger-games-vile-characters-1236965255/",
+        "timestamp": 1796479200000,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Scientists Find Fish From The 1800s Still Swimming In American River",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+        "timestamp": 1796406846000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796561720534
+      }
+    ],
+    "center": [
+      {
+        "headline": "2027 MotorTrend Truck Of The Year: Meet The Contenders",
+        "url": "https://www.motortrend.com/features/2027-motortrend-truck-of-the-year-the-contenders",
+        "timestamp": 1796731458000,
+        "photo": true,
+        "postedAt": 1796734547702,
+        "image": "/img/life-culture-1.jpg"
+      },
+      {
+        "headline": "Laptops In 2026 Are All About The Haves And Have-Nots",
+        "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+        "timestamp": 1796731200000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "We Need To Rethink Global Capitalism To See Asia's Role",
+        "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+        "timestamp": 1796727678000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Michael Jackson's 'Thriller' Jacket Sells For Over $13 Million",
+        "url": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
+        "timestamp": 1796694760000,
+        "photo": true,
+        "feature": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "LA Police Swarm $88M Bel Air Mansion After Break-In, Arrest Three",
+        "url": "https://abc7.com/post/burglary-suspects-custody-barricade-situation-bel-air-mega-mansion/20129361/",
+        "timestamp": 1796690054000,
+        "photo": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Golden Globes Snubs And Surprises, From Tom Cruise To 'You Can See Everything'",
+        "url": "https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything",
+        "timestamp": 1796672787000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "JENNIFER HUDSON WOWS VATICAN CHRISTMAS CONCERT, POPE LEO JOINS IN ON 'RESPECT'",
+        "url": "https://apnews.com/article/jennifer-hudson-pope-chicago-aretha-franklin-7941372a037b553b319f96be27a5faf1",
+        "timestamp": 1796561720534,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "This 1579 Best-Seller Offered Advice On Everything From Weight Loss To Alchemy",
+        "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+        "timestamp": 1796645700000,
+        "photo": true,
+        "postedAt": 1796648788268,
+        "image": "/img/life-culture-5.jpg"
+      },
+      {
+        "headline": "The Biggest Video Game Of The Year Is Built From Tiniest Details",
+        "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
+        "timestamp": 1796644800000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "New Nissan Skyline Teased At NISMO Festival, Previews Infiniti Q50 Revival",
+        "url": "https://www.motortrend.com/news/nissan-skyline-prototype-at-nismo-fest-infiniti-q50",
+        "timestamp": 1796641548000,
+        "photo": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "11 Easy Sheet-Pan Dinners For Busy Holiday Nights",
+        "url": "https://www.seriouseats.com/sheet-pan-dinners-for-busiest-weeks-in-december-12350073",
+        "timestamp": 1796641200000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Done With Spotify Wrapped? Meet Its New Copycats",
+        "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "timestamp": 1796572800000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Nantucket's Christmas Stroll Has Turned Into A Day-Drinking Banger",
+        "url": "https://nantucketcurrent.com/news/stroll-in-the-spotlight-nantuckets-holiday-celebration-called-out-in-new-york-times-feature",
+        "timestamp": 1796551326000,
+        "photo": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Paris Museums Mark 100 Years Since Monet's Death",
+        "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death",
+        "timestamp": 1796464912000,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Nationwide Gaps Found In Water Quality Monitoring, Researchers Say",
+        "url": "https://www.wlrn.org/environment/2026-12-04/gaps-found-in-water-quality-monitoring-nationwide-florida-researchers-discover",
+        "timestamp": 1796388960000,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Researchers Build AI 'Judge' To Grade AI-Written Patient Summaries",
+        "url": "https://www.epic.com/epic/post/university-of-wisconsin-researchers-build-ai-tool-to-grade-ai-written-patient-summaries/",
+        "timestamp": 1796328405000,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Inside The New Age Of AI Paranoia",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+        "timestamp": 1796646600000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "AI Will Never Repress The Human Spirit, Essay Argues",
+        "url": "https://www.spiked-online.com/2026/12/07/ai-will-never-repress-the-human-spirit/",
+        "timestamp": 1796643955000,
+        "postedAt": 1796648788268
+      }
+    ],
+    "right": [
+      {
+        "headline": "SCIENTISTS DISCOVER HIDDEN WAY TO CONTROL BLOOD SUGAR WITHOUT INSULIN",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
+        "timestamp": 1796648788268,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Joseph Baena Shares His 8-Move Workout For A Wider Back",
+        "url": "https://www.menshealth.com/uk/workouts/a74638676/joseph-baena-back-triceps-workout/",
+        "timestamp": 1796731766000,
+        "photo": true,
+        "postedAt": 1796734547702,
+        "image": "/img/life-culture-0.jpg"
+      },
+      {
+        "headline": "How Todd Snyder Became One Of Menswear's Biggest Names",
+        "url": "https://www.esquire.com/style/mens-fashion/a74076270/todd-snyder-15-anniversary-interview/",
+        "timestamp": 1796731218000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Instagram Will Alert Parents When Teens Contact Suspected Sextortion Scammers",
+        "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+        "timestamp": 1796731200000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "A History Of Eco-Drive Watch Technology",
+        "url": "https://www.insidehook.com/watches/history-eco-drive-technology",
+        "timestamp": 1796728200000,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Banksy's Security-Camera Tribute Honors Michael Caine",
+        "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/banksy-sees-eyes-michael-caine-security-cameras-tribute-british-actor-rcna613454",
+        "timestamp": 1796722195000,
+        "photo": true,
+        "feature": true,
+        "postedAt": 1796734547702,
+        "image": "/img/life-culture-4.jpg"
+      },
+      {
+        "headline": "Beach Boys' Mike Love Cause Of Death Revealed",
+        "url": "https://deadline.com/2026/12/mike-love-cause-of-death-beach-boys-1237243644/",
+        "timestamp": 1796686080000,
+        "photo": true,
+        "postedAt": 1796734547702
+      },
+      {
+        "headline": "Tesla And SpaceX Scrap Their Planned Mega-Merger",
+        "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+        "timestamp": 1796645643000,
+        "feature": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "The Art Of Getting Away In Style",
+        "url": "https://www.esquire.com/uk/design/a74424249/lepas-l8-review/",
+        "timestamp": 1796644071000,
+        "photo": true,
+        "postedAt": 1796648788268,
+        "image": "/img/life-culture-6.jpg"
+      },
+      {
+        "headline": "Build A Stronger Lower Back For Bigger Lifts, Trainer Says",
+        "url": "https://www.menshealth.com/uk/building-muscle/train-smarter/a74576610/charles-poliquin-lower-back-workout/",
+        "timestamp": 1796641456000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "'Spider-Man: Beyond The Spider-Verse' Trailer Reveals Miles Morales Trapped In Wrong Universe",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/",
+        "timestamp": 1796633375000,
+        "photo": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Country Singer-Songwriter Jeanne Pruett Dies At 91",
+        "url": "https://fox17.com/news/local/country-singer-and-songwriter-jeanne-pruett-passes-away-at-91",
+        "timestamp": 1796597984000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Ella Langley On How A Feeling Becomes A Hit Song",
+        "url": "https://www.yahoo.com/entertainment/music/articles/ella-langley-feeling-becomes-hit-151836961.html",
+        "timestamp": 1796570316000,
+        "photo": true,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "Why Do Animals Investigate Their Dead? Horse Study Offers A Clue",
+        "url": "https://phys.org/news/2026-12-animals-dead-horse.html",
+        "timestamp": 1796508001000,
+        "postedAt": 1796648788268
+      },
+      {
+        "headline": "The Joy Of Sharing Old Favorites With The People You Love",
+        "url": "https://www.buzzfeed.com/joyannjeffrey/shocking-secrets-about-celebrities",
+        "timestamp": 1796558400000,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "Charles Poliquin's 3 Key Moves For A Stronger Lower Back",
+        "url": "https://www.menshealth.com/uk/building-muscle/train-smarter/a74576610/charles-poliquin-lower-back-workout/",
+        "timestamp": 1796555090000,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "How Spencer Matthews Trained To Run A Sub-2:45 Marathon At 38",
+        "url": "https://www.menshealth.com/uk/fitness/cardio-exercise/a74611590/spencer-matthews-valencia-marathon-training/",
+        "timestamp": 1796550254000,
+        "photo": true,
+        "postedAt": 1796561720534
+      },
+      {
+        "headline": "A Culture Critic On What's Wrong With Julia Roberts Interviewing Taylor Swift",
+        "url": "https://www.independent.co.uk/arts-entertainment/music/features/taylor-swift-julia-roberts-interview-b3097260.html",
+        "timestamp": 1796466480000,
+        "postedAt": 1796561720534
+      }
+    ]
+  }
+}
