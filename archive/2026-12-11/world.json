@@ -1,0 +1,509 @@
+{
+  "lastUpdated": 1796992204862,
+  "heroSetDate": "2026-12-11",
+  "hero": {
+    "headline": "FOUR KILLED IN KYIV CAR BOMBING AS RUSSIAN STRIKES HIT UKRAINE POWER GRID",
+    "url": "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/",
+    "sublinks": [
+      {
+        "text": "Car explodes and burns in central Kyiv as missile strikes also hit the power grid",
+        "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+      },
+      {
+        "text": "Kyiv Independent: deadly Chernihiv shopping mall strike is a 'vile war crime'",
+        "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
+      },
+      {
+        "text": "Putin says he's boosting military presence in Central Europe, blames NATO",
+        "url": "https://www.breitbart.com/europe/2026/12/11/putin-says-hes-boosting-his-military-presence-in-central-europe-talks-tactical-nukes-blames-nato/"
+      },
+      {
+        "text": "Russian refinery output sinks to post-Soviet low under Ukrainian strikes",
+        "url": "https://www.reuters.com/business/energy/russias-oil-output-plunges-almost-9-november-ukrainian-strikes-iea-says-2026-12-11/"
+      },
+      {
+        "text": "Ukraine, US and Europe quietly weigh fresh peace talks with Moscow",
+        "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+      }
+    ],
+    "postedAt": 1796992204862,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "EUROPE'S FAR-RIGHT SURGE",
+      "stories": [
+        {
+          "headline": "Feuds, Fault Lines And Crumbling Firewalls: A Guide To Europe's Advancing Far Right",
+          "url": "https://www.theguardian.com/world/2026/dec/11/guide-to-europe-far-right",
+          "timestamp": 1796989800000,
+          "postedAt": 1796992204862
+        },
+        {
+          "headline": "Italy's Meloni Emerges As Far Right's Power Broker",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker",
+          "timestamp": 1796982024000,
+          "postedAt": 1796992204862
+        }
+      ]
+    },
+    {
+      "title": "GLOBAL PASSPORT DATA BREACH EXPOSES ROYALS, TECH LEADERS",
+      "stories": [
+        {
+          "headline": "Harry And Meghan Among Millions Whose Passport Data May Have Been Breached",
+          "url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
+          "timestamp": 1796989653000,
+          "postedAt": 1796992204862
+        },
+        {
+          "headline": "Hacker Claims To Have Posted Royals' And World Leaders' Immigration Documents",
+          "url": "https://www.rfi.fr/en/international-news/20261211-hacker-says-posted-documents-of-royals-world-leaders-in-immigration-breach",
+          "timestamp": 1796987988000,
+          "postedAt": 1796992204862
+        },
+        {
+          "headline": "Border Cybersecurity Flaws Exposed Passport Data Of Sam Altman, Bill Gates And British Royals",
+          "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+          "timestamp": 1796986722000,
+          "postedAt": 1796992204862
+        }
+      ]
+    },
+    {
+      "title": "ISRAEL: NETANYAHU OUSTED, EISENKOT SWORN IN AS PM",
+      "stories": [
+        {
+          "headline": "Oil Falls 5% After Netanyahu Ouster And US House Vote To Curb Iran War",
+          "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+          "timestamp": 1796989462000,
+          "postedAt": 1796992204862
+        },
+        {
+          "headline": "Gadi Eisenkot Sworn In As Israel's PM After Knesset Vote Ousts Netanyahu",
+          "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israels-new-prime-minister-ousting-netanyahu/a-80193422",
+          "timestamp": 1796988747000,
+          "postedAt": 1796992204862
+        },
+        {
+          "headline": "Trump On Netanyahu's Ouster: 'It Was Time'",
+          "url": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
+          "timestamp": 1796985683000,
+          "postedAt": 1796992204862
+        }
+      ]
+    },
+    {
+      "title": "PUTIN'S ANNUAL PRESS CONFERENCE",
+      "stories": [
+        {
+          "headline": "Putin Takes Questions On Ukraine War At Annual News Conference",
+          "url": "https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/",
+          "timestamp": 1796903507000,
+          "postedAt": 1796905689540
+        },
+        {
+          "headline": "Putin Boasts Of Nuclear Might, Claims Battlefield Gains Against Ukraine",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+          "timestamp": 1796896680000,
+          "postedAt": 1796905689540
+        }
+      ]
+    },
+    {
+      "title": "SUPREME COURT WEIGHS TRUMP'S THIRD-COUNTRY DEPORTATIONS",
+      "stories": [
+        {
+          "headline": "'We Are Outside Of Society,' Says Deportee Awaiting Court's Ruling",
+          "url": "https://www.npr.org/player/embed/nx-s1-6053937/nx-s1-10035830",
+          "timestamp": 1796815849000,
+          "postedAt": 1796819459342
+        },
+        {
+          "headline": "Supreme Court Weighs Trump Policy On Deporting Migrants To Countries With No Ties",
+          "url": "https://www.reuters.com/legal/government/supreme-court-weighs-trump-deportations-countries-where-migrants-have-no-ties-2026-12-09/",
+          "timestamp": 1796815130000,
+          "postedAt": 1796819459342
+        }
+      ]
+    },
+    {
+      "title": "WEST HARDENS STANCE ON CHINA TRADE AND TECHNOLOGY",
+      "stories": [
+        {
+          "headline": "EU To Unveil Tools To Fight Back In Case Of China Trade War",
+          "url": "https://www.afp.com/en/eu-unveil-tools-fight-back-case-china-trade-war",
+          "timestamp": 1796814487000,
+          "postedAt": 1796819459342
+        },
+        {
+          "headline": "US Alleges Chinese CEO Diverted Nvidia Chips To China Via Megaspeed",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+          "timestamp": 1796812685000,
+          "postedAt": 1796819459342
+        }
+      ]
+    },
+    {
+      "title": "DEADLY PAPUA RIOTS EXPOSE INDONESIA'S FRACTURES",
+      "stories": [
+        {
+          "headline": "Indonesia Orders Forces To Prevent Wider Violence In Papua",
+          "url": "https://www.rfi.fr/en/international-news/20261209-indonesia-orders-forces-to-prevent-wider-violence-in-papua",
+          "timestamp": 1796814102000,
+          "postedAt": 1796819459342
+        },
+        {
+          "headline": "What Led To Indonesian Papua's Deadliest Riots In More Than A Decade",
+          "url": "https://www.bbc.com/news/articles/cmx2xl14p1kpo",
+          "timestamp": 1796802631000,
+          "postedAt": 1796819459342
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "AfD STATE PREMIER CHALLENGES GERMANY'S 'FIREWALL' IN BERLIN DEBUT",
+        "url": "https://www.msn.com/en-us/news/other/afd-premier-challenges-germanys-firewall-ahead-of-state-leaders-meeting/ar-AA2jgLbN",
+        "timestamp": 1796905689540,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "German Academics Warn Banning AfD Would Risk Radicalizing Public",
+        "url": "https://www.breitbart.com/europe/2026/12/11/german-academics-warn-banning-afd-would-risk-radicalising-disenfranchised-public/",
+        "timestamp": 1796991001000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "Eritrea Condemns UK's Visa Ban Over Migrant Returns",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+        "timestamp": 1796990280000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "Decoding Conflicts: Is Cuba Headed For Escalation In The Caribbean?",
+        "url": "https://www.dw.com/en/decoding-conflicts-cuba-escalation-in-the-caribbean/a-80199347",
+        "timestamp": 1796988681000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "UK Economy Stalled In October As Energy Costs Rose",
+        "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+        "timestamp": 1796987100000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "HOUTHI MISSILE STRIKE DAMAGES SAUDI ARABIA'S KINGDOM TOWER, INJURES 13",
+        "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
+        "timestamp": 1796819459342,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Napoleon's Sword Could Fetch Millions At Auction",
+        "url": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+        "timestamp": 1796886794000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "China Flexes Military Muscle At Zhuhai Air Show As US Rivalry Intensifies",
+        "url": "https://www.reuters.com/business/aerospace-defense/china-flexes-military-muscle-zhuhai-air-show-us-rivalry-intensifies-2026-12-10/",
+        "timestamp": 1796885437000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "AfD's Weidel Sets Sights On Federal Power After Saxony-Anhalt Win",
+        "url": "https://www.euronews.com/2026/12/09/afds-weidel-sets-sights-on-federal-power-after-saxony-anhalt-win",
+        "timestamp": 1796814984000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Canadian Fraudster Who Posed As Pilot For 245 Free Flights Gets 6 Months",
+        "url": "https://www.breitbart.com/europe/2026/12/09/canada-man-who-posed-as-pilot-to-get-free-flights-sentenced-to-six-months-in-u-s-prison/",
+        "timestamp": 1796815375000,
+        "photo": true,
+        "postedAt": 1796819459342,
+        "image": "/img/world-1.jpg"
+      },
+      {
+        "headline": "Elephants Deployed In Hunt For Man-Eating Tiger That Escaped Indian Zoo",
+        "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+        "timestamp": 1796813520000,
+        "photo": true,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "North Korea Fires Multiple Short-Range Ballistic Missiles",
+        "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+        "timestamp": 1796812005000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796819459342,
+        "image": "/img/world-2.jpg"
+      },
+      {
+        "headline": "Syrians Mark Second Anniversary Of Revolution Amid Huge Challenges",
+        "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain",
+        "timestamp": 1796803433000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Putin Orders Kaliningrad Defense Buildup Citing Disputed Call Transcript",
+        "url": "https://www.politico.eu/article/russia-vladimir-putin-to-bolster-kaliningrad-defense-on-the-back-of-fake-emmanuel-macron-andy-burnham-call/",
+        "timestamp": 1796902440000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "South Africa Says Minerals Offer To US Still Not Approved",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CSDd3N0UwbkVMdDlubVI5Rnc2Y0FiVXptUUFJX2o5QzN3UF8zZVJVbHpxNUtLVVA4RzZYWnYweEVVM3hkVC1WeVZmY0tpVXpYNWlCWlFod2dRNVhWLWNxbnlYMGpiUlIwTDFQS0ZUaXBZdWVhQ3ZLUDhqa1BjNk0?oc=5",
+        "timestamp": 1796991447000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "Spain's People's Party Vows To Repeal Law Granting Citizenship To 600,000+",
+        "url": "https://www.breitbart.com/europe/2026/12/11/spanish-peoples-party-to-repeal-law-that-granted-citizenship-to-hundreds-of-thousands-spokesperson-says/",
+        "timestamp": 1796991120000,
+        "postedAt": 1796992204862,
+        "image": "/img/world-3.jpg"
+      },
+      {
+        "headline": "Punch, The Orphaned Monkey Who Moved Millions Worldwide, Has Died",
+        "url": "https://apnews.com/article/punch-monkey-japan-dies-cb1be432c7124d0c083ed882dac0c4c7",
+        "timestamp": 1796987940000,
+        "postedAt": 1796992204862
+      }
+    ],
+    "center": [
+      {
+        "headline": "French PM Rams Another Budget Bill Through Parliament After Surviving No-Confidence Votes",
+        "url": "https://www.reuters.com/world/europe/french-pm-likely-survive-confidence-votes-then-ram-budget-through-parliament-2026-12-11/",
+        "timestamp": 1796988080000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "The Mystery Biker Inspiring Kenya's Youth",
+        "url": "https://www.dw.com/en/the-mystery-biker-inspiring-kenyas-youth/video-80181861",
+        "timestamp": 1796988184000,
+        "photo": true,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "UN Chief Encouraged As Cyprus Leaders Agree To Open More Border Crossings",
+        "url": "https://www.reuters.com/world/middle-east/un-chief-encouraged-after-cyprus-leaders-agree-open-more-border-crossings-2026-12-11/",
+        "timestamp": 1796987864000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "India's $6 Whisky Outsells Every Scotch, Now Caught In UK Tariff Dispute",
+        "url": "https://www.reuters.com/world/india/6-indian-whisky-outsells-every-scotch-its-now-caught-india-uk-tariff-dispute-2026-12-11/",
+        "timestamp": 1796986317000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "Zverev And Rybakina Named 2026 Tennis World Champions",
+        "url": "https://www.straitstimes.com/sport/tennis/zverev-and-rybakina-named-2026-world-champions-by-governing-body",
+        "timestamp": 1796985540000,
+        "photo": true,
+        "postedAt": 1796992204862,
+        "image": "/img/world-0.jpg"
+      },
+      {
+        "headline": "Eritrean Nationals Blocked From UK Over Asylum Row",
+        "url": "https://www.politico.eu/article/eritrean-nationals-blocked-from-uk-over-asylum-row/",
+        "timestamp": 1796904600000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "South Korea Parliament Impeaches Chief Justice Over Martial Law Cases",
+        "url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
+        "timestamp": 1796901860000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Met Office Forecasts 2027 Will Be Hottest Year On Record",
+        "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+        "timestamp": 1796901660000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Top Retailers Sold Real Ostrich Feathers Labelled As Fake, Investigation Finds",
+        "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+        "timestamp": 1796900580000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Le Pen's Party To Spare French Government Over Budget — For Now",
+        "url": "https://www.politico.eu/article/marine-le-pen-party-to-spare-french-government-over-budget-for-now/",
+        "timestamp": 1796900340000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Russian Nuclear Plant Blast Killed Scientists Behind Secret Military Project: Documents",
+        "url": "https://www.reuters.com/business/aerospace-defense/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-2026-12-10/",
+        "timestamp": 1796899459000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Australia Calls For Global Response To Wave Of AI-Fuelled Hacks",
+        "url": "https://www.reuters.com/world/asia-pacific/australia-calls-global-response-wave-ai-fuelled-hacks-2026-12-09/",
+        "timestamp": 1796897652000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Modi Heads To Europe, Canada For Mega Trade Deals Under Tariff Shadow",
+        "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
+        "timestamp": 1796879636000,
+        "postedAt": 1796905689540,
+        "image": "/img/world-5.jpg"
+      },
+      {
+        "headline": "Putin Claims Russia Will Seize All Of Zaporizhzhia And Donetsk",
+        "url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+        "timestamp": 1796813623000,
+        "feature": true,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "French Parties Debate Changing Presidential Election Dates",
+        "url": "https://www.rfi.fr/en/international-news/20261209-french-parties-to-discuss-change-to-presidential-election-dates",
+        "timestamp": 1796815780000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "AI-Generated Video Falsely Shows Massive Coastal Flooding In South Africa",
+        "url": "https://factcheck.afp.com/doc.afp.com.D9TZ6T3",
+        "timestamp": 1796818334000,
+        "photo": true,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Fed Poised To Raise Rates, Unveil Updated Policymaker Projections",
+        "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+        "timestamp": 1796815079000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Australia's Most Populous State Bans Smart Glasses In Public Schools",
+        "url": "https://www.reuters.com/world/asia-pacific/australias-most-populous-state-bans-smart-glasses-public-schools-2026-12-09/",
+        "timestamp": 1796813413000,
+        "photo": true,
+        "postedAt": 1796819459342
+      }
+    ],
+    "right": [
+      {
+        "headline": "Rugby Concussion Case Collapses As Court Throws Out All 530 Claims",
+        "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims",
+        "timestamp": 1796989980000,
+        "photo": true,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "Stocks Slide As AI Fears Linger, Boosting US Bonds",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+        "timestamp": 1796988731000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "US Warns China's Expanding Nuclear Arsenal Poses 'Evolving Challenge'",
+        "url": "https://www.reuters.com/business/aerospace-defense/us-warns-chinas-expanding-arsenal-poses-evolving-challenge-stability-2026-12-11/",
+        "timestamp": 1796977425000,
+        "postedAt": 1796992204862
+      },
+      {
+        "headline": "Report: Ceuta Neighbor Discovers Hidden Illegal Migrant Camp While Hiking",
+        "url": "https://www.breitbart.com/europe/2026/12/10/report-ceuta-neighbor-discovers-hidden-shanty-migrant-camp-while-hiking/",
+        "timestamp": 1796904062000,
+        "postedAt": 1796905689540,
+        "image": "/img/world-4.jpg"
+      },
+      {
+        "headline": "Singapore's Changi Airport Investigates Breach Of 1.7 Million Passengers' Data",
+        "url": "https://www.reuters.com/world/singapores-changi-airport-says-data-17-million-passengers-stolen-cyberattack-2026-12-10/",
+        "timestamp": 1796901099000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Giant Snow Globe Mocking Trump-Epstein Ties Unveiled In New York",
+        "url": "https://www.africanews.com/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york/",
+        "timestamp": 1796900327000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Gunmen Kidnap 25 Students, Kill Teacher In Nigeria's Kogi State",
+        "url": "https://www.rfi.fr/ha/najeriya/20261210-%C6%B4an-bindiga-sun-yi-garkuwa-da-%C9%97alibai-25-da-kisan-malami-guda-a-jihar-kogi",
+        "timestamp": 1796900195000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Rainstorm Kills Four As Floods Wash Away Displaced Families' Tents In Gaza",
+        "url": "https://www.reuters.com/business/environment/rainstorm-kills-three-including-child-gaza-floods-wash-away-tents-displaced-2026-12-10/",
+        "timestamp": 1796900169000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Meta Loses Fight In EU Data Dispute As Court Confirms Regulatory Power",
+        "url": "https://www.reuters.com/world/meta-loses-court-fight-data-spat-with-eu-antitrust-regulators-2026-12-10/",
+        "timestamp": 1796899438000,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "10 Crocodiles 'Used To Make Victims Disappear' Found At Alleged Gang Property In Ecuador",
+        "url": "https://nypost.com/2026/12/10/world-news/crocodiles-found-at-property-suspected-of-being-used-by-ecuadorean-gang/",
+        "timestamp": 1796894880000,
+        "photo": true,
+        "postedAt": 1796905689540
+      },
+      {
+        "headline": "Australia Hits TikTok With First Fine Over Under-16 Ban",
+        "url": "https://www.reuters.com/world/asia-pacific/australia-hits-tiktok-with-first-fine-over-social-media-ban-2026-12-09/",
+        "timestamp": 1796815704000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Australia's Social Media Ban Turns One, But Most Teens Still Online",
+        "url": "https://www.reuters.com/world/asia-pacific/australias-social-media-ban-turns-one-most-teens-are-still-online-2026-12-09/",
+        "timestamp": 1796815878000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "ASML Warns Chip Industry Of Knock-On Effect From US Curbs",
+        "url": "https://startupfortune.com/asml-warns-us-export-curbs-on-china-will-hit-the-wider-chip-industry/",
+        "timestamp": 1796814769000,
+        "postedAt": 1796819459342,
+        "image": "/img/world-6.jpg"
+      },
+      {
+        "headline": "N'Djamena's New App Turns Citizens Into Corruption Watchdogs",
+        "url": "https://www.dw.com/en/ndjamenas-app-turns-citizens-into-watchdogs/svideo-80135452",
+        "timestamp": 1796814052000,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Serbia's Students Pick Little-Known Doctor As Their Candidate For PM",
+        "url": "https://www.reuters.com/world/serbias-students-pick-little-known-doctor-pm-designate-danas-reports-2026-12-09/",
+        "timestamp": 1796813366000,
+        "photo": true,
+        "postedAt": 1796819459342
+      },
+      {
+        "headline": "Spotify To Cut 400 Jobs And Close Dutch Office",
+        "url": "https://www.euronews.com/2026/12/09/spotify-to-cut-400-jobs-and-plans-to-close-dutch-office",
+        "timestamp": 1796812863000,
+        "postedAt": 1796819459342,
+        "image": "/img/world-7.jpg"
+      }
+    ]
+  }
+}
