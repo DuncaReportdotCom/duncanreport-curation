@@ -1,0 +1,572 @@
+{
+  "lastUpdated": 1797079807563,
+  "heroSetDate": "2026-12-12",
+  "hero": {
+    "headline": "GUNMAN KILLS SECURITY GUARD IN MILWAUKEE MOSQUE SHOOTING, IS SHOT DEAD",
+    "url": "https://www.wbez.org/crime/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter",
+    "sublinks": [
+      {
+        "text": "Victim David Alston Remembered As Community's 'True Hero'",
+        "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero"
+      },
+      {
+        "text": "Was Right-Wing Rhetoric Behind The Attack? Analysts Weigh In",
+        "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate"
+      },
+      {
+        "text": "Police Chief Praises Armed Bystander Who Killed The Gunman",
+        "url": "https://www.breitbart.com/2nd-amendment/2026/12/11/milwaukee-police-chief-praises-good-guy-with-gun-who-shot-alleged-mosque-attacker-dead/"
+      },
+      {
+        "text": "Attacker Identified As 19-Year-Old With Swastika On Bulletproof Vest",
+        "url": "https://www.breitbart.com/2nd-amendment/2026/12/11/police-chief-milwaukee-mosque-attacker-a-19-year-old-with-numerous-guns-swastika-on-bullet-proof-vest/"
+      }
+    ],
+    "postedAt": 1797079807563,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "WHITE HOUSE INTERNAL TURMOIL",
+      "stories": [
+        {
+          "headline": "Analysis: White House Embraces Staff 'Shrinkage' Amid Churn",
+          "url": "https://www.thebulwark.com/p/trump-is-making-america-smaller-again",
+          "timestamp": 1796990523000,
+          "postedAt": 1796993568817
+        },
+        {
+          "headline": "Politico Chronicles White House Power Struggles In 'Succession' Comparison",
+          "url": "https://www.politico.com/newsletters/playbook/2026/12/11/succession-white-house-edition-01206262",
+          "timestamp": 1796987491000,
+          "postedAt": 1796993568817
+        },
+        {
+          "headline": "Kaitlan Collins Pushes Back On 'Flaming S**tshow' Narrative Of Trump White House",
+          "url": "https://www.huffpost.com/entry/kaitlan-collins-donald-trump-white-house_n_6b1b9d96e4b0043a1fe54092",
+          "timestamp": 1796954640000,
+          "postedAt": 1796993568817
+        }
+      ]
+    },
+    {
+      "title": "IRAN WAR FALLOUT IN WASHINGTON",
+      "stories": [
+        {
+          "headline": "Defense Bill Would Block 'Department Of War' Rebrand, Demand Iran War Details",
+          "url": "https://apnews.com/article/ndaa-defense-budget-military-trump-hegseth-b49a62fa840d3f07852ac4d8a1e23993",
+          "timestamp": 1796973060000,
+          "postedAt": 1796993568817
+        },
+        {
+          "headline": "House Advances Resolution To Halt Iran War As Shutdown Looms",
+          "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+          "timestamp": 1796963220000,
+          "postedAt": 1796993568817
+        },
+        {
+          "headline": "Iran Threats Loom Over John Bolton's Impending Prison Term",
+          "url": "https://www.msn.com/en-us/news/other/iran-threats-loom-over-ex-trump-adviser-john-bolton-s-impending-prison-term/ar-AA2jm5Cn",
+          "timestamp": 1796962727000,
+          "postedAt": 1796993568817
+        },
+        {
+          "headline": "Top General Grilled By Senators Over Deadly Kuwait Attack Early In Iran War",
+          "url": "https://www.cbsnews.com/news/top-general-grilled-by-senators-about-deadly-kuwait-attack-early-in-iran-war/",
+          "timestamp": 1796947857000,
+          "postedAt": 1796993568817
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Protect College Sports Act Is Good Policy",
+        "url": "https://www.realclearpolicy.com/articles/2026/12/08/protect_college_sports_act_is_good_policy_1225319.html",
+        "timestamp": 1796705700000,
+        "postedAt": 1797079848173
+      },
+      {
+        "headline": "National Review: NDAA Faces Time Crunch In Congress",
+        "url": "https://www.nationalreview.com/bench-memos/the-ndaa-and-ndos",
+        "timestamp": 1797078341000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Prosecutors Liken Mangione's Killing Of UnitedHealthcare CEO To Terrorism",
+        "url": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
+        "timestamp": 1797069042000,
+        "photo": true,
+        "postedAt": 1797079807563,
+        "image": "/img/politics-1.jpg"
+      },
+      {
+        "headline": "Putin Agrees To Holiday Ceasefire In Ukraine",
+        "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+        "timestamp": 1797067772000,
+        "photo": true,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Trump Orders Accelerated AI Effort To Guard Against Cyberattacks",
+        "url": "https://bsinews.id/en/trump-ai-cyber-defense-effort",
+        "timestamp": 1797059100000,
+        "feature": true,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Judge Halts HUD Rule Stripping Aid From Mixed-Status Families",
+        "url": "https://apnews.com/article/trump-administration-housing-lawsuit-mixed-status-649de21f693534fa7839eb653e5d8b6f",
+        "timestamp": 1797041160000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Congress Rejects Trump's Bid To Rename Pentagon 'War Department'",
+        "url": "https://www.desmoinesregister.com/story/news/politics/2026/12/12/congress-rejects-pete-hegseth-department-of-war-rebrand/93199309007/",
+        "timestamp": 1797041100000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Trump's Proposed Promenade Would Reshape Area Near Lincoln Memorial",
+        "url": "https://www.msn.com/en-us/news/other/trump-s-proposed-promenade-would-reshape-area-by-the-lincoln-memorial/ar-AA2joykH",
+        "timestamp": 1797040800000,
+        "photo": true,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Maryland Declares Emergency After Cyberattack On Unemployment System",
+        "url": "https://www.reuters.com/legal/litigation/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-2026-12-11/",
+        "timestamp": 1797033702000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Lose a War, Get Rid of the Police, Open the Prisons",
+        "url": "https://www.realclearpolicy.com/articles/2026/12/09/lose_a_war_get_rid_of_the_police_open_the_prisons_1225539.html",
+        "timestamp": 1796799300000,
+        "postedAt": 1796993620540
+      },
+      {
+        "headline": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
+        "url": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation",
+        "timestamp": 1796944560000,
+        "postedAt": 1796993620540
+      },
+      {
+        "headline": "Florida Grapples With Security And Storm Headaches Ahead Of G20",
+        "url": "https://www.politico.com/news/2026/12/10/florida-g20-summit-prep-01205019",
+        "timestamp": 1796992680000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Luigi Mangione To Face State Murder Trial After Judge Rejects Double Jeopardy Bid",
+        "url": "https://www.bbc.com/news/articles/crz6q2v1vd34o",
+        "timestamp": 1796986080000,
+        "photo": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Senate Set For New Funding Bill Vote As Shutdown Deadline Nears",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+        "timestamp": 1796983200000,
+        "feature": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Mississippi Democrats Search For Their Next Scott Colom",
+        "url": "https://www.politico.com/news/2026/12/11/mississippi-democrats-governor-race-01205459",
+        "timestamp": 1796983200000,
+        "photo": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Hayes Win Brings House Education Fight To Trump's Desk",
+        "url": "https://www.politico.com/news/2026/12/10/mama-bear-energy-why-hayes-prevailed-in-fight-to-lead-house-ed-committee-01206143",
+        "timestamp": 1796954700000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "National Review: Mamdani's Tax Plan Threatens New York's Tax Base",
+        "url": "https://www.nationalreview.com/article/this-is-the-editorial-zohran-mamdani-warned-you-about",
+        "timestamp": 1796900400000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "SCOTUS Weighs City's Bid To Regulate In-Home Prayer Group",
+        "url": "https://thefederalist.com/2026/12/10/scotus-digs-into-ohio-citys-bid-to-regulate-in-home-prayer-group/",
+        "timestamp": 1796906049000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Third Soldier Disputes Wes Moore's Account Of Afghanistan Firefight",
+        "url": "https://freebeacon.com/democrats/that-did-not-happen-third-soldier-who-served-with-wes-moore-in-afghanistan-disputes-his-war-stories-about-fierce-firefight-leading-troops-in-combat/",
+        "timestamp": 1796897130000,
+        "photo": true,
+        "postedAt": 1796906873773,
+        "image": "/img/politics-4.jpg"
+      },
+      {
+        "headline": "Supreme Court Issues First Decision Of New Term",
+        "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
+        "timestamp": 1796889600000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Cartel-Linked Crime Boss Gets Life Sentence For Smuggling Deaths",
+        "url": "https://www.breitbart.com/border/2026/12/09/cartel-linked-crime-boss-gets-life-for-role-in-human-smuggling-deaths/",
+        "timestamp": 1796888598000,
+        "photo": true,
+        "postedAt": 1796906873773,
+        "image": "/img/politics-5.jpg"
+      },
+      {
+        "headline": "McConnell Addresses Senate For First Time Since Hospitalization",
+        "url": "https://www.wlky.com/article/mitch-mcconnell-speaks-senate-medical-leave-kentucky/74654049",
+        "timestamp": 1796875320000,
+        "photo": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "NYC Subway Attack Suspect Had Prior Assault, Gun And Burglary Arrests",
+        "url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/",
+        "timestamp": 1796871060000,
+        "photo": true,
+        "postedAt": 1796906873773
+      }
+    ],
+    "center": [
+      {
+        "headline": "Congress Must Close the Digital Divide",
+        "url": "https://www.realclearpolicy.com/articles/2026/12/08/congress_must_close_the_digital_divide_1225308.html",
+        "timestamp": 1796678520000,
+        "postedAt": 1797079848173
+      },
+      {
+        "headline": "Educational Freedom for the Families Who Defend Ours",
+        "url": "https://www.realclearpolicy.com/articles/2026/12/10/educational_freedom_for_the_families_who_defend_ours_1225763.html",
+        "timestamp": 1796890200000,
+        "postedAt": 1797079848173
+      },
+      {
+        "headline": "TRUMP SIGNS ORDER PUSHING ADULT PROSECUTION FOR VIOLENT MINORS",
+        "url": "https://time.com/article/2026/12/11/donald-trump-executive-order-compact-states-violent-crimes-youth-adults-jacky-liang/",
+        "timestamp": 1796993568817,
+        "postedAt": 1796993568817,
+        "image": "/img/politics-6.jpg"
+      },
+      {
+        "headline": "The Texas Democrat Poised To Unwind Ken Paxton's Legacy",
+        "url": "https://www.politico.com/news/magazine/2026/12/12/nathan-johnson-texas-ag-ken-paxton-legacy-01201461",
+        "timestamp": 1797076800000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Off-Duty Federal Officer Involved In Fatal San Francisco Road-Rage Shooting",
+        "url": "https://www.sfchronicle.com/bayarea/article/shots-fired-in-san-francisco-parkside-neighborhood-22577306.php",
+        "timestamp": 1797062633000,
+        "photo": true,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Iran Rejects U.S. Offer Of Humanitarian Aid Amid Health Crisis",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wWkJSbFlBc21Dd2FUa2tIbDJZUE9mLWUzVXhuNC1MUVEza0JkVlBDai1LcmctaFFmR0VlQTFMcFB2b29iV25WU3ozSWJudmhQU1VmMjJmaDZ5andwMnNFS2pld0QtSGVZTVZTOEV1VXdZM2M?oc=5",
+        "timestamp": 1797058801000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Appeals Court: Pentagon Can't Punish Mark Kelly Over Troop Comments",
+        "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+        "timestamp": 1797036420000,
+        "photo": true,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "GOP Senators Doubt White House Will Shield Lutnick's Testimony",
+        "url": "https://www.politico.com/live-updates/2026/12/11/congress/lutnick-testimony-executive-privilege-01207996",
+        "timestamp": 1797031792000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Analysis: Democratic Election Laws Make It Harder For GOP To Win Swing States",
+        "url": "https://thefederalist.com/2026/12/11/democrats-prepare-election-laws-making-it-harder-for-republicans-to-win-in-swing-states/",
+        "timestamp": 1796992745000,
+        "postedAt": 1796993568817,
+        "image": "/img/politics-7.jpg"
+      },
+      {
+        "headline": "Is Havana Syndrome Real? A Fresh Look At The Mystery Illness",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+        "timestamp": 1796989959000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "FBI Supervisor's Words Reignite Questions Over Crossfire Hurricane Probe",
+        "url": "https://townhall.com/news/mattvespa/2026/12/11/these-three-words-from-an-fbi-supervisor-exposed-how-shoddy-the-crossfire-hurricane-was-n2687901",
+        "timestamp": 1796988600000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Vance And Rubio's Cold War Over Foreign Policy Direction",
+        "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+        "timestamp": 1796985900000,
+        "photo": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Washington Looks More United On China Policy. It Isn't.",
+        "url": "https://www.politico.com/news/magazine/2026/12/11/washington-beijing-china-crises-01205157",
+        "timestamp": 1796983200000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Medicaid Work Rules Pause Brings States Relief — And More Chaos",
+        "url": "https://www.politico.com/news/2026/12/11/medicaid-work-rules-pause-brings-states-relief-and-more-chaos-01205435",
+        "timestamp": 1796983200000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Trump Hits Lowest Approval Rating Of Both Terms In New Poll",
+        "url": "https://www.mlive.com/politics/2026/12/trump-hits-lowest-approval-rating-of-both-terms-in-shock-new-poll.html",
+        "timestamp": 1796943600000,
+        "photo": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Who Is Jake Lang? The Right-Wing Provocateur Behind Wheaton Unrest",
+        "url": "https://www.nbcchicago.com/news/local/who-is-jake-lang-the-right-wing-provocateur-who-led-protests-in-wheaton/4027557/",
+        "timestamp": 1796861700000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "National Review: Democrats' Affordability Agenda Could Drive Prices Higher",
+        "url": "https://www.nationalreview.com/article/democrats-affordability-agenda-hold-on-to-your-wallet",
+        "timestamp": 1796900400000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Report: AOC Campaign Took Donations Tied To Capitol Bombing Group",
+        "url": "https://freebeacon.com/democrats/aoc-took-campaign-donations-from-communist-terrorists-linked-to-bombings-of-senate-us-capitol/",
+        "timestamp": 1796897130000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Rubio Calls Zelenskyy 'Ungrateful,' Gives Grim Outlook For Ukraine Talks",
+        "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+        "timestamp": 1796894183000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "After 12 Years As DC Mayor, Muriel Bowser Bids Farewell",
+        "url": "https://www.dcnewsnow.com/news/local-news/washington-dc/mayor-bowser-delivers-farewell-speech-as-her-tenure-nears-its-ends/",
+        "timestamp": 1796888940000,
+        "photo": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "FBI Director Kash Patel Makes Unannounced Trip To Russia",
+        "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+        "timestamp": 1796885837000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Trump Administration Strips ABA's Law School Accreditation Authority",
+        "url": "https://www.msn.com/en-us/news/other/trump-administration-withdraws-american-bar-association-s-authority-to-accredit-law-schools/ar-AA2jer9T",
+        "timestamp": 1796876514000,
+        "feature": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Trump Keeps Close Watch On Reaction As Jensen Huang Returns To Capitol Hill",
+        "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-trump",
+        "timestamp": 1796871600000,
+        "postedAt": 1796906873773
+      }
+    ],
+    "right": [
+      {
+        "headline": "China Investment Ban Could Slow the Search for Cancer Cures",
+        "url": "https://www.realclearpolicy.com/articles/2026/12/04/china_investment_ban_could_slow_the_search_for_cancer_cures_1224824.html",
+        "timestamp": 1796369220000,
+        "postedAt": 1797079848173
+      },
+      {
+        "headline": "Hi-Tech Bounty Hunters Unleashing AI To Track Down Fraud",
+        "url": "https://www.realclearinvestigations.com/articles/2026/12/08/hi-tech_bounty_hunters_unleashing_ai_to_track_down_fraud_1225340.html",
+        "timestamp": 1796730060000,
+        "postedAt": 1797079848173
+      },
+      {
+        "headline": "National Review: Connected Vehicle Security Act Raises Bill Of Attainder Concerns",
+        "url": "https://www.nationalreview.com/bench-memos/the-connected-vehicle-security-act-and-bills-of-attainder",
+        "timestamp": 1797078902000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Jacky Liang Killing Renews Debate Over Trying Children As Adults",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/jacky-liang-jie-cai-justice",
+        "timestamp": 1797073200000,
+        "photo": true,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "National Review: How States Can Prevent Religious-Freedom Conflicts",
+        "url": "https://www.nationalreview.com/article/how-states-can-prevent-religious-freedom-conflicts",
+        "timestamp": 1797073200000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Louisiana Runoffs Cap Off 2026 Midterm Elections",
+        "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
+        "timestamp": 1797071400000,
+        "photo": true,
+        "postedAt": 1797079807563,
+        "image": "/img/politics-0.jpg"
+      },
+      {
+        "headline": "Mexico: U.S. Calls Manufacturing Practices Unreasonable, Actionable Under Trade Act",
+        "url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
+        "timestamp": 1797063183000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Democrats Seek Hearings After Agents Say DEA Let Fentanyl Shipments Go",
+        "url": "https://apnews.com/article/fentanyl-walking-new-mexico-whistleblowers-congress-4af9ea4656ecd7092bcc306feb736991",
+        "timestamp": 1797047280000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Trump's Ballroom Project Faces 'Day One' Threat From Democrats",
+        "url": "https://www.msn.com/en-us/news/other/trump-ballroom-faces-day-1-threat-list-of-democrats-who-want-to-stop-it/ar-AA2jpkwH",
+        "timestamp": 1797044806000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Mississippi Passes Redistricting Plan Favoring Republicans",
+        "url": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
+        "timestamp": 1797024287000,
+        "postedAt": 1797079807563
+      },
+      {
+        "headline": "Science's AI Secret: Widespread Use, Rare Disclosure",
+        "url": "https://www.realclearinvestigations.com/articles/2026/12/10/sciences_ai_secret_widespread_use_rare_disclosure_1225663.html",
+        "timestamp": 1796881500000,
+        "postedAt": 1796993620540
+      },
+      {
+        "headline": "Colorado Judge Blocks Enforcement Of Voter-Approved Transgender Sports Ban",
+        "url": "https://justthenews.com/nation/states/colorado-judge-blocks-enforcement-voter-approved-transgender-sports-ban",
+        "timestamp": 1796991269000,
+        "photo": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "GOP Election Officials Forged In Trump Fire May Offer Party Lessons",
+        "url": "https://www.nationalreview.com/news/forged-in-the-trump-fire-gop-election-officials-may-have-something-to-teach-the-party",
+        "timestamp": 1796986800000,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "John Wayne Airport Renaming Exposes A Cultural Double Standard",
+        "url": "https://www.nationalreview.com/article/remember-the-heroes",
+        "timestamp": 1796986800000,
+        "photo": true,
+        "postedAt": 1796993568817,
+        "image": "/img/politics-2.jpg"
+      },
+      {
+        "headline": "Nancy Pelosi's Abortion Legacy And Her Catholic Faith",
+        "url": "https://www.nationalreview.com/the-lifeline/nancy-pelosi-s-life-legacy-abortion-only-gets-ever-more-expansive",
+        "timestamp": 1796986800000,
+        "photo": true,
+        "postedAt": 1796993568817,
+        "image": "/img/politics-3.jpg"
+      },
+      {
+        "headline": "Abdul El-Sayed's Deleted Posts Slammed JD Vance Before His Own Book Deal",
+        "url": "https://freebeacon.com/democrats/revealed-abdul-el-sayed-in-deleted-posts-slammed-jd-vance-for-pimping-himself-to-get-rich-with-a-memoir-now-the-senator-elect-has-a-multimillion-dollar-book-deal/",
+        "timestamp": 1796983309000,
+        "photo": true,
+        "postedAt": 1796993568817
+      },
+      {
+        "headline": "Watch Closely As Newsom's Former Chief Of Staff Faces Sentencing",
+        "url": "https://thefederalist.com/2026/12/10/watch-closely-as-gavin-newsoms-former-chief-of-staff-is-sentenced/",
+        "timestamp": 1796906062000,
+        "photo": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "DeSantis Set To Preside Over 50th Execution As Florida Governor",
+        "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
+        "timestamp": 1796900400000,
+        "photo": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Young Republican Who Wore Nazi Uniform Praised All-White Town, Politico Reports",
+        "url": "https://www.politico.com/news/2026/12/10/nazi-uniform-young-republicans-south-africa-01193962",
+        "timestamp": 1796900100000,
+        "photo": true,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Republicans Say 'No Amnesty' — But Definitions Vary, Politico Finds",
+        "url": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+        "timestamp": 1796896800000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Breitbart: Fed Sees Faster-Growing US Economy",
+        "url": "https://www.breitbart.com/economy/2026/12/09/breitbart-business-digest-the-fed-sees-a-faster-growing-american-economy/",
+        "timestamp": 1796888752000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Louisiana Runoffs Draw National Attention Ahead Of Vote",
+        "url": "https://www.nbcnews.com/politics/politics-news/louisiana-runoffs-begin-draw-national-attention-politics-desk-rcna613793",
+        "timestamp": 1796858915000,
+        "postedAt": 1796906873773
+      },
+      {
+        "headline": "Secret Plot By Trump Aide To Knife Cabinet Rival Revealed",
+        "url": "https://www.newsbreak.com/thedailybeast-513346/5062604800650-trump-goon-s-secret-plot-to-knife-cabinet-rival-revealed",
+        "timestamp": 1796963100000,
+        "postedAt": 1796993568817
+      }
+    ]
+  },
+  "polls": [
+    {
+      "name": "Trump Approval",
+      "value": "38%/60%",
+      "sub": "",
+      "url": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+      "asOf": "Dec 2, 2026"
+    },
+    {
+      "name": "Generic Congressional Vote",
+      "value": "Dem +8",
+      "sub": "",
+      "url": "https://www.realclearpolling.com/polls/state-of-the-union/generic-congressional-vote",
+      "asOf": "Nov 3, 2026"
+    },
+    {
+      "name": "Right Direction",
+      "value": "32%",
+      "sub": "",
+      "url": "https://www.rasmussenreports.com/public_content/politics/mood_of_america/right_direction_or_wrong_track",
+      "asOf": "Dec 3, 2026"
+    }
+  ],
+  "balance": {
+    "left": 624,
+    "right": 735,
+    "independent": 0,
+    "days": 30,
+    "total": 1359,
+    "pctLeft": 46,
+    "pctRight": 54
+  }
+}
