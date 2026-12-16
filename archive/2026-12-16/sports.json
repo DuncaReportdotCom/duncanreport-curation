@@ -1,35 +1,84 @@
 {
-  "lastUpdated": 1797335904501,
-  "heroSetDate": "2026-12-15",
+  "lastUpdated": 1797423575985,
+  "heroSetDate": "2026-12-16",
   "hero": {
-    "headline": "JAGUARS ROUT STEELERS 27-9 AS LAWRENCE EXITS WITH CONCUSSION",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9",
+    "headline": "NFL WEEK 15: BILLS, JAGUARS, PANTHERS CAN CLINCH DIVISION TITLES",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/2026-nfl-playoff-scenarios-bills-jaguars-panthers-can-clinch-their-divisions-in-week-15",
     "sublinks": [
       {
-        "text": "Trevor Lawrence Enters Concussion Protocol After The Win",
-        "url": "https://www.thescore.com/nfl/news/3684565/lawrence-enters-concussion-protocol-after-mnf-win"
+        "text": "Seven Teams Can Clinch Playoff Berths This Week — All 17 Scenarios",
+        "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-15-2026/"
       },
       {
-        "text": "Travis Hunter, DK Metcalf Scuffle During Game, Trade Words After",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game"
+        "text": "Latest Injury Intel And Buzz Ahead Of Week 15 Slate",
+        "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026"
       },
       {
-        "text": "Mike McCarthy: Steelers 'Need To Clean Our Own House'",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house"
-      },
-      {
-        "text": "Jacksonville's Rain Snarls Another Steelers-Jaguars Game",
-        "url": "https://www.wtae.com/article/steelers-jaguars-weather-jacksonville-rain/74695147"
-      },
-      {
-        "text": "Hunter's Interception Sets Up Jaguars Touchdown",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead"
+        "text": "AFC Wild-Card Picture: Steelers, Browns Fight For Final Spot",
+        "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-steelers-browns/"
       }
     ],
-    "postedAt": 1797335904501,
+    "postedAt": 1797423575985,
     "img": true
   },
   "groups": [
+    {
+      "title": "BUCKY IRVING'S CRYPTIC RETIREMENT SIGNALS",
+      "stories": [
+        {
+          "headline": "Irving Says He's 'Closing A Chapter' In Apparent Retirement Announcement",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
+          "timestamp": 1797422362000,
+          "postedAt": 1797423575985
+        },
+        {
+          "headline": "Buccaneers Star's Mysterious Post Deepens Retirement Mystery",
+          "url": "https://www.usatoday.com/story/sports/nfl/buccaneers/2026/12/15/is-bucky-irving-retiring-buccaneers/93255706007/",
+          "timestamp": 1797398340000,
+          "postedAt": 1797423575985
+        },
+        {
+          "headline": "Bucky Irving's Cryptic Posts Raise Retirement Questions",
+          "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam/",
+          "timestamp": 1797395017000,
+          "postedAt": 1797423575985
+        }
+      ]
+    },
+    {
+      "title": "TEXAS TECH QB ELIGIBILITY FIGHT",
+      "stories": [
+        {
+          "headline": "What Happens Next In Texas Tech's NCAA Eligibility Fight",
+          "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff",
+          "timestamp": 1797390000000,
+          "postedAt": 1797423575985
+        },
+        {
+          "headline": "Texas Tech QB Thomas Castellanos Ruled Ineligible Days Before CFP Opener",
+          "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+          "timestamp": 1797375640000,
+          "postedAt": 1797423575985
+        }
+      ]
+    },
+    {
+      "title": "DEION SANDERS REFLECTS ON SHEDEUR'S NFL SUCCESS",
+      "stories": [
+        {
+          "headline": "Deion Sanders Gets Emotional Recalling Criticism Before Shedeur's Draft",
+          "url": "https://www.cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026/",
+          "timestamp": 1797375589000,
+          "postedAt": 1797423575985
+        },
+        {
+          "headline": "Deion Shreds Predraft Racial Stereotypes Aimed At Shedeur",
+          "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
+          "timestamp": 1797360480000,
+          "postedAt": 1797423575985
+        }
+      ]
+    },
     {
       "title": "NFL WEEK 15: PLAYOFF PICTURE AND POWER RANKINGS SHAKEUP",
       "stories": [
@@ -63,131 +112,50 @@
           "postedAt": 1797251119939
         }
       ]
-    },
-    {
-      "title": "ARMY-NAVY: 127TH RIVALRY GAME",
-      "stories": [
-        {
-          "headline": "Army QB Cale Hellums Recites Bible Verse To Reporter After Win",
-          "url": "https://sports.yahoo.com/college-football/articles/army-qb-cale-hellums-recites-111325998.html",
-          "timestamp": 1797160405000,
-          "postedAt": 1797164352704
-        },
-        {
-          "headline": "Army Tops Navy 27-24 In Thriller With Trump, Air Force One Flyover",
-          "url": "https://www.foxnews.com/outkick-sports/army-defeats-navy-27-24-thriller-featuring-trump-air-force-one-flyover-record-field-goal",
-          "timestamp": 1797119707000,
-          "postedAt": 1797164352704
-        }
-      ]
-    },
-    {
-      "title": "UFC 335 RECAP",
-      "stories": [
-        {
-          "headline": "UFC 337 Set: Strickland-Imavov Rematch, Masvidal-Perry Announced",
-          "url": "https://www.thescore.com/mma/news/3682563/strickland-imavov-2-masvidal-perry-set-for-ufc-337",
-          "timestamp": 1797148968000,
-          "postedAt": 1797164352704
-        },
-        {
-          "headline": "Main And Co-Main Fighters Each Earn $100K Bonuses",
-          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/13/ufc-335-bonuses-diego-lopes-madam-butterfly/93215330007/",
-          "timestamp": 1797147120000,
-          "postedAt": 1797164352704
-        },
-        {
-          "headline": "Diego Lopes Wins BMF Title With First-Round KO Of Charles Oliveira",
-          "url": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335",
-          "timestamp": 1797139440000,
-          "postedAt": 1797164352704
-        },
-        {
-          "headline": "Alex Pereira Scores Scary KO Of Sergei Pavlovich In Co-Main",
-          "url": "https://bloodyelbow.com/2026/12/12/alex-pereira-vs-sergei-pavlovich-result-poatan-wins-ufc-335-co-main-event-with-savage-ko/",
-          "timestamp": 1797136286000,
-          "postedAt": 1797164352704
-        }
-      ]
-    },
-    {
-      "title": "MLS CUP FINAL SET: REVOLUTION VS. WHITECAPS",
-      "stories": [
-        {
-          "headline": "White's Late Strike Sends Whitecaps Back To MLS Cup Final",
-          "url": "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final",
-          "timestamp": 1797138493000,
-          "postedAt": 1797164352704
-        },
-        {
-          "headline": "Revolution Shut Out Charlotte FC To Reach 6th MLS Cup",
-          "url": "https://www.bostonherald.com/2026/12/12/dream-season-continues-as-revolution-march-past-charlotte-and-into-mls-cup-final/",
-          "timestamp": 1797131318000,
-          "postedAt": 1797164352704
-        }
-      ]
-    },
-    {
-      "title": "ANTHONY JOSHUA DETHRONES TYSON FURY FOR HEAVYWEIGHT TITLE",
-      "stories": [
-        {
-          "headline": "Frustrated Fans At Joshua-Fury Fight Find An Unlikely Ally",
-          "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/12/referee-urges-anthony-joshua-tyson-fury-start-fighting/93204910007/",
-          "timestamp": 1797062700000,
-          "postedAt": 1797078155502
-        },
-        {
-          "headline": "Lackluster Win Still Gives Joshua's Career New Life",
-          "url": "https://www.si.com/boxing/anthony-joshua-win-tyson-fury-lacked-excitement-gave-career-new-life",
-          "timestamp": 1797055856000,
-          "postedAt": 1797078155502
-        },
-        {
-          "headline": "Anthony Joshua Beats Tyson Fury To Become Three-Time Heavyweight Champion",
-          "url": "https://apnews.com/article/tyson-fury-aj-anthony-joshua-04709e2577c68fd4d919b181e779a864",
-          "timestamp": 1797055740000,
-          "feature": true,
-          "postedAt": 1797078155502
-        }
-      ]
-    },
-    {
-      "title": "NBA CUP: CELTICS CROWNED CHAMPIONS, TATUM NAMED MVP",
-      "stories": [
-        {
-          "headline": "NBA Cup Winners, Losers: Tatum, Wembanyama Lead All-Tourney Team",
-          "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
-          "timestamp": 1797060462000,
-          "postedAt": 1797078155502
-        },
-        {
-          "headline": "Celtics' Stress Test Of Wembanyama Raises Questions About Spurs",
-          "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
-          "timestamp": 1797060420000,
-          "postedAt": 1797078155502
-        },
-        {
-          "headline": "Celtics Turn College Campus Into A Party For NBA Cup Night",
-          "url": "https://www.si.com/nba/as-nba-went-back-to-college-for-night-celtics-made-it-a-party",
-          "timestamp": 1797059343000,
-          "postedAt": 1797078155502
-        },
-        {
-          "headline": "Tatum Crowned NBA Cup MVP As Celtics Beat Spurs For Title",
-          "url": "https://www.thescore.com/nba/news/3681757/tatum-crowned-nba-cup-mvp-as-celtics-beat-spurs",
-          "timestamp": 1797055477000,
-          "postedAt": 1797078155502
-        }
-      ]
     }
   ],
   "columns": {
     "left": [
       {
-        "headline": "Texas Tech's Tommy Castellanos Challenges Miami Ahead Of Round 1",
-        "url": "https://sports.yahoo.com/college-football/articles/texas-tech-qb-tommy-castellanos-110000878.html",
-        "timestamp": 1797332400000,
-        "postedAt": 1797335904501
+        "headline": "Carbery Previews Ovechkin's Final Game In Dallas",
+        "url": "https://russianmachineneverbreaks.com/2026/12/15/capitals-morning-skate-spencer-carbery-previews-stars-lineup-news-alex-ovechkins-final-game-dallas/",
+        "timestamp": 1797376732000,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "NFL Investigating League-Wide Coach Headset Outage",
+        "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-nfl-investigating-league-110000975.html",
+        "timestamp": 1797418800000,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Derrick Henry Becomes First Player With 12 Rushing TDs In Eight Seasons",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-is-the-first-player-in-nfl-history-with-12-rushing-tds-in-eight-seasons",
+        "timestamp": 1797410772000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Ohio State Defensive Backs McClain, Mathews Declare For NFL Draft",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
+        "timestamp": 1797395961000,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Bears Give Chicago 30 Days To Produce Stadium Plan After Pritzker Signs Bill",
+        "url": "https://abc7chicago.com/post/illinois-governor-jb-pritzker-signs-chicago-bears-stadium-bill/20165437/",
+        "timestamp": 1797384873000,
+        "photo": true,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Patriots' A.J. Brown Ruled Out For Rest Of Regular Season",
+        "url": "https://www.cbssports.com/nfl/news/patriots-a-j-brown-ineligible-return-regular-season-offseason-trade-ages-poorly-wrs-injuries/",
+        "timestamp": 1797369093000,
+        "photo": true,
+        "postedAt": 1797423575985,
+        "image": "/img/sports-2.jpg"
       },
       {
         "headline": "Pokemon Craze Sweeps Through NFL Locker Rooms",
@@ -209,7 +177,7 @@
         "feature": true,
         "photo": true,
         "postedAt": 1797335904501,
-        "image": "/img/sports-3.jpg"
+        "image": "/img/sports-6.jpg"
       },
       {
         "headline": "Dante Moore Spurns NFL Draft Again, Returns To Oregon",
@@ -218,7 +186,7 @@
         "feature": true,
         "photo": true,
         "postedAt": 1797335904501,
-        "image": "/img/sports-4.jpg"
+        "image": "/img/sports-7.jpg"
       },
       {
         "headline": "Dana White Confirms Conor McGregor's 11-Year UFC Record Broken",
@@ -226,8 +194,7 @@
         "timestamp": 1797249485000,
         "feature": true,
         "photo": true,
-        "postedAt": 1797251119939,
-        "image": "/img/sports-6.jpg"
+        "postedAt": 1797251119939
       },
       {
         "headline": "Kansas State QB Avery Johnson Enters Transfer Portal",
@@ -263,58 +230,6 @@
         "postedAt": 1797251119939
       },
       {
-        "headline": "Paul George Shines In Celtics' Win",
-        "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship",
-        "timestamp": 1797143207000,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "Kentucky Upsets No. 18 Louisville On Zoom Diallo's Buzzer-Beater",
-        "url": "https://sports.yahoo.com/mens-college-basketball/article/kentucky-upsets-no-18-louisville-behind-zoom-diallos-last-second-jumper-235744879.html",
-        "timestamp": 1797121020000,
-        "photo": true,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "Western Michigan Hires Brian Kelly As Head Coach",
-        "url": "https://www.cbssports.com/college-football/news/western-michigan-brian-kelly-lsu-notre-dame-coach/",
-        "timestamp": 1797107859000,
-        "feature": true,
-        "photo": true,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "Insider: Lane Kiffin's Personal Lifestyle Creating Staff Problems At LSU",
-        "url": "https://sports.yahoo.com/college-football/articles/lane-kiffins-personal-lifestyle-creating-113500523.html",
-        "timestamp": 1797075300000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Montana State Sets Program TD Record, Routs Mercer 45-3 For Third Straight Semifinal",
-        "url": "http://www.espn.com/ncf/recap",
-        "timestamp": 1797052472000,
-        "photo": true,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Jeffries Slams 'Hypocrisy' Of Protect College Sports Act",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
-        "timestamp": 1797037256000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Rams Downgrade Cornerback Josh Wallace To Doubtful Vs. 49ers",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
-        "timestamp": 1797066120000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Do The Bills Have A Josh Allen Problem Heading Into Week 14?",
-        "url": "https://deadspin.com/do-the-buffalo-bills-have-a-josh-allen-problem/",
-        "timestamp": 1797162952000,
-        "postedAt": 1797164352704
-      },
-      {
         "headline": "49ers Rout Rams Behind Brock Purdy, Christian McCaffrey",
         "url": "https://www.santacruzsentinel.com/2026/12/13/49ers-rams-nfc-west-brock-purdy-christian-mccaffrey-studs-duds-kurtenbach-1213/",
         "timestamp": 1797208420000,
@@ -335,6 +250,47 @@
     ],
     "center": [
       {
+        "headline": "Wembanyama Scores 15 Of Spurs' Final 16 Points To Close Out Cavs",
+        "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+        "timestamp": 1797423052000,
+        "photo": true,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Vikings Optimistic Top Return Man Myles Price Will Play Vs. Lions",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
+        "timestamp": 1797421804000,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Jokic, Opponent Ejected For Fighting In Nuggets' Win Over Trail Blazers",
+        "url": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html",
+        "timestamp": 1797405780000,
+        "photo": true,
+        "postedAt": 1797423575985,
+        "image": "/img/sports-0.jpg"
+      },
+      {
+        "headline": "Able, Brown Lead North Carolina Past NC State 86-84",
+        "url": "https://goheels.com/news/2026/12/15/mens-basketball-mbb-recap-vs-ncsu-greensboro",
+        "timestamp": 1797399607000,
+        "photo": true,
+        "postedAt": 1797423575985,
+        "image": "/img/sports-1.jpg"
+      },
+      {
+        "headline": "Buccaneers' Mike Evans Returns To Limited Practice, Eyes Thursday Return",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-returns-to-a-limited-practice-giving-him-a-chance-to-play-thursday",
+        "timestamp": 1797393352000,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "IOC Confirms Sports Recommended For 2032 Brisbane Olympics",
+        "url": "https://www.olympics.com/ioc/news/brisbane-2032-olympic-sports-programme-ioc-executive-board-confirms-disciplines-recommended-for-inclusion-and-those-requiring-further-evaluation",
+        "timestamp": 1797349662000,
+        "postedAt": 1797423575985
+      },
+      {
         "headline": "Oregon State Beavers Capture Program's First National Soccer Title",
         "url": "https://www.oregonlive.com/beavers/2026/12/oregon-state-wins-its-first-national-soccer-title.html",
         "timestamp": 1797308400000,
@@ -346,7 +302,7 @@
         "timestamp": 1797332400000,
         "photo": true,
         "postedAt": 1797335904501,
-        "image": "/img/sports-1.jpg"
+        "image": "/img/sports-4.jpg"
       },
       {
         "headline": "Will Smith Scores Twice As Sharks Beat Canucks 5-2",
@@ -396,64 +352,6 @@
         "postedAt": 1797251119939
       },
       {
-        "headline": "Bears RB D'Andre Swift Likely Out Vs. Dolphins",
-        "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
-        "timestamp": 1797159630000,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "UConn Tops No. 5 Kansas Behind Freshman's Career-High 28",
-        "url": "https://www.thescore.com/ncaab/news/3682490/u-conn-tops-no-5-kansas-behind-freshman-landrews-career-high-28",
-        "timestamp": 1797148968000,
-        "photo": true,
-        "postedAt": 1797164352704,
-        "image": "/img/sports-7.jpg"
-      },
-      {
-        "headline": "Capitals Shut Out Avalanche Behind Logan Thompson",
-        "url": "https://russianmachineneverbreaks.com/2026/12/12/tom-wilson-under-avalanche-skin-logan-thompson-shutout-road-win-capitals/",
-        "timestamp": 1797136779000,
-        "photo": true,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "Army Vs. Navy: Prediction, Pick, Odds For 127th Edition",
-        "url": "https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/",
-        "timestamp": 1797041734000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Lincoln Riley On Alert As USC Loses Two More Players To Transfer Portal",
-        "url": "https://sports.yahoo.com/college-football/articles/lincoln-riley-alert-usc-loses-113000568.html",
-        "timestamp": 1797075000000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "No. 1 Nebraska Powers Past No. 5 Texas, Advances To Elite Eight",
-        "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/nebraska-volleyball-8/",
-        "timestamp": 1797049493000,
-        "photo": true,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Adam Silver: Seattle Would Get Sonics Name, History Back In Expansion",
-        "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/12/11/adam-silver-believes-okc-thunder-will-gift-seattle-its-sonics-nba-history/93200948007/",
-        "timestamp": 1797041904000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Lions' Jahmyr Gibbs, Rams' Myles Garrett Both Questionable For Week 14",
-        "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
-        "timestamp": 1797039391000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Amon-Ra St. Brown Chases Historic 90-Catch Mark Vs. Titans",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons",
-        "timestamp": 1797154742000,
-        "postedAt": 1797164352704
-      },
-      {
         "headline": "Baker Mayfield's Walk-Off TD Stuns Ravens, A Buccaneers First",
         "url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history",
         "timestamp": 1797207600000,
@@ -473,13 +371,38 @@
         "postedAt": 1797335904501
       },
       {
-        "headline": "Dickert Fires Whittingham's Assistants, Strength Staff At Michigan",
-        "url": "https://apnews.com/article/jake-dickert-michigan-8ffdc3849a9353b7f5835ccdcda2914d",
-        "timestamp": 1797113760000,
-        "postedAt": 1797164352704
+        "headline": "Despite House Passage, Work Remains To Get Bill Across Finish Line",
+        "url": "https://sports.yahoo.com/college-football/article/despite-11th-hour-house-passage-of-protect-college-sports-act-theres-work-to-be-done-to-get-it-across-the-finish-line-045700690.html",
+        "timestamp": 1797396900000,
+        "postedAt": 1797423575985
       }
     ],
     "right": [
+      {
+        "headline": "JAGUARS ROUT STEELERS 27-9 AS LAWRENCE EXITS WITH CONCUSSION",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9",
+        "timestamp": 1797335904501,
+        "postedAt": 1797335904501
+      },
+      {
+        "headline": "Messi Wins Record Third Straight MLS MVP Award",
+        "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
+        "timestamp": 1797353598000,
+        "photo": true,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Anthony Davis, Julius Randle Among Names To Watch As NBA Trade Season Opens",
+        "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
+        "timestamp": 1797351467000,
+        "postedAt": 1797423575985
+      },
+      {
+        "headline": "Canada: Toronto FC Hires Priske After Six Playoff-Less Seasons",
+        "url": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls",
+        "timestamp": 1797349786000,
+        "postedAt": 1797423575985
+      },
       {
         "headline": "BILLS STORM BACK TO STUN PACKERS 40-37 IN SNF THRILLER",
         "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
@@ -492,7 +415,7 @@
         "timestamp": 1797332872000,
         "photo": true,
         "postedAt": 1797335904501,
-        "image": "/img/sports-0.jpg"
+        "image": "/img/sports-3.jpg"
       },
       {
         "headline": "Rockets' Udoka Ejected After Two Quick Technicals",
@@ -500,7 +423,7 @@
         "timestamp": 1797321364000,
         "photo": true,
         "postedAt": 1797335904501,
-        "image": "/img/sports-2.jpg"
+        "image": "/img/sports-5.jpg"
       },
       {
         "headline": "Fever Coaching Search: Five Candidates To Lead Caitlin Clark",
@@ -513,14 +436,7 @@
         "url": "https://www.sbnation.com/nfl/1139539/chuck-clark-crash-out-lions-video-ejection-titans",
         "timestamp": 1797285246000,
         "photo": true,
-        "postedAt": 1797335904501,
-        "image": "/img/sports-5.jpg"
-      },
-      {
-        "headline": "OHIO STATE'S JEREMIAH SMITH WINS 2026 HEISMAN TROPHY",
-        "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume",
-        "timestamp": 1797164352704,
-        "postedAt": 1797164352704
+        "postedAt": 1797335904501
       },
       {
         "headline": "How An NBA Cup Run Turned Around The Celtics' Season",
@@ -550,52 +466,6 @@
         "postedAt": 1797251119939
       },
       {
-        "headline": "Magic's Franz Wagner Exits With Sprained Ankle",
-        "url": "https://www.nba.com/news/magic-franz-wagner-sprained-left-ankle",
-        "timestamp": 1797130521000,
-        "photo": true,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "Could Seattle Get The SuperSonics Back? NBA Eyes Expansion",
-        "url": "https://www.cbssports.com/nba/news/nba-expansion-seattle-supersonics-las-vegas-adam-silver/",
-        "timestamp": 1797097070000,
-        "photo": true,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "UMass, Frank Martin Part Ways After Profanity-Laced Recording Leak",
-        "url": "https://www.espn.com/mens-college-basketball/story/_/id/50756434/umass-parts-ways-frank-martin-leaked-recording",
-        "timestamp": 1797040560000,
-        "feature": true,
-        "photo": true,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Miami OL Jackson Cantwell Plans To Enter Transfer Portal",
-        "url": "https://www.espn.com/college-football/story/_/id/50755922/miami-ol-jackson-cantwell-plans-enter-college-football-transfer-portal",
-        "timestamp": 1797037191000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Co-Main Event: Martin Bakole Demolishes Deontay Wilder With Brutal KO",
-        "url": "https://www.mmafighting.com/boxing/525753/video-martin-bakole-demolishes-deontay-wilder-with-brutal-3rd-round-knockout-in-fury-vs-joshua-co-main-event",
-        "timestamp": 1797038640000,
-        "postedAt": 1797078155502
-      },
-      {
-        "headline": "Packers' Playoff Picture Hinges On Bills Showdown",
-        "url": "https://sports.yahoo.com/nfl/articles/packers-playoff-picture-odds-remaining-120201077.html",
-        "timestamp": 1797163321000,
-        "postedAt": 1797164352704
-      },
-      {
-        "headline": "Rams QB Matthew Stafford Playing Through UCL Sprain",
-        "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
-        "timestamp": 1797163224000,
-        "postedAt": 1797164352704
-      },
-      {
         "headline": "Bengals Beat Chiefs Again At Home As Andy Reid's Cincinnati Curse Continues",
         "url": "https://sports.yahoo.com/nfl/articles/andy-reid-never-won-cincinnati-120500641.html",
         "timestamp": 1797249900000,
@@ -618,6 +488,12 @@
         "url": "https://sports.yahoo.com/college-football/articles/ohio-state-defensive-coordinator-blake-113100123.html",
         "timestamp": 1797334260000,
         "postedAt": 1797335904501
+      },
+      {
+        "headline": "College Sports Bill Gets Lifeline From Congress As Clock Runs Out",
+        "url": "https://www.usatoday.com/story/sports/college/2026/12/15/protect-college-sports-act-house-votes-to-approve-bill-senate-next-trump-ncaa/93251808007/",
+        "timestamp": 1797399540000,
+        "postedAt": 1797423575985
       }
     ]
   },
@@ -635,19 +511,10 @@
       "league": "NBA",
       "home": "POR",
       "away": "DEN",
-      "state": "in",
-      "note": "5:36 - 3rd",
-      "homeScore": "60",
-      "awayScore": "77"
-    },
-    {
-      "league": "NBA",
-      "home": "CLE",
-      "away": "SA",
       "state": "post",
       "note": "Final",
-      "homeScore": "113",
-      "awayScore": "117"
+      "homeScore": "111",
+      "awayScore": "120"
     },
     {
       "league": "NHL",
