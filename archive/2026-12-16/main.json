@@ -1,0 +1,722 @@
+{
+  "lastUpdated": 1797335457061,
+  "heroSetDate": "2026-12-15",
+  "hero": {
+    "headline": "TRUMP CLOSES G20 WITH XI MEETING AS VIETNAM, INDIA TRADE DEALS SIGNED",
+    "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+    "sublinks": [
+      {
+        "text": "AI Regulation And Trade Truce Dominate Summit's Final Day",
+        "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+      },
+      {
+        "text": "Trump Touts $500 Billion India Trade Deal As Summit Centerpiece",
+        "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
+      },
+      {
+        "text": "Critics Ask Whether Trump Personally Profits From Hosting Summit",
+        "url": "https://www.ms.now/news/trump-g20-doral-ethics-golf-club-commercial-property-emoluments"
+      }
+    ],
+    "postedAt": 1797335457061,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "'DUNE' SMASHES BOX OFFICE RECORDS",
+      "stories": [
+        {
+          "headline": "AMC Reports Record $100 Million In 'Dune' Presales",
+          "url": "https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/",
+          "timestamp": 1797334843957,
+          "postedAt": 1797335457061
+        },
+        {
+          "headline": "Early Numbers Point To Possibly Biggest Box-Office Weekend Ever",
+          "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035",
+          "timestamp": 1797334843957,
+          "postedAt": 1797335457061
+        }
+      ]
+    },
+    {
+      "title": "TRUMP PRESSURES ZELENSKY AHEAD OF G20",
+      "stories": [
+        {
+          "headline": "Zelensky Addresses Strained Relationship With Trump Over War Strategy",
+          "url": "https://www.newsweek.com/canada-new-foreign-policy-strained-relations-us-trump-12807987",
+          "timestamp": 1797146100000,
+          "postedAt": 1797164026107
+        },
+        {
+          "headline": "Trump Urges Zelenskiy To Accept Peace Deal Before G20 Summit",
+          "url": "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/",
+          "timestamp": 1797144193000,
+          "postedAt": 1797164026107
+        },
+        {
+          "headline": "Doral Braces For Disruption As Trump Brings G20 Summit To Town",
+          "url": "https://www.alternet.org/trump-doral-g20/",
+          "timestamp": 1797077079674,
+          "postedAt": 1797077704949
+        },
+        {
+          "headline": "Foreign Press Says Weakened Trump Seeks To 'Bedazzle' At G20",
+          "url": "https://www.france24.com/en/live-news/20261211-weakened-trump-seeks-to-bedazzle-g20-at-his-golf-club",
+          "timestamp": 1797077079674,
+          "postedAt": 1797077704949
+        },
+        {
+          "headline": "Trump Approval Falls To 32% As Christmas Nears, Survey Finds",
+          "url": "https://www.yahoo.com/news/articles/trump-approval-holds-near-career-221455701.html",
+          "timestamp": 1797334843956,
+          "postedAt": 1797335457061
+        }
+      ]
+    },
+    {
+      "title": "VANCE PUSHES ECONOMIC POPULISM",
+      "stories": [
+        {
+          "headline": "Vance Warns Of 'Revolution' If GOP Rejects Populist Turn",
+          "url": "https://newscord.org/article/vance-warns-us-could-face-revolution-if-republicans-fail-to-address-economic-pro--Story_20261213_Vanceswarningsignalsf8c75843",
+          "timestamp": 1797163445076,
+          "postedAt": 1797164026107
+        },
+        {
+          "headline": "Vance Tells CEOs To Hire American Workers And Give Them A Stake",
+          "url": "https://www.politico.com/news/2026/12/12/vance-to-ceos-hire-american-workers-and-give-them-a-stake-01208512",
+          "timestamp": 1797121140000,
+          "postedAt": 1797164026107
+        }
+      ]
+    },
+    {
+      "title": "LOUISIANA RUNOFFS CLOSE OUT 2026 MIDTERMS",
+      "stories": [
+        {
+          "headline": "GOP Sweeps Last Races As 2026 Midterm Cycle Concludes",
+          "url": "https://thesun.my/news/world-news/republicans-take-final-two-louisiana-house-runoffs-to-conclude-2026-us-midterm-elections/",
+          "timestamp": 1797137017000,
+          "postedAt": 1797164026107
+        },
+        {
+          "headline": "Republicans Win Final Two Louisiana House Runoffs, AP Projects",
+          "url": "https://www.msn.com/en-us/news/other/republicans-win-2-runoffs-in-louisiana-in-final-2026-house-races-ap-projects/ar-AA2jrq6h",
+          "timestamp": 1797108534000,
+          "feature": true,
+          "postedAt": 1797164026107
+        }
+      ]
+    },
+    {
+      "title": "MIDEAST WAR: IRAN TENSIONS, HOUTHI ATTACKS ESCALATE",
+      "stories": [
+        {
+          "headline": "Iran Wounded More US Troops Than Previously Disclosed, Records Show",
+          "url": "https://beritajejaring.co.id/en/iranian-strike-kuwait-43-wounded",
+          "timestamp": 1797077079674,
+          "feature": true,
+          "postedAt": 1797077704949
+        },
+        {
+          "headline": "Saudi Crown Prince Pulls Out Of Event As Houthi Attacks Rock Kingdom",
+          "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+          "timestamp": 1797077079674,
+          "postedAt": 1797077704949
+        },
+        {
+          "headline": "IAEA Chief Calls Iran War A 'Waste Of Time'",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html?unlocked_article_code=1.XFE.HHgt.Bk3BWQqndbos&smid=url-share",
+          "timestamp": 1797077079674,
+          "postedAt": 1797077704949
+        },
+        {
+          "headline": "Iran Rejects US Offer Of Humanitarian Aid Amid Health Crisis",
+          "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
+          "timestamp": 1797057960000,
+          "postedAt": 1797077704949
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Supreme Court allows states to require schools to display the 10 Commandments ✊",
+        "url": "https://notthebee.com/article/supreme-court-allows-states-to-mandate-10-commandments-in-schools-/",
+        "timestamp": 1797268017000,
+        "postedAt": 1797335543744
+      },
+      {
+        "headline": "Key FBI Material Remains Missing From Russiagate Document Release",
+        "url": "https://www.realclearinvestigations.com/articles/2026/12/15/key_fbi_material_remains_missing_from_russiagate_document_release_1226321.html",
+        "timestamp": 1797284580000,
+        "postedAt": 1797335543744
+      },
+      {
+        "headline": "Deal Adds New Restrictions On Federal Employee Layoffs",
+        "url": "https://federalnewsnetwork.com/workforce/2026/12/trump-administration-agrees-to-new-restrictions-on-federal-employee-layoffs/",
+        "timestamp": 1797301545000,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Stock-Market Selloff Nears 'Critical Breaking Point,' Analysts Warn",
+        "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52",
+        "timestamp": 1797334843956,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "UK: PM Warns World 'Possibly Weeks Away' From Dangerous Incident",
+        "url": "https://www.standard.co.uk/news/politics/andy-burnham-ai-incident-dangerous-b1309033.html",
+        "timestamp": 1797334843956,
+        "postedAt": 1797335457061,
+        "image": "/img/main-6.jpg"
+      },
+      {
+        "headline": "At Least 3 Injured In Plane Collision At JFK Airport",
+        "url": "https://abc7ny.com/post/el-al-delta-connection-planes-collide-jfk-airport-new-york/20164543/",
+        "timestamp": 1797325177000,
+        "photo": true,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Ithaca Band Teacher Facing Child Sex-Crime Charges Found Dead In Jail",
+        "url": "https://cnycentral.com/news/local/middle-school-band-teacher-facing-child-sex-crime-charges-found-dead-at-broome-county-jail",
+        "timestamp": 1797320817000,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Pilot Who Dropped Pro-Democracy Leaflets Over Cuba Arrested Walking Dog",
+        "url": "https://people.com/canadian-pilot-arrested-after-dropping-anti-government-leaflets-over-cuba-and-landing-in-everglades-12382108",
+        "timestamp": 1797318300000,
+        "photo": true,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Trump Uses TikTok Settlement Fund To Remake Washington, Advocates Say",
+        "url": "https://apnews.com/article/trump-tiktok-settlement-childrens-privacy-35b8429c2b119be449f0c46641c944ee",
+        "timestamp": 1797310980000,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Bizarre 'Fire Amoeba' Thrives At Temperatures Once Thought Impossible",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+        "timestamp": 1797306620000,
+        "photo": true,
+        "postedAt": 1797335457061,
+        "image": "/img/main-0.jpg"
+      },
+      {
+        "headline": "Whither Brazilian Nationalism?",
+        "url": "https://www.theamericanconservative.com/whither-brazilian-nationalism/",
+        "timestamp": 1797177720000,
+        "postedAt": 1797250828300
+      },
+      {
+        "headline": "How Eric Trump Lost $1 Billion, Forbes Investigation Finds",
+        "url": "https://www.forbes.com/sites/danalexander/2026/12/11/how-eric-trump-lost-1-billion/",
+        "timestamp": 1797250024761,
+        "photo": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Texas Mosque Fires Reflect Year Of Rising Anti-Muslim Violence",
+        "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html?unlocked_article_code=1.X1E.oWnV.CV1pKSA_biN4&smid=url-share",
+        "timestamp": 1797250024761,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Senators Press Lutnick To Crack Down On Nvidia Chip Exports",
+        "url": "https://punchbowl.news/article/washington/lutnick-bessent-chips-spotlight/",
+        "timestamp": 1797247948000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Oklahoma Town's Entire Police Force Resigns After Woman, 70, Repeatedly Tased",
+        "url": "https://www.usatoday.com/story/news/nation/2026/12/13/oklahoma-police-force-resigns-woman-tased/93221515007/",
+        "timestamp": 1797219300000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Milwaukee Mosque Shooting Survivor Describes 'Excruciating Pain'",
+        "url": "https://www.fox6now.com/video/fmc-vw5rvoy0m68c731q",
+        "timestamp": 1797213600000,
+        "photo": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "28 Sets Of Human Remains Found In Stolen Moving Truck In Torrance",
+        "url": "https://www.nbclosangeles.com/news/local/torrance-stolen-moving-truck-28-human-remains/3982510/",
+        "timestamp": 1797209595000,
+        "photo": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Shooter At Large After Fatal Shooting At Indiana University-Area Mall",
+        "url": "https://abc7chicago.com/post/bloomington-shooting-today-police-responding-college-mall-active-shooter-incident-2894-east-3rd-street/20158690/",
+        "timestamp": 1797209285000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Poll: Trump Approval Sinks As Voters Favor Democrats For 2028",
+        "url": "https://www.scrippsnews.com/politics/trumps-approval-rating-sinks-as-voters-favor-democrats-for-2028",
+        "timestamp": 1797081863000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Sports Betting Linked To Surge In Bankruptcy And Suicide",
+        "url": "https://futurism.com/future-society/sports-betting-gambling-jp-morgan-mental-health",
+        "timestamp": 1797163445076,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Judge Orders Trump's East Potomac Golf Course To Stay Open",
+        "url": "https://www.politico.com/news/2026/12/13/east-potomac-golf-course-ruling",
+        "timestamp": 1797162381000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Bill Gates Takes Aim At Trump's Corporate AI Interventions",
+        "url": "https://www.benzinga.com/news/politics/26/12/64104562/bill-gates-takes-aim-at-trumps-corporate-interventions-very-unusual-for-a-republican-government",
+        "timestamp": 1797152727000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Man Sets Deputies And House On Fire With Flammable Liquid During Assault Call",
+        "url": "https://notthebee.com/article/man-sets-deputies-house-on-fire-with-flammable-liquid-during-assault-call/",
+        "timestamp": 1797093399000,
+        "photo": true,
+        "postedAt": 1797164026107,
+        "image": "/img/main-3.jpg"
+      },
+      {
+        "headline": "Florida Man arrested after trying to reenact GTA VI crimes in real life",
+        "url": "https://notthebee.com/article/florida-man-arrested-after-trying-to-reenact-gta-vi-crimes-in-real-life/",
+        "timestamp": 1797018131000,
+        "postedAt": 1797077734364
+      },
+      {
+        "headline": "The Bitter Feud Among That Gripped Mike Waltz's UN Outpost",
+        "url": "https://www.hindustantimes.com/world-news/us-news/mike-waltzs-exit-from-the-un-comes-amid-watchdog-probe-and-a-bitter-feud-report-101796960950737.html",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077734364
+      },
+      {
+        "headline": "Congress Bans Hemp Gummies Over President's Objection",
+        "url": "https://www.msn.com/en-us/money/general/ar-AA2jnJ9y",
+        "timestamp": 1797077079675,
+        "photo": true,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "MAGA's Lame-Duck Session Fizzles In Congress",
+        "url": "https://thehill.com/homenews/senate/6273428-trump-agenda-plans-collapse/",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "70+ Protests Planned After Fatal NYC Subway Stabbing Of Jacky Liang Jie Cai",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang",
+        "timestamp": 1797073200000,
+        "photo": true,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "N.J. Governor Vows To Be 'Furious' If 2028 Primary Lacks Diversity",
+        "url": "https://notthebee.com/article/new-jersey-governor-says-i-will-be-furious-if-the-2028-democratic-primary-is-full-of-straight-white-men/",
+        "timestamp": 1797188869000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Schools Announce Closings And Delays Ahead Of Winter Storm",
+        "url": "https://www.4029tv.com/article/school-closings-and-delays-announced-ahead-of-possible-winter-weather/74689538",
+        "timestamp": 1797216633000,
+        "postedAt": 1797250711945
+      }
+    ],
+    "center": [
+      {
+        "headline": "Long Live the Duke",
+        "url": "https://www.theamericanconservative.com/long-live-the-duke/",
+        "timestamp": 1797264060000,
+        "postedAt": 1797335543744
+      },
+      {
+        "headline": "TRUMP HOSTS G20 SUMMIT IN FLORIDA AS PUTIN JOINS VIA ZOOM",
+        "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
+        "timestamp": 1797250711945,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Federal Charges Accusing Comey Of Leaking To Media Are Dismissed",
+        "url": "https://www.houstonpublicmedia.org/npr/2026/12/15/nx-s1-6079609/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey/",
+        "timestamp": 1797321340000,
+        "feature": true,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "80 Federal, State And Local Government Agencies Hacked",
+        "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html",
+        "timestamp": 1797334843956,
+        "feature": true,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Apple Delays New Smartwatch Features Over Privacy Concerns",
+        "url": "https://finance.yahoo.com/news/apple-indefinitely-delays-launch-ai-210838567.html",
+        "timestamp": 1797334843956,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "California Supreme Court Set To Reject Newsom's Death-Row Commutation Bid",
+        "url": "https://www.kcra.com/article/california-supreme-court-newsom-death-sentences/74702755",
+        "timestamp": 1797315480000,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "This Day in Liberal Judicial Activism—December 13",
+        "url": "https://www.nationalreview.com/bench-memos/this-day-in-liberal-judicial-activism-december-13-9",
+        "timestamp": 1797120000000,
+        "postedAt": 1797250828300
+      },
+      {
+        "headline": "Chicago billionaires accused of hiring people to feed gourmet nuts to squirrels, leading to unexpected explosion of rat population",
+        "url": "https://notthebee.com/article/chicago-billionaires-accused-of-hiring-people-to-feed-gourmet-nuts-to-squirrels-in-public-park-leading-to-unexpected-explosion-of-rat-population/",
+        "timestamp": 1797172342000,
+        "postedAt": 1797250828300
+      },
+      {
+        "headline": "Disorder Makes a Comeback in Mamdani’s New York",
+        "url": "https://www.nationalreview.com/article/disorder-makes-a-comeback-in-mamdani-s-new-york",
+        "timestamp": 1797199200000,
+        "postedAt": 1797250828300
+      },
+      {
+        "headline": "Stephen Miller Confronts West Wing Staff Exodus",
+        "url": "https://www.nacionale.com/en/articles/who-has-left-white-house-since-midterms-stephen-miller-chief-of-staff-departures-list",
+        "timestamp": 1797250024761,
+        "photo": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Epstein Built Web Of Elite Men And Women He Exploited, NYT Finds",
+        "url": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html?unlocked_article_code=1.XlE.2KCV.g-BHkfX4sZzd&smid=url-share",
+        "timestamp": 1797250024761,
+        "feature": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Fed Governor Lisa Cook's Case Moves From Courts To White House",
+        "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+        "timestamp": 1797250024761,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Celtics Win NBA Cup As Pelicans, Nets Swing Big Trade",
+        "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/12/14/nba-power-rankings-celtics-win-2026-nba-cup-pelicans-nets-make-big-time-trade/93213346007/",
+        "timestamp": 1797217440000,
+        "photo": true,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "What We Know About CBP Officer's Killing Of Olivia Kim Quinn",
+        "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/",
+        "timestamp": 1797211618000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Death Valley's Ancient Lake Reappears After Record Rainfall",
+        "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+        "timestamp": 1797163445077,
+        "photo": true,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Plunging Bank Stocks Seen As Dangerous Sign For Market",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/plunging-bank-stocks-dangerous-sign-143000946.html",
+        "timestamp": 1797163445076,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Second Victim Dies After Haight-Ashbury Hostage Standoff",
+        "url": "https://www.sfchronicle.com/bayarea/article/four-injured-in-haight-ashbury-residential-fire-22577250.php",
+        "timestamp": 1797134370000,
+        "photo": true,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Slain NYC Chef's Family Arrives For Funeral After Trump-Mamdani Effort",
+        "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
+        "timestamp": 1797123900000,
+        "photo": true,
+        "postedAt": 1797164026107,
+        "image": "/img/main-2.jpg"
+      },
+      {
+        "headline": "Why Trump Is Ramping Up Pressure On Cuba",
+        "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit",
+        "timestamp": 1797107345000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "RealClear: West Bank Violence And The Return Of Firing Squads",
+        "url": "https://www.realclearinvestigations.com/video/2026/12/12/west_bank_violence_return_of_firing_squads_and_more_1226036.html",
+        "timestamp": 1797092760000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Could Bukele’s Haiti Gambit Work?",
+        "url": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+        "timestamp": 1797005160000,
+        "postedAt": 1797077734364
+      },
+      {
+        "headline": "Giant 401(k) Provider's Tech Outage Blocks Customer Access for 9 Days",
+        "url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077734364
+      },
+      {
+        "headline": "NOONAN: Tech's 'Three Mile Island' Is Coming",
+        "url": "https://sg.news.yahoo.com/peggy-noonan-says-tech-moguls-191429933.html",
+        "timestamp": 1797077079675,
+        "postedAt": 1797077734364
+      },
+      {
+        "headline": "Senate Passes Funding Bill To Avert Government Shutdown",
+        "url": "https://www.bbc.com/news/articles/cwj0538ngd21o",
+        "timestamp": 1797047654000,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Elon Musk's Custody Battle Erupts In NYC Courtroom Showdown",
+        "url": "https://www.dailymail.com/news/article-16362841",
+        "timestamp": 1797077079675,
+        "photo": true,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "JD Vance Crashed An 'Emily In Paris' Event At The French Ambassador's Residence",
+        "url": "https://www.yahoo.com/news/politics/articles/jd-vance-freak-crashed-emily-162815366.html",
+        "timestamp": 1797077079674,
+        "photo": true,
+        "postedAt": 1797077704949,
+        "image": "/img/main-4.jpg"
+      },
+      {
+        "headline": "Will 2027 Bring A Global Debt Crisis?",
+        "url": "https://www.aei.org/commentary/will-2027-produce-a-global-crisis/",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Trooper Arrested Her For DUI; She's Sent Him A Thank-You Card Every Year Since",
+        "url": "https://www.cbsnews.com/news/kim-slavens-thank-you-card-ohio-trooper-dui-arrest/",
+        "timestamp": 1797039840000,
+        "photo": true,
+        "postedAt": 1797077704949,
+        "image": "/img/main-5.jpg"
+      },
+      {
+        "headline": "Cyberattack Forces Multiple States' Health Insurance Marketplaces Offline",
+        "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+        "timestamp": 1797046380000,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Marco Rubio Plans A Presidential Run, Sources Say",
+        "url": "https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077704949
+      }
+    ],
+    "right": [
+      {
+        "headline": "Michigan governor celebrates baby slaughter in her official portrait",
+        "url": "https://notthebee.com/article/michigan-governor-celebrates-baby-slaughter-in-her-official-portrait/",
+        "timestamp": 1797268328000,
+        "postedAt": 1797335543744
+      },
+      {
+        "headline": "Listen In on Conversations",
+        "url": "https://www.ndtvprofit.com/technology/your-apple-watch-was-supposed-to-listen-to-conversations-now-apple-has-hit-pause-12466973",
+        "timestamp": 1797334843956,
+        "postedAt": 1797335543744
+      },
+      {
+        "headline": "Florida Neighbors Pay $6,000 To Free Father Of Autistic Son From ICE Detention",
+        "url": "https://www.bradenton.com/news/state/florida/article318544666.html",
+        "timestamp": 1797334843956,
+        "photo": true,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "AI 'Godfather' Warns Banks Could Collapse",
+        "url": "https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather",
+        "timestamp": 1797334843956,
+        "postedAt": 1797335457061,
+        "image": "/img/main-7.jpg"
+      },
+      {
+        "headline": "Cities Ban License-Plate Readers Amid Backlash Over Flock Surveillance",
+        "url": "https://www.kvcrnews.org/california-news/2026-12-14/state-sen-cervantes-on-proposed-state-bill-that-aims-to-ban-flock-and-other-automated-license-plate-readers",
+        "timestamp": 1797334843956,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "ICE Agents Say They Relied On Heart Emojis, Not Warrants, For Arrests",
+        "url": "https://www.sfchronicle.com/politics/article/ice-bay-area-arrests-22580776.php",
+        "timestamp": 1797307367000,
+        "postedAt": 1797335457061
+      },
+      {
+        "headline": "Can Robert Pattinson Restore the Classic James Bond?",
+        "url": "https://spectator.org/can-robert-pattinson-restore-the-classic-james-bond/",
+        "timestamp": 1797171660000,
+        "postedAt": 1797250828300
+      },
+      {
+        "headline": "Is Rubio Running for President or Not?",
+        "url": "https://www.theamericanconservative.com/is-rubio-running-for-president-or-not/",
+        "timestamp": 1797177900000,
+        "postedAt": 1797250828300
+      },
+      {
+        "headline": "FAR-RIGHT ACTIVIST JAKE LANG DETAINED AFTER TRUCK HITS OFFICER AT MILWAUKEE MOSQUE RALLY",
+        "url": "https://www.msn.com/en-us/news/news/jake-lang-detained-after-truck-hits-officer-at-rally-near-milwaukee-mosque/ar-AA2jriay",
+        "timestamp": 1797164026107,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Housing Recession Taking Hold Across US Market",
+        "url": "https://www.dailymail.com/real-estate/article-16342887/america-housing-recession-experts-prediction.html",
+        "timestamp": 1797250024761,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "The Amazonian 'Stinkbird' That Eats Like A Cow",
+        "url": "https://www.bbc.com/future/article/20261211-the-amazonian-stinkbird-the-bizarre-bird-that-eats-like-a-cow",
+        "timestamp": 1797242400000,
+        "photo": true,
+        "postedAt": 1797250711945,
+        "image": "/img/main-1.jpg"
+      },
+      {
+        "headline": "Haight Standoff Victims Identified By Church Officials",
+        "url": "https://www.sfchronicle.com/bayarea/article/haight-hostage-victims-identified-22578175.php",
+        "timestamp": 1797219844000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "SHOOTER KILLS ONE, WOUNDS ANOTHER IN TARGETED ATTACK AT MILWAUKEE ISLAMIC CENTER",
+        "url": "https://keyt.com/news/national-world/cnn-national/2026/12/11/shooter-kills-1-person-and-wounds-another-in-targeted-attack-at-milwaukee-islamic-center/",
+        "timestamp": 1797077704949,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Social Security Administration Cuts Off Some State Computer Links Amid Cyberattacks",
+        "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+        "timestamp": 1797110419000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "AOC Preps For Big-Money Senate Race After $690M Texas Contest",
+        "url": "https://nypost.com/2026/12/12/us-news/aoc-preps-for-big-money-senate-race-as-primary-opponents-fall-away/",
+        "timestamp": 1797093120000,
+        "postedAt": 1797164026107
+      },
+      {
+        "headline": "Rosie Returns?",
+        "url": "https://www.theamericanconservative.com/rosie-returns/",
+        "timestamp": 1797004980000,
+        "postedAt": 1797077734364
+      },
+      {
+        "headline": "Appeals Court Rules Pentagon Can't Punish Mark Kelly Over Troop Video",
+        "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+        "timestamp": 1797036420000,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Poll: Americans Want Compromise In 2027",
+        "url": "https://www.mibolsillo.co/news/74-of-americans-want-trump-to-compromise-with-democrats-as-economic-concerns-dominate-the-2027-agenda-20261211-0001.html",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "US Escalates Pressure On Cuban Leadership: Accept Exile Or Risk Invasion",
+        "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html?unlocked_article_code=1.XFE.HOfl.63GFibFgEHt4&smid=url-share",
+        "timestamp": 1797077079674,
+        "feature": true,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Putin Says He'll Agree To Holiday Ceasefire In Ukraine",
+        "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+        "timestamp": 1797067772000,
+        "photo": true,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Passport Data Breach Exposes Celebrities, Politicians And Tech Leaders",
+        "url": "https://apnews.com/a82c296bab52506a727f79530b0c07d3",
+        "timestamp": 1797077079675,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Cybersecurity Experts Say Attacks Now Hit 'Every Week' As Bots Proliferate",
+        "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+        "timestamp": 1797077079675,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Laura Loomer Escalates Attacks On Vance As He Eyes White House",
+        "url": "https://www.yahoo.com/news/articles/trump-loyalist-laura-loomer-escalates-110247415.html",
+        "timestamp": 1797077079674,
+        "postedAt": 1797077704949
+      },
+      {
+        "headline": "Democratic Socialist Nithya Raman Sworn In As LA Mayor",
+        "url": "https://apnews.com/article/los-angeles-nithya-raman-socialist-mayor-325dce3273208b3eb6320822950808d8",
+        "timestamp": 1797245160000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "How Cultural Shifts Fueled Socialism's Rise In 2026 Politics",
+        "url": "https://www.usatoday.com/videos/news/politics/2026/12/14/heres-how-young-voters-changed-the-political-landscape-in-2026/93196704007/",
+        "timestamp": 1797213900000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "N.J. Governor Says All-'Straight White Men' 2028 Field Concerns Her",
+        "url": "https://newjerseyglobe.com/governor/sherrill-says-shed-be-furious-if-2028-democratic-presidential-debate-stage-is-all-straight-white-men/",
+        "timestamp": 1797216000000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "Severe Storms, Possible Tornadoes Threaten Central Florida",
+        "url": "https://www.wesh.com/article/severe-weather-monday-florida-flood-tornado-possible/74690374",
+        "timestamp": 1797242160000,
+        "postedAt": 1797250711945
+      },
+      {
+        "headline": "St. Louis Activates Code Blue Ahead Of Snowfall",
+        "url": "https://fox2now.com/news/missouri/st-louis-activates-code-blue-level-2-ahead-of-projected-snowfall/",
+        "timestamp": 1797198741000,
+        "postedAt": 1797250711945
+      }
+    ]
+  },
+  "balance": {
+    "left": 713,
+    "right": 699,
+    "independent": 0,
+    "days": 30,
+    "total": 1412,
+    "pctLeft": 50,
+    "pctRight": 50
+  }
+}
