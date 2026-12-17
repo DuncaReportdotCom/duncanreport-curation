@@ -1,0 +1,658 @@
+{
+  "lastUpdated": 1797511247767,
+  "heroSetDate": "2026-12-17",
+  "hero": {
+    "headline": "LUTNICK FACES BIPARTISAN SENATE GRILLING OVER NVIDIA CHIP-SMUGGLING SCANDAL",
+    "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/",
+    "sublinks": [
+      {
+        "text": "Senate Panel Also Seeks Testimony From Nvidia Board Chair, Directors",
+        "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+      },
+      {
+        "text": "Top Democrat Probes Whether DOJ, FBI Shielded Nvidia CEO From Prosecution",
+        "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/"
+      },
+      {
+        "text": "State Dept Cable Cited 'Industrial-Scale Diversion' Of Nvidia Chips To China",
+        "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+      },
+      {
+        "text": "Trump Defends Huang: 'Let Him Go Back To Making Chips'",
+        "url": "https://www.barchart.com/story/news/9319352/let-him-go-back-to-making-chips-trump-defends-jensen-huang-as-new-affair-details-emerge"
+      },
+      {
+        "text": "How The Jensen Huang Scandal Unfolded, Explained",
+        "url": "https://www.cnn.com/interactive/2026/12/business/nvidia-stock-jensen-huang-scandal-timeline-vis/"
+      }
+    ],
+    "liveUpdates": [
+      {
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html"
+      }
+    ],
+    "postedAt": 1797511247767,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "TESLA WINS EU APPROVAL FOR SELF-DRIVING SOFTWARE",
+      "stories": [
+        {
+          "headline": "What Tesla's EU Self-Driving Win Means For Stock Outlook",
+          "url": "https://shattered.io/tesla-fsd-supervised-china-subscription-5-percent-ai4-robotaxi-dec-15/",
+          "timestamp": 1797335400000,
+          "postedAt": 1797336817053
+        },
+        {
+          "headline": "Tesla Shares Climb On News Of EU Assisted-Driving Approval",
+          "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+          "timestamp": 1797333630000,
+          "postedAt": 1797336817053
+        }
+      ]
+    },
+    {
+      "title": "TRUMP MEDIA'S NUCLEAR FUSION MERGER",
+      "stories": [
+        {
+          "headline": "'Very Random': Trump Media's Fusion Merger Draws Skepticism",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+          "timestamp": 1797328800000,
+          "postedAt": 1797336817053
+        },
+        {
+          "headline": "Trump Welcomes World Leaders To Doral Golf Club For G20 Summit",
+          "url": "https://www.cnbc.com/video/2026/12/14/pres-trump-welcomes-world-leaders-to-trump-doral-golf-club-for-g20-summit.html",
+          "timestamp": 1797250973000,
+          "postedAt": 1797252283460
+        },
+        {
+          "headline": "Diplomats Expect Little From Trump's Florida G20: 'Go, Listen, Smile, Leave'",
+          "url": "https://fortune.com/2026/12/14/g20-trump-florida-go-listen-to-trump-smile-leave/",
+          "timestamp": 1797246720000,
+          "postedAt": 1797252283460
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Current Price Of Silver As Of Thursday, December 17",
+        "url": "https://fortune.com/article/current-price-of-silver-12-17-2026/",
+        "timestamp": 1797509701000,
+        "postedAt": 1797511247767,
+        "image": "/img/markets-7.jpg"
+      },
+      {
+        "headline": "Oil Prices Extend Gains As Middle East Tanker Attacks Fan Supply Fears",
+        "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+        "timestamp": 1797506317000,
+        "photo": true,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "NYC Council Votes On Delivery Bill Amazon Has Fought For Months",
+        "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+        "timestamp": 1797505201000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "US Set To Ban Chinese Cars Despite Fears It Will Backfire",
+        "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
+        "timestamp": 1797504193000,
+        "photo": true,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Government Involvement In Picking CEOs Meets Overwhelming Opposition",
+        "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+        "timestamp": 1797503401000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Destroy The Status Quo And Rescue The American Dream",
+        "url": "https://www.realclearmarkets.com/economic-growth-outlook/links/destroy-the-status-quo-and-rescue-the-american-dream-2026-12-17",
+        "timestamp": 1797480060000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "NVIDIA HALTS CHINA SHIPMENTS OF CHIPS MEETING US EXPORT RULES",
+        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+        "timestamp": 1797336817053,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Gen Z Expects 401(k)s To Cover Retirement, But A Third Already Tapped Them",
+        "url": "https://finance.yahoo.com/economy/article/gen-z-expects-their-401k-to-cover-retirement-a-third-of-them-dipped-into-it-last-year-100000625.html",
+        "timestamp": 1797415200000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Euro Zone Growth Slows To Six-Month Low In December",
+        "url": "https://www.reuters.com/markets/europe/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi-2026-12-16/",
+        "timestamp": 1797417059000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Gold Falls On Firm Dollar As Sticky Inflation Keeps Rates In Focus",
+        "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
+        "timestamp": 1797416593000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Companies Tied To Dodgers Owner Mark Walter Get Reprieve In Federal Probe",
+        "url": "https://www.billionaires.africa/2026/12/13/billionaire-robert-krafts-16bn-data-center-faces-ban-vote/",
+        "timestamp": 1797407940000,
+        "photo": true,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "TSMC Picks Texas Site For $22.6 Billion Chipmaking Plant",
+        "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
+        "timestamp": 1797385320000,
+        "photo": true,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Chipotle To Remove Nonstick Grill Covers After Consumer Backlash",
+        "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+        "timestamp": 1797377084000,
+        "photo": true,
+        "postedAt": 1797424490734,
+        "image": "/img/markets-6.jpg"
+      },
+      {
+        "headline": "Why Bitcoin And Crypto Stocks Are Missing The Tech Rebound",
+        "url": "https://coinpedia.org/price-analysis/bitcoin-50k-rebound-is-losing-steam-as-futures-selling-continues-whats-next/",
+        "timestamp": 1797334980000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Europe's Market Rally Faces A 2027 Stress Test",
+        "url": "https://www.reuters.com/business/finance/europes-market-rally-faces-2027-stress-test-2026-12-15/",
+        "timestamp": 1797329397000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "New York Becomes Second US City To Ban Personalized Pricing",
+        "url": "https://www.reuters.com/legal/government/new-york-becomes-second-us-city-ban-personalized-pricing-2026-12-14/",
+        "timestamp": 1797328915000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Trump, Xi Take Center Stage At G20 As Trade Truce Nears Expiry",
+        "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+        "timestamp": 1797328889000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Trump And Warren Agree On Something, And Banks Are Scrambling",
+        "url": "https://www.zerohedge.com/personal-finance/trump-and-warren-finally-agree-something-and-banks-are-scrambling",
+        "timestamp": 1797250800000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Puma Shares Tumble As North American Licensing Woes Cloud Turnaround",
+        "url": "https://www.reuters.com/business/retail-consumer/puma-shares-drop-10-after-warning-wider-operating-loss-2026-12-14/",
+        "timestamp": 1797249995000,
+        "photo": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Check Point CEO: Cybersecurity Must Turn Proactive After Recent Attacks",
+        "url": "https://www.cnbc.com/video/2026/12/14/check-point-software-ceo-on-recent-cyberattacks-we-have-to-go-from-a-reactive-to-a-proactive-mode.html",
+        "timestamp": 1797249636000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "US Space, Energy And Patent Agencies Hit By New AI Hacking Wave",
+        "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+        "timestamp": 1797247936000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "AstraZeneca's Rhythm Deal Could Advance Push Into Obesity Market",
+        "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+        "timestamp": 1797335916000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "AI Attacks Are Now Inevitable; Blackouts Don't Have To Be",
+        "url": "https://fortune.com/2026/12/16/ai-cyberattacks-power-grid-blackouts-autonomous-power-systems/",
+        "timestamp": 1797420600000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Australia Probes Criminal Links To Cyberattacks As Albanese Urges AI Safeguards",
+        "url": "https://www.reuters.com/legal/litigation/australia-probes-criminal-links-cyberattacks-albanese-urges-ai-safeguards-2026-12-16/",
+        "timestamp": 1797420030000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Google To Allow Students AI-Free Search In $1 Billion Settlement",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "timestamp": 1797491681000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Tech Bounce Lifts Stocks Ahead Of ECB, BoE Rate Decisions",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+        "timestamp": 1797491277000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Oracle Set To Report Q2 Results Today As Wall Street Watches AI Credit Risk",
+        "url": "https://www.cnbc.com/video/2026/12/14/oracle-set-to-report-q2-results-today-wells-fargos-michael-turrin-on-key-themes-to-watch-for.html",
+        "timestamp": 1797250973000,
+        "postedAt": 1797252283460
+      }
+    ],
+    "center": [
+      {
+        "headline": "Chinese Companies Hunt For AI Chip Access In Cat-And-Mouse Game With US",
+        "url": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+        "timestamp": 1797508969000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "19 Rescued, 7 Missing After Oil Tanker Fire Off Djibouti",
+        "url": "https://www.reuters.com/world/americas/djibouti-says-19-rescued-tanker-off-its-coast-search-7-continues-2026-12-17/",
+        "timestamp": 1797508396000,
+        "photo": true,
+        "feature": true,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Moderna, Merck Say Cancer Vaccine Shows Promise In Bladder Cancer Trial",
+        "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+        "timestamp": 1797508119000,
+        "photo": true,
+        "postedAt": 1797511247767,
+        "image": "/img/markets-1.jpg"
+      },
+      {
+        "headline": "The American Dream At Risk, Five Years Later",
+        "url": "https://fortune.com/2026/12/17/american-dream-at-risk-five-years-later-jacky-liang-asian-americans/",
+        "timestamp": 1797505200000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Anthropic Cofounder Warns 2027 Will Be '10 Times Harder'",
+        "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+        "timestamp": 1797494520000,
+        "photo": true,
+        "postedAt": 1797511247767,
+        "image": "/img/markets-3.jpg"
+      },
+      {
+        "headline": "Mortgage Market Is 'Frozen,' Says MBA Economist",
+        "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+        "timestamp": 1797422401000,
+        "feature": true,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Oil Rebounds Slightly But Remains Near Four-Month Lows",
+        "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
+        "timestamp": 1797418258000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "MacKenzie Scott Gives Record $1 Billion To Feeding America",
+        "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id",
+        "timestamp": 1797392898000,
+        "photo": true,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "FDA Approves Blood Test That Can Detect Cancer In Healthy People",
+        "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+        "timestamp": 1797381960000,
+        "photo": true,
+        "postedAt": 1797424490734,
+        "image": "/img/markets-5.jpg"
+      },
+      {
+        "headline": "Japan's November Export Growth Sharply Misses Estimates",
+        "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+        "timestamp": 1797379056000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "CEOs Cut Jobs To Fund AI, Struggle To Retrain Workers They Keep",
+        "url": "https://www.tokenpost.com/news/business/75419",
+        "timestamp": 1797332040000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Two Planes Collide On JFK Tarmac, Minor Injuries Reported",
+        "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+        "timestamp": 1797330434000,
+        "photo": true,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Kevin O'Leary: $140K Earners Should Expect Two-Bedroom Home",
+        "url": "https://journalarta.com/en/2026/12/15/kevin-oleary-140000-couple-1500-square-foot-home/",
+        "timestamp": 1797328920000,
+        "photo": true,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Exxon Tells Senators Oil Windfall Tax Would Raise Fuel Costs",
+        "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+        "timestamp": 1797328801000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Small Businesses Have Raises Ready, But 88% Find No Qualified Applicants",
+        "url": "https://fortune.com/2026/12/15/small-business-raises-hiring-qualified-workers-nfib/",
+        "timestamp": 1797327240000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Last-Minute Hearing Revelation: No DOJ Case Exists Against Lisa Cook",
+        "url": "https://www.cnbc.com/video/2026/12/14/last-minute-revelation-in-lisa-cook-hearing-thereas-no-doj-case-against-her.html",
+        "timestamp": 1797248856000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Rescue Teams Race To Reach 50 Miners Trapped After India Coal Mine Blast",
+        "url": "https://www.reuters.com/world/india/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers-2026-12-14/",
+        "timestamp": 1797250766000,
+        "photo": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "New Bill Proposes Investment-Income Tax Hike To Fund Social Security",
+        "url": "https://247wallst.com/investing/etf/2026/12/10/the-fed-raised-rates-again-heres-how-jepi-schd-and-treasury-bills-stack-up-for-income-now/",
+        "timestamp": 1797250080000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "The Key To Rivian Winning The EV Race",
+        "url": "https://fortune.com/2026/12/14/rivian-win-ev-race-tech-in-house-autonomous-driving-point-to-point/",
+        "timestamp": 1797249180000,
+        "photo": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Dan Ives On Palantir's AI Leadership And Growing Enterprise Demand",
+        "url": "https://www.cnbc.com/video/2026/12/14/dan-ives-on-palantirs-ai-leadership-and-growing-enterprise-demand.html",
+        "timestamp": 1797249039000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "US-China AI Dialogue Stalled Ahead Of Xi-Trump Meeting In Miami",
+        "url": "https://aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563",
+        "timestamp": 1797244352000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Putin Issues Nuclear Warning To Europe As Ukraine War Tops G20 Agenda",
+        "url": "https://www.foxbusiness.com/video/6409683532112",
+        "timestamp": 1797250447000,
+        "feature": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Bitcoin Rout Wipes Out Billions In Trump Family Crypto Wealth",
+        "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+        "timestamp": 1797418802000,
+        "feature": true,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Music Labels Seek To Overturn OpenAI's Court Win In India",
+        "url": "https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/",
+        "timestamp": 1797508070000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Dow, S&P 500, Nasdaq Rise For Second Day As Micron Earnings, Lutnick Hearing Loom",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+        "timestamp": 1797505206000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Micron Q1 Earnings: AI Memory Fears Vs. $35 Billion Buyback",
+        "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707",
+        "timestamp": 1797506100000,
+        "postedAt": 1797511247767
+      }
+    ],
+    "right": [
+      {
+        "headline": "UK: Bank Of England Holds Interest Rates At 4%, Against Expectations",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "timestamp": 1797508951000,
+        "photo": true,
+        "postedAt": 1797511247767,
+        "image": "/img/markets-0.jpg"
+      },
+      {
+        "headline": "TikTok Fined €1.91 Billion By EU Over Addictive App Design",
+        "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
+        "timestamp": 1797508563000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Goldman Sachs Warns AI Spending Could Keep Growing As Stocks Get Crushed",
+        "url": "https://finance.yahoo.com/markets/article/ai-spending-could-keep-growing-and-stocks-could-still-get-crushed-goldman-sachs-warns-114316989.html",
+        "timestamp": 1797507796000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Character.AI Gets Court Approval To Sell Business For $25 Million",
+        "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+        "timestamp": 1797505183000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Wealthy Texans Eye Florida's Billionaire Hub As State Turns Blue",
+        "url": "https://www.foxbusiness.com/real-estate/lone-star-exodus-wealthy-texans-eye-booming-florida-billionaire-hub-after-state-turns-blue-execs-say",
+        "timestamp": 1797504805000,
+        "photo": true,
+        "postedAt": 1797511247767,
+        "image": "/img/markets-2.jpg"
+      },
+      {
+        "headline": "What History Says About A 'Death Cross' In A Rate-Hike Cycle",
+        "url": "https://fortune.com/2026/12/17/stocks-santa-rally-death-cross-rate-hike-cycle-yield-curve-inversion/",
+        "timestamp": 1797503640000,
+        "postedAt": 1797511247767
+      },
+      {
+        "headline": "Abu Dhabi Accelerates Digital Finance Ambitions As Crypto Giants Expand",
+        "url": "https://fortune.com/2026/12/16/abu-dhabi-steps-up-its-ambitions-in-digital-finance/",
+        "timestamp": 1797421800000,
+        "photo": true,
+        "postedAt": 1797424490734,
+        "image": "/img/markets-4.jpg"
+      },
+      {
+        "headline": "Ray Dalio Warns Heavily Indebted Nations Will Devalue, Not Default",
+        "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/",
+        "timestamp": 1797421620000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "November CPI Inflation Steadies At 3.7% As Gas Prices Ease",
+        "url": "https://uk.finance.yahoo.com/news/inflation-unexpectedly-holds-3-6-071512724.html",
+        "timestamp": 1797419192000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "UK: US-Style Investor Activism Gains Traction At British Firms",
+        "url": "https://www.reuters.com/legal/transactional/us-style-activism-bears-fruit-uk-companies-investors-push-change-2026-12-16/",
+        "timestamp": 1797419105000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "FBI, Meta Crack Down On Overseas Scam Compounds Targeting Americans",
+        "url": "https://www.foxbusiness.com/technology/fbi-meta-pull-plug-overseas-scam-compounds-targeting-americans-sweeping-global-crackdown",
+        "timestamp": 1797418800000,
+        "photo": true,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Anthropic's $125 Billion Cash-Burn Problem Gets Lost In AI Hype",
+        "url": "https://finance.yahoo.com/markets/article/anthropics-125-billion-cash-burn-problem-is-getting-lost-in-the-ai-hype-103257386.html",
+        "timestamp": 1797417208000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "Trump's Handling Of AI Gets Low Marks From Voters, CNBC Survey Finds",
+        "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+        "timestamp": 1797417001000,
+        "postedAt": 1797424490734
+      },
+      {
+        "headline": "WALL STREET STEADIES AS AI STOCK SELLOFF PAUSES, BUT NVIDIA SKEPTICS WARN OF A TRAP",
+        "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c",
+        "timestamp": 1797252283460,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Autonomous Driving's Hardest Part May Be Managing Humans",
+        "url": "https://fortune.com/2026/12/15/waymo-ride-autonomous-driving-human-oversight-ai-management/",
+        "timestamp": 1797336000000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Trump's Cyber Chief Pick Invested In Anthropic After Pentagon Blacklist",
+        "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+        "timestamp": 1797332401000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Dollar Holds Firm Into Slew Of Central Bank Meetings",
+        "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
+        "timestamp": 1797331469000,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "Volkswagen Faces Tense Talks With Workers Over German Cuts",
+        "url": "https://www.reuters.com/business/world-at-work/volkswagen-workers-set-tense-talks-german-plants-compete-future-2026-12-15/",
+        "timestamp": 1797328783000,
+        "photo": true,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "WHO Prequalifies Novo Nordisk's Injectable Semaglutide For Diabetes",
+        "url": "https://www.reuters.com/legal/litigation/who-prequalifies-novo-nordisks-injectable-semaglutide-type-2-diabetes-2026-12-14/",
+        "timestamp": 1797327512000,
+        "photo": true,
+        "postedAt": 1797336817053
+      },
+      {
+        "headline": "RBC's Lori Calvasina: S&P 500 Could Rise 13% If Rate Hikes Stay Contained",
+        "url": "https://www.cnbc.com/video/2026/12/14/rbcs-lori-calvasina-sp-500-could-rise-13-percent-if-rate-hikes-are-contained-to-100-bps.html",
+        "timestamp": 1797248795000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Bristol Myers, J&J Drug Fails To Prevent Repeat Strokes In Late-Stage Trial",
+        "url": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
+        "timestamp": 1797250768000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "The Surprising Story Behind The Birkin, Symbol Of Wealth And Status",
+        "url": "https://www.foxbusiness.com/lifestyle/surprising-story-behind-birkin-handbag-became-symbol-wealth-status",
+        "timestamp": 1797249600000,
+        "photo": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Rio Tinto Bets $4 Billion On Copper Growth Despite AI Jitters",
+        "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+        "timestamp": 1797249422000,
+        "photo": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Where To Find Opportunity As The Market Stumbles Into 2027",
+        "url": "https://www.morningstar.com/markets/smart-investor-can-housing-rebound-large-cap-growths-stumbles-2027s-stock-outlook",
+        "timestamp": 1797249300000,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Macron's Government Survives Further No-Confidence Votes Over Budget",
+        "url": "https://www.reuters.com/world/french-government-survives-latest-no-confidence-vote-2026-12-14/",
+        "timestamp": 1797248668000,
+        "photo": true,
+        "postedAt": 1797252283460
+      },
+      {
+        "headline": "Volkswagen Loses Indian Court Challenge Over $1.2 Billion Tax Bill",
+        "url": "https://www.reuters.com/world/china/india-court-dismisses-volkswagen-appeal-against-12-billion-tax-demand-2026-12-14/",
+        "timestamp": 1797247508000,
+        "postedAt": 1797252283460
+      }
+    ]
+  },
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "6,974.08",
+      "change": "-10.50",
+      "changePct": "-0.15%",
+      "up": false,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Dow",
+      "value": "47,916.42",
+      "change": "-583.18",
+      "changePct": "-1.20%",
+      "up": false,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "23,448.50",
+      "change": "+342.07",
+      "changePct": "+1.48%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "10-Yr",
+      "value": "4.89%",
+      "change": "+0.06",
+      "changePct": "+1.16%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Gold",
+      "value": "$3,703.80",
+      "change": "+65.00",
+      "changePct": "+1.79%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Oil",
+      "value": "$79.76",
+      "change": "+1.82",
+      "changePct": "+2.34%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$45,731.62",
+      "change": "+1,749.88",
+      "changePct": "+3.98%",
+      "up": true,
+      "url": "https://www.wsj.com/market-data"
+    }
+  ]
+}
