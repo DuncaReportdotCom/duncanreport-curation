@@ -1,0 +1,623 @@
+{
+  "lastUpdated": 1797682370632,
+  "heroSetDate": "2026-12-19",
+  "hero": {
+    "headline": "DOJ MOVES TO FIGHT NEWLY ENACTED EPSTEIN FILES LAW",
+    "url": "https://www.yahoo.com/news/politics/articles/epstein-law-immediately-tests-doj-094500417.html",
+    "sublinks": [
+      {
+        "text": "Bondi Claims Files Include 'Tens Of Thousands' Of Videos",
+        "url": "https://apnews.com/fa39193d5b5ff91970428bf077a5ce44"
+      },
+      {
+        "text": "Conservatives Fume As Congress Breaks With Trump On Epstein And Chips",
+        "url": "https://www.theamericanconservative.com/tac-right-now-congress-bucks-trump-on-chips-epstein/"
+      },
+      {
+        "text": "Analysis: A Long-Passive Congress Flexes New Muscle",
+        "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html?unlocked_article_code=1.Y1E.EOQR.kv5Tq66DPUKk&smid=url-share"
+      }
+    ],
+    "postedAt": 1797682370632,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "EPSTEIN FILES: NEW DOCUMENT REVELATIONS",
+      "stories": [
+        {
+          "headline": "DOJ Accused Of Scrubbing Damning Epstein Documents",
+          "url": "https://www.pbs.org/newshour/politics/at-least-16-files-disappear-from-doj-site-for-epstein-documents-including-trump-photo",
+          "timestamp": 1797600490997,
+          "postedAt": 1797602368562
+        },
+        {
+          "headline": "Report: Shredded Epstein Files Reportedly Reconstructed",
+          "url": "https://thijs.net/posts/epstein-files-unshredded",
+          "timestamp": 1797600490997,
+          "postedAt": 1797602368562
+        },
+        {
+          "headline": "AI Lip-Reading Used To Analyze 1992 Epstein-Era Footage",
+          "url": "https://x.com/SaraDiscovers/status/2133480363389534293",
+          "timestamp": 1797600490997,
+          "postedAt": 1797602368562
+        }
+      ]
+    },
+    {
+      "title": "COMMERCE SECRETARY LUTNICK UNDER FIRE OVER CHINA CHIP EXPORTS",
+      "stories": [
+        {
+          "headline": "State Department Cable Revealed Flood Of Advanced Chips To China",
+          "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+          "timestamp": 1797509108734,
+          "feature": true,
+          "postedAt": 1797509808437
+        },
+        {
+          "headline": "Commerce Secretary Fast-Tracked Nvidia Licenses While Delaying Rivals'",
+          "url": "https://aiweekly.co/alerts/wapo-commerces-bis-fast-tracked-nvidia-h200-china-licenses-while-delaying-other",
+          "timestamp": 1797509108734,
+          "postedAt": 1797509808437
+        },
+        {
+          "headline": "Lutnick Faces Mounting Pressure As Chip Scandal Widens",
+          "url": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+          "timestamp": 1797509108734,
+          "postedAt": 1797509808437
+        },
+        {
+          "headline": "Senate Banking Chair To Press Lutnick On Chip Export Delays",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+          "timestamp": 1797501601000,
+          "postedAt": 1797509808437
+        },
+        {
+          "headline": "Lutnick Testifies Nvidia Issue Is Actually Biden's Fault",
+          "url": "https://www.realclearpolitics.com/congress/links/lutnick-testifies-its-actually-bidens-fault-2026-12-18",
+          "timestamp": 1797566400000,
+          "postedAt": 1797602368562
+        }
+      ]
+    },
+    {
+      "title": "2028 DEMOCRATIC FIELD MANEUVERING",
+      "stories": [
+        {
+          "headline": "Ossoff And DeSantis Clash On Immigration In 2028 Preview",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html?unlocked_article_code=1.Y1E.t2HY.SK3vrBIKAEPt&smid=url-share",
+          "timestamp": 1797600490997,
+          "postedAt": 1797602368562
+        },
+        {
+          "headline": "Harris's 2028 Ambitions Cloud Newsom's Presidential Plans",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4838632/kamala-harris-2028-ambitions-cloud-newsom-presidential-plans",
+          "timestamp": 1797566400000,
+          "postedAt": 1797602368562
+        }
+      ]
+    },
+    {
+      "title": "CBP OFFICER CHARGED IN FATAL MINNEAPOLIS SHOOTING",
+      "stories": [
+        {
+          "headline": "Immigration Officer Charged With Murder In Fatal Minneapolis Shooting",
+          "url": "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d",
+          "timestamp": 1797404640000,
+          "feature": true,
+          "postedAt": 1797423249101
+        },
+        {
+          "headline": "Video Shows Chaotic Moments Before Deadly CBP Shooting",
+          "url": "https://abc7.com/post/olivia-kim-quinn-san-francisco-shooting-dashcam-video-shows-moments-leading-fatal-incident/20166356/",
+          "timestamp": 1797375855000,
+          "postedAt": 1797423249101
+        }
+      ]
+    },
+    {
+      "title": "SCOTUS DECLINES TO INTERVENE IN TRANSGENDER ATHLETE DISPUTE",
+      "stories": [
+        {
+          "headline": "Supreme Court Declines To Intervene In Washington State Transgender Athlete Policy",
+          "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+          "timestamp": 1797381720000,
+          "postedAt": 1797423249101
+        },
+        {
+          "headline": "Court Rejects Female Wrestler's Appeal Over Transgender Competitors",
+          "url": "https://www.foxnews.com/outkick-sports/scotus-denies-female-wrestlers-emergency-appeal-over-concerns-about-trans-athletes",
+          "timestamp": 1797378797000,
+          "postedAt": 1797423249101
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "Senate Seeks More Cabinet Testimony As Trump's Nvidia Problem Grows",
+        "url": "https://www.facebook.com/deutschewellenews/videos/the-us-senate-banking-committee-grilled-commerce-secretary-howard-lutnick-over-c/3068016763562344/",
+        "timestamp": 1797681882313,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Whistleblower Warns FAA's 'Hasty' AI Rollout Puts Flying At Risk",
+        "url": "https://www.npr.org/nx-s1-6082261",
+        "timestamp": 1797681882313,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Luigi Mangione Sentenced To 35 Years For Killing Health Insurance CEO",
+        "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+        "timestamp": 1797677827000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "State Dept Moves To Deport Thousands Of Somali Refugees, Calls Them A Threat",
+        "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+        "timestamp": 1797652239000,
+        "feature": true,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Why Did The Supreme Court Agree To Hear Trump's E. Jean Carroll Case?",
+        "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
+        "timestamp": 1797631200000,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Jeffries Unveils Agenda For First 100 Hours Of New Congress",
+        "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+        "timestamp": 1797628671000,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Police Oversight Board Reviews Response To Jake Lang Protest",
+        "url": "https://www.msn.com/en-us/news/other/police-oversight-body-reviewing-police-response-to-far-right-figure-jake-lang/ar-AA2jR4zh",
+        "timestamp": 1797569365000,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "Suspect Asked ChatGPT For Help Before Rihanna Shooting",
+        "url": "https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html?unlocked_article_code=1.Y1E.E1JX.aAVxxfZIKb8G&smid=url-share",
+        "timestamp": 1797600490997,
+        "photo": true,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "House Rejects $1.15 Trillion Defense Bill For Third Time",
+        "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time",
+        "timestamp": 1797496435000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Forecasters See Least Snowy Christmas In 20 Years",
+        "url": "https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130",
+        "timestamp": 1797509108736,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Stocks On Pace For First Four Straight Down Months Since 1941",
+        "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38",
+        "timestamp": 1797509108735,
+        "feature": true,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "California Police Chase Uncovers $200M In Stolen Nvidia Chips",
+        "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+        "timestamp": 1797502140000,
+        "photo": true,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Ex-House Speaker Reveals Trump's Bizarre Dinner Habit",
+        "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-dinner-habit-kevin-mccarthy-fox-b3104297.html",
+        "timestamp": 1797487860000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Rare Dinosaur With Forward-Facing Eyes Discovered In Alberta",
+        "url": "https://www.iflscience.com/rare-fossils-of-an-unusual-predatory-dinosaur-with-forward-facing-eyes-discovered-in-alberta-85467",
+        "timestamp": 1797482882000,
+        "photo": true,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Congress Sends Veterans Benefits Expansion To Trump",
+        "url": "https://www.politico.com/live-updates/2026/12/16/congress/congress-vets-bill-passes-01217361",
+        "timestamp": 1797482859000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Pilot Of Missing Plane Believed To Have Fled US, NH Officials Say",
+        "url": "https://www.wmur.com/article/pilot-missing-plane-investigation/74724015",
+        "timestamp": 1797482400000,
+        "photo": true,
+        "postedAt": 1797509808437,
+        "image": "/img/main-3.jpg"
+      },
+      {
+        "headline": "'We Are Drowning': The Nightmare Of Winter In Gaza",
+        "url": "https://www.yahoo.com/news/world/articles/drowning-nightmare-winter-gaza-100000393.html",
+        "timestamp": 1797472800000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Reuters/Ipsos Poll: Trump Approval Near Career Low, Nation Divided",
+        "url": "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/",
+        "timestamp": 1797286500000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Republicans Face Mounting 2028 Problem In Texas",
+        "url": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
+        "timestamp": 1797418500000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "FBI Investigating Tasering Of 70-Year-Old Woman In Oklahoma",
+        "url": "https://www.tmz.com/2026/12/15/fbi-investigating-oklahoma-cop-tasering-elderly-woman/",
+        "timestamp": 1797410040000,
+        "photo": true,
+        "postedAt": 1797423249101,
+        "image": "/img/main-4.jpg"
+      },
+      {
+        "headline": "Grand Jury Declines To Indict Comey In Classified Leak Case",
+        "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+        "timestamp": 1797381510000,
+        "feature": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Assessing Trump's Trade Deals",
+        "url": "https://www.nationalreview.com/article/trump-s-trade-deals",
+        "timestamp": 1797372000000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "DOJ Claims Trump's DC Arch Will Protect City From 'Harm And Death'",
+        "url": "https://www.militarytimes.com/news/your-military/2026/12/15/trumps-arch-will-protect-dc-from-harm-and-death-justice-department-claims/",
+        "timestamp": 1797357238000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "UK: Man Breaks Pushup World Record At Age 98",
+        "url": "https://www.upi.com/Odd_News/2026/12/15/guinness-world-records-oldest-person-25-pushups/9191797345457/",
+        "timestamp": 1797345788000,
+        "photo": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Jake Lang Chased Away From Site Of Milwaukee Mosque Shooting",
+        "url": "https://www.usatoday.com/videos/news/2026/12/13/far-right-agitator-jake-lang-chased-away-milwaukee-mosque-dawah-islamic-center-rally-neo-nazi/93220631007/",
+        "timestamp": 1797164820000,
+        "postedAt": 1797423249101
+      }
+    ],
+    "center": [
+      {
+        "headline": "Texas governor-elect promises to help Minnesota arrest Border Patrol agent who shot Alex Pretti",
+        "url": "https://notthebee.com/article/texas-governor-elect-promises-to-help-minnesota-arrest-border-patrol-agent-who-shot-alex-pretti/",
+        "timestamp": 1797622329000,
+        "postedAt": 1797682434662
+      },
+      {
+        "headline": "Suburbs Locked in Epic Battle Over Leaf Blowers",
+        "url": "https://www.wsj.com/us-news/leaf-blower-ban-complaints-noise-cf49eee7",
+        "timestamp": 1797681882314,
+        "postedAt": 1797682434662
+      },
+      {
+        "headline": "They Promised to Get Million Migrants to Self-Deport. It Was $1.4 Billion Bust!",
+        "url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70",
+        "timestamp": 1797681882314,
+        "postedAt": 1797682434662
+      },
+      {
+        "headline": "Cartels Caught Gunning Down Social Media Influencers In Mexico",
+        "url": "https://apnews.com/2e95ad45aff85414bd0083dec6bc1910",
+        "timestamp": 1797681882314,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "House Ethics Committee Refers GOP Rep For Criminal Probe Over $450,000 Cash Deposits",
+        "url": "https://apnews.com/a6396b18abe9ffe3e58b34632cdd8b6f",
+        "timestamp": 1797681882314,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Banks At 'DEFCON 1' As Crushing Wave Of Cyberattacks Intensifies",
+        "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
+        "timestamp": 1797681882313,
+        "postedAt": 1797682370632,
+        "image": "/img/main-6.jpg"
+      },
+      {
+        "headline": "Trump Threatens To Pull US Troops From South Korea Over Trade Deficit",
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+        "timestamp": 1797670825000,
+        "postedAt": 1797682370632,
+        "image": "/img/main-7.jpg"
+      },
+      {
+        "headline": "Brooklyn Judge Who Released 15-Year-Old Suspect In Jacky Liang Murder Draws Scrutiny",
+        "url": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case",
+        "timestamp": 1797642809000,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Chinese Chef Fatally Beaten In NYC Subway Mourned As Family Man",
+        "url": "https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-8f98c423241c581129faa9a6b0bb52b4",
+        "timestamp": 1797634560000,
+        "photo": true,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Elizabeth Holmes Files Motion To Vacate Fraud Conviction",
+        "url": "https://www.thewrap.com/industry-news/public-policy-legal/elizabeth-holmes-files-motion-to-vacate-2022-fraud-conviction/",
+        "timestamp": 1797600490997,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "US Housing Market Shows Recession Signs Even As Economy Holds",
+        "url": "https://www.msn.com/en-us/news/other/the-us-economy-may-not-be-in-a-recession-but-the-housing-market-is/ar-AA2jRTnA",
+        "timestamp": 1797567604000,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "Poland's Planned Police Station On Holocaust Mass Grave Site Sparks Outrage",
+        "url": "https://www.ynetnews.com/jewish-world/article/sjqv09gwxg",
+        "timestamp": 1797566580000,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "Maria Menounos Gives Brain Tumor Update, Shares Longevity Habits",
+        "url": "https://nypost.com/2026/12/18/health/maria-menounos-gives-brain-tumor-update-and-shares-wellness-tips/",
+        "timestamp": 1797566400000,
+        "photo": true,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "TRUMP SAYS ZELENSKY SHOULD RESIGN AS G20 ALLIES SPLIT OVER UKRAINE PEACE PUSH",
+        "url": "https://nypost.com/2026/12/15/us-news/trump-slams-zelensky-as-not-a-good-president-urges-him-to-step-down-or-hold-election/",
+        "timestamp": 1797423249101,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "UK: London Police To Scan Faces In Tourist Hotspot For Wanted Criminals",
+        "url": "https://www.devdiscourse.com/article/international/4022460-london-police-to-scan-faces-in-tourist-hotspot-in-search-of-wanted-criminals",
+        "timestamp": 1797509108736,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Trump-Linked Crypto Venture Losses Mount As Wealth Evaporates",
+        "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+        "timestamp": 1797509108735,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Mitch McConnell Portrait Unveiled As Senator Exits Politics",
+        "url": "https://www.bbc.com/news/articles/cwvg229jekv9o",
+        "timestamp": 1797502368000,
+        "photo": true,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Is Cuba Trump's Next Venezuela?",
+        "url": "https://responsiblestatecraft.org/trump-cuba-invasion/",
+        "timestamp": 1797391680000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Brazil Supreme Court Backs Law That Could Shorten Bolsonaro's Sentence",
+        "url": "https://www.courthousenews.com/brazil-supreme-court-backs-law-that-could-shorten-bolsonaros-prison-term",
+        "timestamp": 1797379735000,
+        "photo": true,
+        "postedAt": 1797423249101,
+        "image": "/img/main-5.jpg"
+      },
+      {
+        "headline": "4-Month-Old Dies After Pet Raccoon Attack At Florida Daycare",
+        "url": "https://www.wesh.com/article/deadly-florida-daycare-raccoon-attack-infant-dies/74707574",
+        "timestamp": 1797367500000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "NYC Clinics To Offer Free Abortion Pills To Girls As Young As 12 Starting 2028",
+        "url": "https://notthebee.com/article/every-nyc-sexual-health-clinic-will-give-free-abortion-pills-to-girls-as-young-as-12-starting-in-2028/",
+        "timestamp": 1797360427000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "UK: Family Eats 52-Year-Old Christmas Pudding",
+        "url": "https://www.upi.com/Odd_News/2026/12/14/52-year-old-christmas-pudding/2011797271837/",
+        "timestamp": 1797272044000,
+        "photo": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Macron Vows Air-Defense Interceptors For Ukraine, Jabs At Trump",
+        "url": "https://www.timeswv.com/cnhi_network/macron-vows-interceptors-for-ukraine-jabs-at-trump-over-peace-talks/article_d18b73c5-367d-51c0-85e3-5ffcce49ab6f.html",
+        "timestamp": 1797509108736,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "New York Attorney General Opens Probe Into Nvidia",
+        "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html?unlocked_article_code=1.YVE.xd2_.jsOdVLXS81uP&smid=url-share",
+        "timestamp": 1797509108735,
+        "postedAt": 1797509808437
+      }
+    ],
+    "right": [
+      {
+        "headline": "Why Did the Supremes Agree to Wade into Trump’s E. Jean Carroll Saga?",
+        "url": "https://www.nationalreview.com/article/why-did-the-supremes-agree-to-wade-into-trump-s-e-jean-carroll-saga",
+        "timestamp": 1797631200000,
+        "postedAt": 1797682434662
+      },
+      {
+        "headline": "CONGRESS OVERRIDES TRUMP'S VETO OF EPSTEIN FILES BILL",
+        "url": "https://www.the-sun.com/news/17456791",
+        "timestamp": 1797602368562,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "Conservatives Plot To Unseat Senate's Top Republican",
+        "url": "https://www.westernjournal.com/wrong-staunch-conservatives-blast-fellow-republican-lawmakers-striking-swampy-deal-democrats/",
+        "timestamp": 1797681882314,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "SFPD Releases New Details In Fatal Shooting Of Olivia Kim Quinn",
+        "url": "https://www.sfchronicle.com/sf/article/sfpd-town-hall-22586848.php",
+        "timestamp": 1797654785000,
+        "photo": true,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Kentucky Inmates On Work Detail Rescue Family From Burning Home",
+        "url": "https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/",
+        "timestamp": 1797646472000,
+        "photo": true,
+        "postedAt": 1797682370632,
+        "image": "/img/main-0.jpg"
+      },
+      {
+        "headline": "Hegseth Sums Up Worldview As 'Bibles, Babies, Borders And Bullets' In TPUSA Speech",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+        "timestamp": 1797641040000,
+        "photo": true,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Missing Plane, Escape To Russia: Hacker Case Reads Like A Spy Novel",
+        "url": "https://www.independent.co.uk/news/world/americas/crime/andrew-mahn-missing-new-hampshire-pilot-russia-b3105523.html",
+        "timestamp": 1797632340000,
+        "photo": true,
+        "postedAt": 1797682370632,
+        "image": "/img/main-1.jpg"
+      },
+      {
+        "headline": "California College Students Taught To Resent The American Dream, Report Says",
+        "url": "https://www.nationalreview.com/news/genocide-and-oppression-california-college-students-taught-to-hate-the-american-dream",
+        "timestamp": 1797631200000,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "More People Left US Than Moved Here For First Time Since 1954 As 17 States Shrink",
+        "url": "https://fortune.com/2026/12/18/more-people-left-the-us-than-moved-here-for-the-first-time-since-1954-trump-immigration-crackdown/",
+        "timestamp": 1797626580000,
+        "postedAt": 1797682370632
+      },
+      {
+        "headline": "Banks Facing AI-Fueled Cyberattacks",
+        "url": "https://www.yahoo.com/news/us/articles/banks-face-wave-ai-powered-190804406.html",
+        "timestamp": 1797600490997,
+        "postedAt": 1797603337563
+      },
+      {
+        "headline": "They Promised to Get Million Migrants to Self-Deport. It Was $1.4 Billion Bust!",
+        "url": "https://newrepublic.com/post/219230/donald-trump-kristi-noem-self-deportation-scam",
+        "timestamp": 1797600490997,
+        "postedAt": 1797603337563
+      },
+      {
+        "headline": "Nick Cannon Reveals What Led To Demise Of Marriage With Mariah Carey",
+        "url": "https://pagesix.com/2026/12/18/entertainment/nick-cannon-reveals-what-led-to-the-demise-of-his-marriage-with-dream-girl-mariah-carey/",
+        "timestamp": 1797566400000,
+        "photo": true,
+        "postedAt": 1797602368562
+      },
+      {
+        "headline": "Musk Data Center's Pollution Visible From Space, Images Show",
+        "url": "https://www.the-express.com/tech/221549",
+        "timestamp": 1797509108735,
+        "photo": true,
+        "postedAt": 1797509808437,
+        "image": "/img/main-2.jpg"
+      },
+      {
+        "headline": "Trump Open To AI Safeguards If China Agrees, Trade Truce Uncertain",
+        "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+        "timestamp": 1797492186000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Maduro Returns To US Court To Press Sovereign Immunity Claims",
+        "url": "https://apnews.com/article/maduro-venezuela-criminal-case-de65ef8c42e53c976af6bf9bd9488bf3",
+        "timestamp": 1797486127000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Oklahoma City Police Release Video Of Bizarre Encounter Before Fatal Shooting",
+        "url": "https://www.koco.com/article/okc-police-release-video-bizarre-encounter-led-to-shooting/74727168",
+        "timestamp": 1797479580000,
+        "photo": true,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Speaker Johnson Strikes Deal With Democrats On Spy Powers As Conservatives Revolt",
+        "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
+        "timestamp": 1797479220000,
+        "postedAt": 1797509808437
+      },
+      {
+        "headline": "Rockslide Along I-64 In Virginia Closes Highway, Injures Two",
+        "url": "https://wjla.com/news/local/watch-2-injured-in-virginia-rockslide-along-i-64-highway-closed",
+        "timestamp": 1797391155000,
+        "photo": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "US To Send Hundreds Of Troops To Guantanamo Bay For Training",
+        "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+        "timestamp": 1797384480000,
+        "photo": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Michigan Man With 'Time To Kill' Wins $500,000 Lottery Prize",
+        "url": "https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/",
+        "timestamp": 1797350736000,
+        "photo": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Producer Price Index Shows Core Inflation Rose To 4.9% In November",
+        "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4834160/inflation-november-producer-price-index-trump-iran/",
+        "timestamp": 1797341641000,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Police Rescue Dog Struggling To Swim In Frigid New Jersey Water",
+        "url": "https://www.upi.com/Odd_News/2026/12/14/toms-river-dog-cold-water-rescue/9281797272405/",
+        "timestamp": 1797272526000,
+        "photo": true,
+        "postedAt": 1797423249101
+      },
+      {
+        "headline": "Brian Thompson's Mother Reveals Son's Heartbreaking Last Text",
+        "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-mom-speaks-out-ahead-of-luigi-mangione-sentencing-reveals-sons-heartbreaking-last-text/",
+        "timestamp": 1797566880000,
+        "postedAt": 1797602368562
+      }
+    ]
+  },
+  "balance": {
+    "left": 683,
+    "right": 683,
+    "independent": 0,
+    "days": 30,
+    "total": 1366,
+    "pctLeft": 50,
+    "pctRight": 50
+  }
+}
