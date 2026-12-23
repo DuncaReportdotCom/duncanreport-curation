@@ -1,0 +1,652 @@
+{
+  "lastUpdated": 1798028875875,
+  "heroSetDate": "2026-12-23",
+  "hero": {
+    "headline": "RUSSIA LAUNCHES MASSIVE MISSILE ATTACK ON UKRAINE HOURS BEFORE CHRISTMAS CEASEFIRE",
+    "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/",
+    "sublinks": [
+      {
+        "text": "Ukraine says truce window hit by fresh wave of Russian strikes",
+        "url": "https://www.politico.eu/article/russia-hits-ukraine-day-before-a-ceasefire/"
+      },
+      {
+        "text": "Earlier barrage knocked out power and hit homes across several regions",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
+      },
+      {
+        "text": "Ukraine struck Crimea-mainland bridge in retaliatory hit, official says",
+        "url": "https://www.themoscowtimes.com/2026/12/22/ukraine-hits-bridge-between-annexed-crimea-and-occupied-ukraine-official-says-a812590"
+      },
+      {
+        "text": "Zelensky says Ukraine's homegrown ballistic missile hit Russian target for first time",
+        "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/"
+      },
+      {
+        "text": "IMF approves $1.6 billion tranche as Ukraine's war debt deemed 'unsustainable'",
+        "url": "https://www.dw.com/en/ukraine-imf-releases-16-billion-warns-debt-remains-unsustainable/a-80283025"
+      }
+    ],
+    "postedAt": 1798028875875,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "UKRAINE WAR: CRIMEA STRIKES, POW TORTURE CLAIMS AND NATO'S NEXT MOVE",
+      "stories": [
+        {
+          "headline": "What Daily Life Looks Like In Ukraine After Nearly Five Years Of War",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6076292/what-daily-life-looks-like-in-ukraine-after-nearly-five-years-of-war",
+          "timestamp": 1797768159000,
+          "postedAt": 1797769722754
+        },
+        {
+          "headline": "Ukraine Stages New Strike On Crimea Bridge, Russia Says",
+          "url": "https://www.rfi.fr/en/international-news/20261220-ukraine-stages-new-attack-on-crimea-bridge-russia",
+          "timestamp": 1797763557000,
+          "postedAt": 1797769722754
+        },
+        {
+          "headline": "Russian Strikes On Ukrainian City Leave 4 Dead, Dozens Hurt",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
+          "timestamp": 1797762060000,
+          "postedAt": 1797769722754
+        },
+        {
+          "headline": "Ukraine Retakes 100 Square Km And Kills Over 5,000 Russian Troops, Report Says",
+          "url": "https://www.kyivpost.com/post/93540",
+          "timestamp": 1797843270000,
+          "postedAt": 1797856456736
+        }
+      ]
+    },
+    {
+      "title": "IRAN WAR: HORMUZ ESCALATION AND WASHINGTON FALLOUT",
+      "stories": [
+        {
+          "headline": "Eisenkot Says He And Trump Agreed To Thwart Iran's Chemical Weapons Program",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+          "timestamp": 1798005423000,
+          "postedAt": 1798028875875
+        },
+        {
+          "headline": "New Iran-Linked Attacks Intensify In Hormuz As UN Cites Diplomatic Progress",
+          "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+          "timestamp": 1797981700000,
+          "postedAt": 1798028875875
+        },
+        {
+          "headline": "What We Know About The Targeted Assassination Of An Iranian 'Expert'",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know",
+          "timestamp": 1797932361000,
+          "postedAt": 1797942671933
+        },
+        {
+          "headline": "Iraq PM Says Drone Hit Vehicle After Report Of US Strike Targeting Iranians",
+          "url": "https://www.reuters.com/world/iraq-opens-probe-after-four-charred-bodies-found-burned-vehicle-2026-12-21/",
+          "timestamp": 1797924054000,
+          "feature": true,
+          "postedAt": 1797942671933
+        }
+      ]
+    },
+    {
+      "title": "TRUMP HOSTS ISRAEL'S EISENKOT FOR FIRST FACE-TO-FACE TALKS",
+      "stories": [
+        {
+          "headline": "Former Diplomat On What The Trump-Eisenkot Meeting Signals",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6087866/former-diplomat-on-trumps-meeting-with-israeli-prime-minister-gadi-eisenkot",
+          "timestamp": 1797940070000,
+          "postedAt": 1797942671933
+        },
+        {
+          "headline": "Eisenkot Heads To Florida Ahead Of Trump Talks",
+          "url": "https://www.rfi.fr/en/international/20261222-israel-s-eisenkot-heads-to-florida-for-first-talks-with-trump-on-gaza-and-iran",
+          "timestamp": 1797938400000,
+          "postedAt": 1797942671933
+        },
+        {
+          "headline": "Netanyahu Calls For Toppling Of Eisenkot's Government As Tel Aviv Protests Turn Violent",
+          "url": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/",
+          "timestamp": 1797765486000,
+          "postedAt": 1797769722754
+        },
+        {
+          "headline": "PM Eisenkot Condemns Violence At Rightwing Protests As 29 Police Injured",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+          "timestamp": 1797762900000,
+          "postedAt": 1797769722754
+        }
+      ]
+    },
+    {
+      "title": "GLOBAL MARKETS: AI-DRIVEN RALLY",
+      "stories": [
+        {
+          "headline": "Stock Markets Firmer On AI Recovery",
+          "url": "https://www.afp.com/en/stock-markets-firmer-ai-recovery",
+          "timestamp": 1797854868000,
+          "postedAt": 1797856456736
+        },
+        {
+          "headline": "Asian Stocks Advance After Wall Street Tech Rally",
+          "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488",
+          "timestamp": 1797853241000,
+          "postedAt": 1797856456736
+        }
+      ]
+    },
+    {
+      "title": "RUSSIA'S SHADOW WAR IN EUROPE",
+      "stories": [
+        {
+          "headline": "Four Poles Arrested For Alleged Sabotage On Behalf Of Russia",
+          "url": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
+          "timestamp": 1797851499000,
+          "postedAt": 1797856456736
+        },
+        {
+          "headline": "European Defense Firms Step Up Security Over Russia Threat",
+          "url": "https://www.reuters.com/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21/",
+          "timestamp": 1797838063000,
+          "postedAt": 1797856456736
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "US TELLS EUROPE: CUT A DEAL WITH PUTIN OR LOSE AMERICAN BACKING ON UKRAINE",
+        "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+        "timestamp": 1797942671933,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "China-Friendly New Zealand Mayor Threatened To Kill Journalist Over Beijing Ties",
+        "url": "https://www.breitbart.com/europe/2026/12/23/china-loving-nz-mayor-threatened-to-kill-journalist-who-questioned-his-beijing-ties/",
+        "timestamp": 1798026464000,
+        "postedAt": 1798028875875,
+        "image": "/img/world-7.jpg"
+      },
+      {
+        "headline": "Italy Chases Millions In Alleged Unpaid Taxes From Spotify, TikTok, Google",
+        "url": "https://www.breitbart.com/europe/2026/12/23/report-italy-seeks-millions-in-unpaid-taxes-from-spotify-tiktok-google/",
+        "timestamp": 1798022986000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Switzerland Quarantines Dozens In Basel After Measles Outbreak",
+        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/switzerlands-basel-quarantines-dozens-after-measles-outbreak-2026-12-23/",
+        "timestamp": 1798022259000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Hong Kong Democracy Activist Jimmy Lai Hospitalised",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2xraC0zNWtnSGdNaC1XTE9LUWhZRHBjbTJKbkFTWksyWFh4bzl5bkVNOERWdnNJOWdjSkZsenRVWGdSMUppNDNwY2xRZXNnMnpYY2RMOExycEcta1V3MUs5V3VNcVJoNmJtSGhRcHNTVUt3SjBFdHd4cU50U1BvYmhweHVBNnRMdlVwN3U4REJWcnlrQ2xJWnJNaFNTYTRoMnp5Q3dCZ1M5TTFaZHhvU1hvamNFVFpaTkVlbkdhVE9xMVZSMm5pdHNn?oc=5",
+        "timestamp": 1798021793000,
+        "feature": true,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Netanyahu Pushes On Israeli Streets, US Media To Topple New Government",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2VQN1BLcXdmUXE5TW1nN2Z4T2lMRkZXRVFjY1B2LW9tVE1NcE1NTmpMWjFFWFlvdjFXOGFzb1ZLNENLTEhSR2VZLVNKT3RlTmRPWTNJTXRWcFNSel9sTjg0TlNOUHNOemh4QkJNRHU2Rm5jOFpSaG1aVUcwOU50ZURzVFlxNzFadmdZb2RkNVMzU0JQTlVxbE02YWI?oc=5",
+        "timestamp": 1798020960000,
+        "photo": true,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Train Carriages Derail On Tokyo's Keisei Line, Five Injured",
+        "url": "https://english.kyodonews.net/articles/-/95351",
+        "timestamp": 1798008427000,
+        "photo": true,
+        "postedAt": 1798028875875,
+        "image": "/img/world-0.jpg"
+      },
+      {
+        "headline": "War And US Sanctions Leave Iran Facing Medicine Shortages",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-5969449/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages",
+        "timestamp": 1797890505000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Stumbling UN Forced To Appoint Interim Chief To Replace Departing Guterres",
+        "url": "https://www.breitbart.com/europe/2026/12/22/stumbling-u-n-forced-to-appoint-interim-chief-to-replace-departing-guterres/",
+        "timestamp": 1797940697000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Paintings Nearly Sold For $214 Said To Be Nazi-Looted Masterpieces",
+        "url": "https://www.donga.com/en/article/all/20261222/6510163/1",
+        "timestamp": 1797940404000,
+        "photo": true,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Huge Mosaic Found At 'World's First University' Where Aristotle Taught Alexander",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "timestamp": 1797938460000,
+        "photo": true,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Italy's Opposition Agrees Common Platform To Challenge Meloni In 2027",
+        "url": "https://www.reuters.com/world/europe/italys-opposition-agrees-common-platform-challenge-meloni-2027-election-2026-12-22/",
+        "timestamp": 1797937845000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Nigeria Shuts Niger Border Crossings Over Refugee Influx",
+        "url": "https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/",
+        "timestamp": 1797921792000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "FRANCE DEPLOYS 70,000 POLICE AS HUNDREDS ARRESTED IN CHRISTMAS COST-OF-LIVING PROTESTS",
+        "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/",
+        "timestamp": 1797769722754,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Man Who Raped Wife In Pelicot-Like Case To Be Sentenced",
+        "url": "https://www.rfi.fr/en/international-news/20261221-uk-man-who-raped-wife-in-pelicot-like-case-to-be-sentenced",
+        "timestamp": 1797852116000,
+        "photo": true,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "UK: PM Says Leaks Against King Over Lords Reform Must 'Stop Immediately'",
+        "url": "https://www.rfi.fr/en/international-news/20261220-uk-pm-says-briefings-against-king-over-lords-must-stop-immediately",
+        "timestamp": 1797759595000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Serbia Seeks International Help Investigating Factory Blast Amid Reports Of Russian Involvement",
+        "url": "https://www.cnn.com/2026/12/20/europe/serbia-factory-blast-russia-investigation-intl",
+        "timestamp": 1797763782000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Air India Files Police Complaint Over Theft Of Safety-Critical Plane Parts",
+        "url": "https://www.reuters.com/world/india/air-india-files-police-complaint-against-staff-over-theft-safety-critical-plane-2026-12-20/",
+        "timestamp": 1797763448000,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Kremlin Insider: Putin Sees Europe As Party To The War, Not A Bystander",
+        "url": "https://euromaidanpress.com/2026/12/20/im-not-sure-if-many-europeans-understand-just-how-dangerous-moment-we-are-in-now-is-kremlin-insider-explains-why-putin-sees-europe-as-party-to-war-the-guardian/",
+        "timestamp": 1797761925000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Jordan Executes Three Men Over Deadly Church Attack",
+        "url": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
+        "timestamp": 1797761247000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Romania Accuses Russia Of Drone Strikes On Black Sea Ships",
+        "url": "https://www.breitbart.com/europe/2026/12/20/nato-member-romania-accuses-russia-of-drone-strikes-on-black-sea-ships/",
+        "timestamp": 1797768674000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Refinery Attacks Force Russia's Oil Output To 23-Year Low",
+        "url": "https://energynow.com/2026/12/russias-oil-output-plunges-almost-9-in-november-on-ukrainian-strikes-iea-says/",
+        "timestamp": 1797851517000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Macron To Visit French Peacekeepers As Tension Rises In Lebanon",
+        "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
+        "timestamp": 1797850350000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "One Killed As Hezbollah Stages Largest Anti-Government Rally Yet In Beirut",
+        "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20/",
+        "timestamp": 1797834757000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "German Historian Says Comparing AfD To Nazis Is Wrong, Warns Of Far-Left Threat",
+        "url": "https://www.breitbart.com/europe/2026/12/22/top-german-historian-says-wrong-to-compare-afd-to-nazis-bigger-threat-comes-from-far-left/",
+        "timestamp": 1797939492000,
+        "postedAt": 1797942671933
+      }
+    ],
+    "center": [
+      {
+        "headline": "Migrant Crossings Into Poland Plummet As Pressure Builds At Latvia Border",
+        "url": "https://www.politico.eu/article/migrant-crossings-poland-plummeting-pressure-latvia-border/",
+        "timestamp": 1798025940000,
+        "photo": true,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Lawmakers Astonished To Discover UK Has No Emergency Food Reserve",
+        "url": "https://www.breitbart.com/europe/2026/12/23/british-lawmakers-astonished-to-discover-uk-has-no-plan-to-stop-country-starving-in-an-emergency/",
+        "timestamp": 1798022986000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "German Minister Urges TikTok To Open European Ownership Talks",
+        "url": "https://www.reuters.com/world/china/german-minister-urges-tiktok-open-european-ownership-talks-2026-12-23/",
+        "timestamp": 1798021580000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Afghan Officials Say Pakistani Airstrikes Killed 12 Civilians; Pakistan Says 19 Militants Killed",
+        "url": "https://apnews.com/article/afghanistan-pakistan-kabul-airstrikes-dd9fcdd4d49f620ac556dcf2e74ca467",
+        "timestamp": 1798011840000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Iran Says Attack That Killed Iranians In Iraq 'Will Not Go Unanswered'",
+        "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+        "timestamp": 1797987128000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "IMF Approves $2bn Loan For Senegal As Olympic Workers Await Pay",
+        "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+        "timestamp": 1797986204000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Death Toll From Serbian Explosives Factory Blast Climbs To 20",
+        "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+        "timestamp": 1797937185000,
+        "feature": true,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "France Foils 'Ricin' And 3D-Printed Gun Plot Against Politicians And Media",
+        "url": "https://www.breitbart.com/europe/2026/12/22/france-says-they-have-foiled-ricin-and-3d-printed-gun-terror-plot-against-politicians-media/",
+        "timestamp": 1797942120000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797942671933,
+        "image": "/img/world-2.jpg"
+      },
+      {
+        "headline": "Greenland Seeks Prosperity Payoff From US And Danish Military Buildup",
+        "url": "https://www.reuters.com/world/europe/greenland-wants-prosperity-payoff-us-danish-military-buildup-2026-12-22/",
+        "timestamp": 1797939393000,
+        "photo": true,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Japan's Shrinking Navy Looks To Drones To Fill The Gap",
+        "url": "https://www.reuters.com/world/asia-pacific/japans-navy-is-set-shrink-can-drones-fill-gap-2026-12-22/",
+        "timestamp": 1797928197000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Storm Diane Batters Spain With Huge Waves And Powerful Winds",
+        "url": "https://www.euronews.com/video/2026/12/21/storm-diane-batters-spain-with-huge-waves-and-powerful-winds",
+        "timestamp": 1797854348000,
+        "photo": true,
+        "postedAt": 1797856456736,
+        "image": "/img/world-5.jpg"
+      },
+      {
+        "headline": "Italy Places Bangladeshi Girl, 13, Under Protection After She Refused Arranged Marriage",
+        "url": "https://www.breitbart.com/europe/2026/12/21/italy-bangladesh-girl-under-protection-after-refusing-arranged-marriage-with-21-year-old/",
+        "timestamp": 1797853759000,
+        "photo": true,
+        "postedAt": 1797856456736,
+        "image": "/img/world-6.jpg"
+      },
+      {
+        "headline": "Frankie Valli, Four Seasons Lead Singer, Dies At 92",
+        "url": "https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/",
+        "timestamp": 1797852596000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "WHO Chief Says Violence Could Push Congo's Ebola Outbreak Past Vaccine Readiness",
+        "url": "https://apnews.com/article/congo-ebola-disease-outbreak-tedros-who-a08f1fecad8c97d1fa54ae8bb0b78ebc",
+        "timestamp": 1797851400000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "China Reports First MERS Cases Since 2015",
+        "url": "https://www.euronews.com/2026/12/21/what-is-mers-china-confirms-three-cases-of-the-virus-for-the-first-time-since-2015",
+        "timestamp": 1797850635000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Serbia's Former PM Vučević Arrested On Corruption Allegations",
+        "url": "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say",
+        "timestamp": 1797850356000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Senegal's 'Environmental Soldier' Fights Plastic Pollution",
+        "url": "https://www.rfi.fr/en/video/20261221-senegal-s-environmental-soldier-fighting-plastic-pollution",
+        "timestamp": 1797849825000,
+        "photo": true,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Philippines' Marcos Nominates Veteran Senator Sotto For Vice President",
+        "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/",
+        "timestamp": 1797841799000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "AI Simulator Correctly Guesses Spain's Christmas Lottery Number In Advance",
+        "url": "https://www.euronews.com/2026/12/20/ai-simulator-for-spains-2026-christmas-lottery-picks-number-43721",
+        "timestamp": 1797765092000,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Israeli Strikes On Gaza Kill 11, Including Mother And Daughter",
+        "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "timestamp": 1797750792000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Bangladesh: 7 Killed As Security Forces Clash With Ex-Leader Hasina's Supporters",
+        "url": "https://apnews.com/article/bangladesh-hasina-violence-politics-db8cfa6577cbd3b181e208b493a5ccf2",
+        "timestamp": 1797739980000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Police Minister Accuses Netanyahu Of Stoking 'Intifada' Amid Riots",
+        "url": "https://www.timesofisrael.com/pm-slams-right-wing-riots-as-police-minister-accuses-netanyahu-of-stoking-intifada/",
+        "timestamp": 1797766650000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Merz Rejects Joint Federal-State Push To Ban AfD, Says States Can Act Alone",
+        "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512",
+        "timestamp": 1797938990000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Trump Cornered Over Chip Curbs That Risk Blowback From Xi, Allies",
+        "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+        "timestamp": 1798026874000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Report Ties Serbian Munitions Plant Blast To Russian Drones",
+        "url": "https://www.euronews.com/2026/12/23/drones-launched-on-russias-orders-caused-serbia-explosives-factory-blast-report-says",
+        "timestamp": 1798006943000,
+        "postedAt": 1798028875875
+      }
+    ],
+    "right": [
+      {
+        "headline": "Convicted Italian Accountant Allegedly Asked AI Chatbot How To Attack Judges",
+        "url": "https://www.breitbart.com/europe/2026/12/23/reports-convicted-italian-accountant-asks-claude-how-to-attack-judges/",
+        "timestamp": 1798026464000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Measles Resurgence In Rich Nations Points To Grim Future, Romania Shows",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5",
+        "timestamp": 1798025832000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Socialist Paris Mayor Plans 'Day Of Recognition' For Migrant Workers",
+        "url": "https://www.breitbart.com/europe/2026/12/23/socialist-paris-mayor-plans-day-of-recognition-for-migrant-workers/",
+        "timestamp": 1798022986000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "Germany To Automatically Extend Residence Permits For One Nationality",
+        "url": "https://www.msn.com/en-xl/news/other/germany-set-to-automatically-extend-residence-permits-for-citizens-of-1-country/ar-AA2kbKi7",
+        "timestamp": 1797989463000,
+        "postedAt": 1798028875875
+      },
+      {
+        "headline": "US Deportees Say They're Stranded, 'Hopeless' In African Capital",
+        "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+        "timestamp": 1797986340000,
+        "photo": true,
+        "postedAt": 1798028875875,
+        "image": "/img/world-1.jpg"
+      },
+      {
+        "headline": "Sixth Man Jailed For Abusing Joanne Young After She Was Drugged By Ex-Husband",
+        "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young",
+        "timestamp": 1797936360000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "Spain: Outrage After Outgoing PM Sánchez Pardons Disgraced Ex-Prosecutor General",
+        "url": "https://www.breitbart.com/europe/2026/12/22/spain-outrage-after-outgoing-pm-sanchez-pardons-disgraced-ex-prosecutor-general/",
+        "timestamp": 1797940643000,
+        "photo": true,
+        "postedAt": 1797942671933,
+        "image": "/img/world-3.jpg"
+      },
+      {
+        "headline": "Japanese Man Sentenced To Prison For Killing Hamsters In 'Crush Videos'",
+        "url": "https://www.breitbart.com/asia/2026/12/22/japanese-man-sentenced-to-prison-for-killing-hamsters-in-crush-videos/",
+        "timestamp": 1797938091000,
+        "photo": true,
+        "postedAt": 1797942671933,
+        "image": "/img/world-4.jpg"
+      },
+      {
+        "headline": "Malaysia: Has Zahid Overplayed His Hand Pushing Anwar Toward Snap Polls?",
+        "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
+        "timestamp": 1797936608000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "North Korea's Kim Calls For Further Nuclear Expansion In 2027",
+        "url": "https://apnews.com/article/north-korea-kim-nuclear-yearend-meeting-9f565f3c2aea5b6afb7648d56a424b61",
+        "timestamp": 1797910380000,
+        "postedAt": 1797942671933
+      },
+      {
+        "headline": "China Won't Change Development Model Due To Western Pressure, Scholar Says",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says",
+        "timestamp": 1797854407000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "DW Feature: The Inseparable Boxing Twins",
+        "url": "https://www.dw.com/en/the-inseperable-boxing-twins/video-80270450",
+        "timestamp": 1797854339000,
+        "photo": true,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Eurostar Suffers Cyberattack Affecting Customer Data",
+        "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/",
+        "timestamp": 1797852120000,
+        "photo": true,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "More EU Countries In Talks To Join UK Defense Procurement Scheme",
+        "url": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/",
+        "timestamp": 1797851100000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "India Eyes Banking Reforms In Unusually Short Parliament Session",
+        "url": "https://www.luxtimes.lu/businessandfinance/india-eyes-banking-reforms-in-unusually-short-parliament-session/166553673.html",
+        "timestamp": 1797849925000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Key Coalition Partner Withdraws Support For Malaysia Unity Government",
+        "url": "https://www.rfi.fr/en/international-news/20261221-key-coalition-partner-withdraws-support-for-malaysia-unity-government",
+        "timestamp": 1797849231000,
+        "postedAt": 1797856456736
+      },
+      {
+        "headline": "Analysis: 'Great Replacement' Politics Cannibalize Europe's Centrist Parties",
+        "url": "https://www.euronews.com/2026/12/20/off-the-record-great-replacement-politics-cannibalise-the-centre-ahead-of-bumper-election-",
+        "timestamp": 1797768690000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "UK: Black Cab Drivers Say AI Still Can't Beat Their Local Knowledge",
+        "url": "https://www.breitbart.com/europe/2026/12/20/taxi-londons-iconic-black-cab-drivers-say-ai-cant-beat-their-knowledge/",
+        "timestamp": 1797768674000,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "'Emily In Paris' Bids Au Revoir As Final Season Arrives",
+        "url": "https://www.rfi.fr/en/culture/20261220-lily-collins-waxes-lyrical-in-paris-as-emily-says-au-revoir-in-final-season",
+        "timestamp": 1797766446000,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "UK: Sellafield Nuclear Waste Cleanup Cost Jumps £40 Billion In A Year",
+        "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+        "timestamp": 1797764880000,
+        "photo": true,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "UK: Counter-Terror Arrests Six Times Higher Than All EU States Combined",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+        "timestamp": 1797762600000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "India, Pakistan Summon Diplomats Over Border Gunfire Incident",
+        "url": "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/",
+        "timestamp": 1797761868000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "Saudi Gas Facility Hit As Houthi Attacks Threaten Gulf Energy Trade",
+        "url": "https://www.investing.com/news/economy-news/irans-rail-imports-surge-332-as-new-threats-emerge-to-gulf-energy-trade-5096862",
+        "timestamp": 1797757043000,
+        "postedAt": 1797769722754
+      },
+      {
+        "headline": "New US Chip Bill Threatens To Widen Tech War Pain To Suppliers, Allies",
+        "url": "https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/",
+        "timestamp": 1798025579000,
+        "postedAt": 1798028875875
+      }
+    ]
+  }
+}
