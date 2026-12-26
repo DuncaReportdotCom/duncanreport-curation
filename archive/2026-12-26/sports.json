@@ -1,0 +1,740 @@
+{
+  "lastUpdated": 1798287469229,
+  "heroSetDate": "2026-12-26",
+  "hero": {
+    "headline": "SEAHAWKS BURY RAMS' PLAYOFF HOPES WITH CHRISTMAS NIGHT WIN",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night",
+    "sublinks": [
+      {
+        "text": "McVay takes blame for failed fourth-down QB sneak",
+        "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
+      },
+      {
+        "text": "Smith-Njigba keeps pace for single-season receiving record",
+        "url": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183382/seahawks-jaxon-smith-njigba-made-more-nfl-history-vs-rams"
+      },
+      {
+        "text": "Updated playoff picture: Rams, Packers pushed to brink of elimination",
+        "url": "https://www.thescore.com/nfl/news/3692980/nfl-playoff-picture-seahawks-leave-rams-packers-on-brink-of-elimination"
+      },
+      {
+        "text": "Seahawks locker room: 'We're on a roll right now'",
+        "url": "https://sports.yahoo.com/nfl/article/seahawks-on-the-verge-of-a-playoff-berth-relish-in-christmas-day-win-over-rams-were-on-a-roll-right-now-072230898.html"
+      },
+      {
+        "text": "Rams Wire: McVay's sneak call ranks as his worst decision yet",
+        "url": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/25/rams-sean-mcvay-seahawks-week-16-quarterback-sneak/93380709007/"
+      }
+    ],
+    "postedAt": 1798287469229,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "NBA CHRISTMAS DAY: JOKIC, WEMBANYAMA, LEBRON-BRONNY HEADLINE MARQUEE SLATE",
+      "stories": [
+        {
+          "headline": "Jokic's Triple-Double Lifts Nuggets Past Curry, Warriors 116-108",
+          "url": "http://www.espn.com/nba/recap",
+          "timestamp": 1798265733000,
+          "postedAt": 1798287469229
+        },
+        {
+          "headline": "LeBron And Bronny James Share Court In Historic Christmas Matchup",
+          "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
+          "timestamp": 1798255650000,
+          "postedAt": 1798287469229
+        },
+        {
+          "headline": "Wembanyama Scores 41 As Spurs Top Knicks In Finals Rematch",
+          "url": "https://apnews.com/article/spurs-knicks-score-christmas-nba-finals-rematch-0d37d01d6ace6d432e412ffd579d4ce0",
+          "timestamp": 1798228860000,
+          "postedAt": 1798287469229
+        },
+        {
+          "headline": "Bowl Best Bets: North Carolina Leads Picks For Dec. 24-26 Slate",
+          "url": "https://sports.yahoo.com/betting/articles/college-football-bowl-best-bets-114142425.html",
+          "timestamp": 1798112502000,
+          "postedAt": 1798114694143
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "BILLS, BRONCOS COLLIDE ON CHRISTMAS WITH AFC'S NO. 1 SEED AT STAKE",
+        "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
+        "timestamp": 1798201183306,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Lions' Amon-Ra St. Brown Game Status Uncertain For Week 16",
+        "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-playing-113104364.html",
+        "timestamp": 1798284664000,
+        "postedAt": 1798287469229,
+        "image": "/img/sports-5.jpg"
+      },
+      {
+        "headline": "Jake Paul Knocked Out In Stunning Upset, Mocks Loss From Hospital",
+        "url": "https://www.huffpost.com/entry/jake-paul-gets-knocked-out-and-mocks-himself-afterward_n_6b2e7c94e4b03813b7a6c8e7",
+        "timestamp": 1798217441000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798287469229,
+        "image": "/img/sports-1.jpg"
+      },
+      {
+        "headline": "NBA Eyes Expansion To Seattle, Vegas, Louisville, Mexico City",
+        "url": "https://www.hoopsrumors.com/2026/12/expansion-relocation-notes-seattle-vegas-louisville-mexico-city.html",
+        "timestamp": 1798167659000,
+        "postedAt": 1798287469229
+      },
+      {
+        "headline": "Commanders Fan Confidence Plunges To 9% In Daniels-Styles Debate",
+        "url": "https://sports.yahoo.com/nfl/articles/fan-confidence-plunges-9-commanders-120000932.html",
+        "timestamp": 1798200000000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Knicks Lock Up Karl-Anthony Towns With Four-Year, $220 Million Extension",
+        "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+        "timestamp": 1798159763000,
+        "feature": true,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Inside The 2 A.M. Call To Trump That Saved The College Sports Bill",
+        "url": "https://www.usatoday.com/story/sports/college/2026/12/24/protect-college-sports-act-trump-nick-saban-senate-congress-vote/93367812007/",
+        "timestamp": 1798121400000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "How A Student Petition Revived Boston College's 'Conte Morgue'",
+        "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849442/boston-college-eagles-basketball-petition-duke",
+        "timestamp": 1798120996000,
+        "photo": true,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Joe Mazzulla's Adjustment Sparks Celtics' Comeback Win Over Blazers",
+        "url": "https://www.masslive.com/celtics/2026/12/joe-mazzulla-makes-clever-adjustment-to-spark-celtics-comeback-win-vs-blazers.html",
+        "timestamp": 1798113720000,
+        "photo": true,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "FIVE TEAMS CAN CLINCH AS NFL PLAYOFF PICTURE TIGHTENS IN WEEK 16",
+        "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios/",
+        "timestamp": 1798028386795,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Timberwolves' Donte DiVincenzo To Return From Torn Achilles On Christmas",
+        "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+        "timestamp": 1798113603000,
+        "photo": true,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "What's Happened To The Bears' Running Game?",
+        "url": "https://www.espn.com/nfl/story/_/id/50869438/bears-dandre-swift-kyle-monangai",
+        "timestamp": 1798110829000,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Patriots-Chiefs Monday Night Draws Season-High 23.4 Million Viewers",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football",
+        "timestamp": 1798077455000,
+        "photo": true,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Butch Jones' Role Detailed In Return To West Virginia",
+        "url": "https://sports.yahoo.com/college-football/articles/butch-jones-role-detailed-return-120518961.html",
+        "timestamp": 1798027518000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Islanders' Schaefer Sets Defenseman Record With Two Goals In Two Shifts",
+        "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+        "timestamp": 1798027215000,
+        "photo": true,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "House Unanimously Passes Death Bets Act On Sports Wagering",
+        "url": "https://deadspin.com/prediction-markets/legal-news/death-bets-act-legislation-clears-both-chambers/",
+        "timestamp": 1798025040000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Texans Have Lost NFL-High Eight Games They Were Favored To Win",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win",
+        "timestamp": 1798017374000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "NCAA Clears Arizona's RJ Godfrey To Play",
+        "url": "https://www.on3.com/teams/arizona-wildcats/news/rj-godfrey-to-become-eligible-to-play/",
+        "timestamp": 1797983968000,
+        "photo": true,
+        "postedAt": 1798028386795,
+        "image": "/img/sports-4.jpg"
+      },
+      {
+        "headline": "Bucks Fire GM Jon Horst After 10 Seasons",
+        "url": "https://www.espn.com/nba/story/_/id/50862295/embattled-bucks-fire-gm-horst-10-seasons-sources-say",
+        "timestamp": 1797980727000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Celtics Rout Heat In One Of Spoelstra's Most Lopsided Losses",
+        "url": "https://www.miamiherald.com/sports/nba/miami-heat/article318194202.html",
+        "timestamp": 1798236300000,
+        "postedAt": 1798287469229
+      },
+      {
+        "headline": "San Diego State, UNLV Renew Mountain West Rivalry In Hawaii Bowl",
+        "url": "https://www.cbssports.com/betting/news/san-diego-state-vs-unlv-hawaii-bowl-odds-picks-parlay-former-mountain-west-rivals-clash-on-christmas-eve/",
+        "timestamp": 1798094159000,
+        "postedAt": 1798114694143
+      }
+    ],
+    "center": [
+      {
+        "headline": "Gary Trent Jr. Signs With Blazers After Mutual Split From Bucks",
+        "url": "https://bleacherreport.com/articles/25547531-gary-trent-jr-lands-blazers-contract-after-mutually-agreeing-bucks-release",
+        "timestamp": 1798258180000,
+        "postedAt": 1798287469229,
+        "image": "/img/sports-6.jpg"
+      },
+      {
+        "headline": "Schottenheimer Admits Scout-Team Playbook Was Left On Bench",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-admits-scout-team-packet-of-jaguars-plays-was-left-on-bench-before-frisco-bowl",
+        "timestamp": 1798251331000,
+        "postedAt": 1798287469229
+      },
+      {
+        "headline": "SAQUON BARKLEY OUT FOR SEASON AS EAGLES' DISASTROUS YEAR HITS NEW LOW",
+        "url": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
+        "timestamp": 1798114694143,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Slumping Pelicans Face Nets, Seek To Snap Six-Game Skid",
+        "url": "http://www.espn.com/nba/preview",
+        "timestamp": 1797836625000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Stars' Final Game Before Christmas Offers A Lesson In Patience",
+        "url": "https://www.nhl.com/stars/news/stars-final-game-before-christmas-provides-a-nice-perspective-122426",
+        "timestamp": 1798156243000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Tulsa's Brent Moss Released After ICE Detention Over Visa Overstay",
+        "url": "https://www.espn.com/mens-college-basketball/story/_/id/50874737/tulsa-brent-moss-released-ice-arrest-visa-issue",
+        "timestamp": 1798143414000,
+        "photo": true,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Texas A&M OC Mike Norvell's Contract Details Revealed",
+        "url": "https://sports.yahoo.com/college-football/articles/texas-m-oc-mike-norvells-113129536.html",
+        "timestamp": 1798111889000,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Celtics Beat Trail Blazers In OT For 10th Straight Win",
+        "url": "https://thescore.com/nba/news/3692262/celtics-beat-trail-blazers-107-104-in-ot-for-10-th-straight",
+        "timestamp": 1798102409000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Week 16 QB Power Rankings: Bryce Young Climbs, Mahomes Slump Continues",
+        "url": "https://www.cbssports.com/nfl/news/nfl-week-16-qb-power-rankings-bryce-young-patrick-mahomes/",
+        "timestamp": 1798059387000,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Argentine Court Convicts Six In Maradona Homicide Case, Doctor Gets 10 Years",
+        "url": "https://www.reuters.com/sports/soccer/argentine-court-deliver-verdict-maradona-homicide-trial-2026-12-22/",
+        "timestamp": 1798010211000,
+        "feature": true,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "QB Nico Iamaleava Set To Return To UCLA For 2027",
+        "url": "https://www.espn.com/college-football/story/_/id/50865956/qb-nico-iamaleava-returning-ucla-2027-season",
+        "timestamp": 1798027839000,
+        "photo": true,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "World Junior Championship Preview: Top Contenders To Watch",
+        "url": "https://www.espn.com/nhl/story/_/id/50859053/2027-iihf-world-junior-championship-preview-top-players-teams-tournament-schedule",
+        "timestamp": 1798025668000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Nebraska WR Jacory Barney Jr. To Enter Transfer Portal",
+        "url": "https://sports.yahoo.com/college-football/articles/wide-receiver-jacory-barney-jr-113134462.html",
+        "timestamp": 1798025494000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Messi Completes MVP Three-Peat As MLS Season Wraps",
+        "url": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps",
+        "timestamp": 1798017106000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Las Vegas Lands NBA Expansion Team For 2029-30 Season",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+        "timestamp": 1797988279000,
+        "photo": true,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Caleb Williams Takes Blame As Packers Hang On Against Bears",
+        "url": "https://www.bleachernation.com/bears/2026/12/22/bears-bits-loveland-xmas/",
+        "timestamp": 1797979945000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Full Slate Of Week 16 Picks With Confidence Levels",
+        "url": "https://sports.yahoo.com/betting/articles/full-list-week-16-nfl-120000265.html",
+        "timestamp": 1798113600000,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Doncic Will Miss Lakers' Christmas Game Vs. 76ers With Thigh Injury",
+        "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+        "timestamp": 1798174001000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Debate Grows Over Whether Sirianni Deserves To Be Fired",
+        "url": "https://sports.yahoo.com/nfl/article/whether-head-coach-nick-sirianni-deserves-to-be-fired-from-eagles-is-a-different-question-than-whether-he-will-be-050515957.html",
+        "timestamp": 1798175100000,
+        "postedAt": 1798201183306,
+        "image": "/img/sports-7.jpg"
+      },
+      {
+        "headline": "Stanford Faces Oregon State In Holiday Bowl Showdown",
+        "url": "https://www.actionnetwork.com/ncaaf/stanford-cardinal-vs-oregon-state-beavers-prediction-pick-odds-poinsettia-bowl-wednesday-december-23",
+        "timestamp": 1798066020000,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Lobos Beat Liberty In Frisco Bowl To Cap Record-Setting Season",
+        "url": "https://www.santafenewmexican.com/sports/lobos-beat-liberty-in-frisco-bowl-ending-record-smashing-season-with-double-digit-wins-mwc/article_ce75b831-ac4b-40d1-8f20-c79463bf1093.html",
+        "timestamp": 1798093800000,
+        "postedAt": 1798201183306
+      }
+    ],
+    "right": [
+      {
+        "headline": "Raiders' Maxx Crosby Questionable Vs. Titans; Two Others Ruled Out",
+        "url": "https://www.thescore.com/nfl/news/3692899/raiders-crosby-questionable-vs-titans-mayer-chinn-ruled-out",
+        "timestamp": 1798268584000,
+        "postedAt": 1798287469229
+      },
+      {
+        "headline": "Vikings Can Clinch Playoff Berth With Win Over Desperate Commanders",
+        "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
+        "timestamp": 1798262280000,
+        "photo": true,
+        "postedAt": 1798287469229,
+        "image": "/img/sports-0.jpg"
+      },
+      {
+        "headline": "Browns' Shedeur Sanders To Avoid Ravens' Top Defender This Week",
+        "url": "https://www.cleveland.com/browns/2026/12/shedeur-sanders-wont-have-to-face-1-of-the-ravens-2-best-defenders-quincy-williams-status-for-the-game-browns-takeaways.html",
+        "timestamp": 1798243740000,
+        "photo": true,
+        "postedAt": 1798287469229
+      },
+      {
+        "headline": "Ranking The Five Best UFC Knockouts Of 2026",
+        "url": "https://bloodyelbow.com/2026/12/25/ranking-the-five-best-ufc-knockouts-of-2026/",
+        "timestamp": 1798236000000,
+        "postedAt": 1798287469229
+      },
+      {
+        "headline": "49ers Rule Out Four Starters, Greenlaw Questionable Vs. Chiefs",
+        "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/mike-evans-deebo-samuel-injury-report/1990882/",
+        "timestamp": 1798204727000,
+        "photo": true,
+        "postedAt": 1798287469229,
+        "image": "/img/sports-2.jpg"
+      },
+      {
+        "headline": "Bruins Look To Snap Losing Streak At Home Against Islanders",
+        "url": "http://www.espn.com/nhl/preview",
+        "timestamp": 1798189904000,
+        "photo": true,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Jerry Jones Defends Willingness To Pay Coaches, Floats Performance Pay",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+        "timestamp": 1798173481000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "George Kittle Takes Over As Comeback Player Of The Year Favorite",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-kittle-takes-over-as-comeback-player-of-the-year-favorite",
+        "timestamp": 1798168159000,
+        "photo": true,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Jaguars QB Trevor Lawrence Clears Concussion Protocol For Cowboys Game",
+        "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+        "timestamp": 1798144935000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798201183306,
+        "image": "/img/sports-3.jpg"
+      },
+      {
+        "headline": "Men's Power Rankings: Kentucky Returns, Illinois Stays On Top",
+        "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867410/mens-college-basketball-power-rankings-kentucky",
+        "timestamp": 1798115790000,
+        "postedAt": 1798201183306
+      },
+      {
+        "headline": "Josh Allen Closing In On 6,000 Career Rushing Yards",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
+        "timestamp": 1798103517000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Clippers Spoil Stephen Curry's Milestone Night",
+        "url": "https://thescore.com/nba/news/3692313/clippers-spoil-stephen-currys-milestone-night-for-their-6-th-victory-of-the-season",
+        "timestamp": 1798102408000,
+        "photo": true,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Packers LB Ty'Ron Hopper Got His Teeth Fixed, Vows To Wear Mouthguard",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard",
+        "timestamp": 1798085052000,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Connor McDavid, Wife Expecting First Child",
+        "url": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby",
+        "timestamp": 1798042034000,
+        "photo": true,
+        "postedAt": 1798114694143
+      },
+      {
+        "headline": "Joe Burrow's Struggles Continue In Loss At Carolina",
+        "url": "https://sports.yahoo.com/nfl/articles/bengals-film-room-joe-burrow-113000199.html",
+        "timestamp": 1798025400000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Hawaii Tops Alabama State 79-67 Behind Davidson's Double-Double",
+        "url": "http://www.espn.com/ncb/recap",
+        "timestamp": 1798011992000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Red Panda Mascot Nominated For Basketball Hall Of Fame",
+        "url": "https://bleacherreport.com/articles/25548331-red-panda-nominated-basketball-hall-fame-contributor-after-viral-nba-halftime-show-videos",
+        "timestamp": 1797980555000,
+        "photo": true,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Cowboys-Rams Drew Far Bigger Audience Than Bears-Bills",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rams-draws-much-larger-audience-for-cbs-than-bears-bills",
+        "timestamp": 1797977714000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Patriots, Jets Share Deep Roster Ties Ahead Of Week 16 Clash",
+        "url": "https://sports.yahoo.com/nfl/articles/examining-roster-ties-between-patriots-120000266.html",
+        "timestamp": 1798027200000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Bills Refuse To Buy Into Broncos Revenge-Game Hype",
+        "url": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
+        "timestamp": 1798023612000,
+        "postedAt": 1798028386795
+      },
+      {
+        "headline": "Computer Model Backs Browns And Falcons In Week 16",
+        "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-16-2026/",
+        "timestamp": 1797977707000,
+        "postedAt": 1798028386795
+      }
+    ]
+  },
+  "scoreboard": [
+    {
+      "league": "NFL",
+      "home": "IND",
+      "away": "CIN",
+      "state": "scheduled",
+      "note": "12/26 - 4:30 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NFL",
+      "home": "MIN",
+      "away": "WSH",
+      "state": "scheduled",
+      "note": "12/26 - 8:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NFL",
+      "home": "CHI",
+      "away": "GB",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "21",
+      "awayScore": "19"
+    },
+    {
+      "league": "NFL",
+      "home": "DEN",
+      "away": "BUF",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "20",
+      "awayScore": "24"
+    },
+    {
+      "league": "NFL",
+      "home": "SEA",
+      "away": "LAR",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "20",
+      "awayScore": "13"
+    },
+    {
+      "league": "NBA",
+      "home": "NY",
+      "away": "SA",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "91",
+      "awayScore": "93"
+    },
+    {
+      "league": "NBA",
+      "home": "BOS",
+      "away": "MIA",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "131",
+      "awayScore": "85"
+    },
+    {
+      "league": "NBA",
+      "home": "LAL",
+      "away": "PHI",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "104",
+      "awayScore": "126"
+    },
+    {
+      "league": "NBA",
+      "home": "MIN",
+      "away": "OKC",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "107",
+      "awayScore": "114"
+    },
+    {
+      "league": "NBA",
+      "home": "GS",
+      "away": "DEN",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "108",
+      "awayScore": "116"
+    },
+    {
+      "league": "NHL",
+      "home": "FLA",
+      "away": "TB",
+      "state": "scheduled",
+      "note": "12/26 - 6:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "BOS",
+      "away": "NYI",
+      "state": "scheduled",
+      "note": "12/26 - 7:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "BUF",
+      "away": "NJ",
+      "state": "scheduled",
+      "note": "12/26 - 7:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "MTL",
+      "away": "TOR",
+      "state": "scheduled",
+      "note": "12/26 - 7:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "CAR",
+      "away": "PIT",
+      "state": "scheduled",
+      "note": "12/26 - 7:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "NSH",
+      "away": "DET",
+      "state": "scheduled",
+      "note": "12/26 - 7:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "MIN",
+      "away": "WPG",
+      "state": "scheduled",
+      "note": "12/26 - 7:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "WSH",
+      "away": "CBJ",
+      "state": "scheduled",
+      "note": "12/26 - 8:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "CGY",
+      "away": "VAN",
+      "state": "scheduled",
+      "note": "12/26 - 10:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "LA",
+      "away": "UTA",
+      "state": "scheduled",
+      "note": "12/26 - 10:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NHL",
+      "home": "SJ",
+      "away": "VGK",
+      "state": "scheduled",
+      "note": "12/26 - 10:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NCAAF",
+      "home": "NU",
+      "away": "UVA",
+      "state": "scheduled",
+      "note": "12/26 - 12:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NCAAF",
+      "home": "PITT",
+      "away": "JMU",
+      "state": "scheduled",
+      "note": "12/26 - 2:00 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NCAAF",
+      "home": "UNC",
+      "away": "ILL",
+      "state": "scheduled",
+      "note": "12/26 - 3:30 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NCAAF",
+      "home": "CMU",
+      "away": "MRSH",
+      "state": "scheduled",
+      "note": "12/26 - 5:30 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NCAAF",
+      "home": "UCF",
+      "away": "MINN",
+      "state": "scheduled",
+      "note": "12/26 - 7:30 PM EST",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "league": "NCAAF",
+      "home": "TULN",
+      "away": "WYO",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "26",
+      "awayScore": "34"
+    },
+    {
+      "league": "NCAAF",
+      "home": "UNLV",
+      "away": "SDSU",
+      "state": "post",
+      "note": "Final",
+      "homeScore": "47",
+      "awayScore": "25"
+    }
+  ]
+}

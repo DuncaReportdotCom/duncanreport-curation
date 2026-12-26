@@ -1,0 +1,463 @@
+{
+  "lastUpdated": 1798289803608,
+  "heroSetDate": "2026-12-26",
+  "hero": {
+    "headline": "UK: KING CHARLES DELIVERS CHRISTMAS MESSAGE FROM HOME FOR FIRST TIME",
+    "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+    "sublinks": [
+      {
+        "text": "William, Kate And Family Join Royal Christmas Day Church Service",
+        "url": "https://www.goodmorningamerica.com/culture/story/king-charles-prince-william-kate-middleton-kids-step-139146490"
+      }
+    ],
+    "postedAt": 1798289803608,
+    "img": true
+  },
+  "groups": [
+    {
+      "title": "HARRY POTTER REBOOT STIRS BUZZ AND BACKLASH",
+      "stories": [
+        {
+          "headline": "HBO Frames New Harry Potter Series As '90s-Set Period Drama",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+          "timestamp": 1798192830000,
+          "postedAt": 1798203363796
+        },
+        {
+          "headline": "New Harry Potter Trio Introduced Amid Heavy Fan Expectations",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
+          "timestamp": 1798130299000,
+          "postedAt": 1798203363796
+        }
+      ]
+    },
+    {
+      "title": "AVENGERS: DOOMSDAY, DUNE PART THREE SMASH BOX-OFFICE RECORDS",
+      "stories": [
+        {
+          "headline": "Avengers: Doomsday Surpasses $1 Billion Globally In Six Days",
+          "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-one-billion-global-box-office/",
+          "timestamp": 1797973487000,
+          "feature": true,
+          "postedAt": 1798030728686
+        },
+        {
+          "headline": "Avengers: Doomsday's Monday Gross Tops Spider-Man: Brand New Day Record",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-grosses-1-billion-box-office-spider-man-1236782468/",
+          "timestamp": 1797972723000,
+          "postedAt": 1798030728686
+        },
+        {
+          "headline": "Avengers: Doomsday's Rotten Tomatoes, IMDB Audience Scores Slide",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/22/avengers-doomsday-rotten-tomatoes-imdb-audience-scores-drop/",
+          "timestamp": 1797955323000,
+          "postedAt": 1798030728686
+        }
+      ]
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "headline": "SIGNS OF A MASSIVE BACKLASH AGAINST AI ARE GROWING",
+        "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
+        "timestamp": 1798203363796,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "NPR's Scott Simon Reflects On The Year, Thanks Listeners",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6091218/nprs-scott-simon-reflects-on-the-year-and-thanks-weekend-edition-listeners",
+        "timestamp": 1798288706000,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Europe Builds World-Class EVs — But Will Americans Pay The Price?",
+        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "timestamp": 1798286400000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798289803608,
+        "image": "/img/life-culture-0.jpg"
+      },
+      {
+        "headline": "How Long You Have To Return Those Unwanted Holiday Gifts",
+        "url": "https://www.theverge.com/gadgets/1059584/holiday-return-policy-amazon-best-buy",
+        "timestamp": 1798286400000,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Forget New Year's Resolutions — You Need An Exit Interview",
+        "url": "https://www.insidehook.com/wellness-trends/forget-new-years-resolutions-exit-interview",
+        "timestamp": 1798283700000,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Rock Star's Wife Who Leapt From Window To Escape Armed LA Home Invaders Gets Tragic Update",
+        "url": "https://nypost.com/2026/12/25/us-news/dave-keunings-wife-left-wheelchair-bound-after-la-home-invasion/",
+        "timestamp": 1798230540000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "5 Living Room Trends Designers Say To Retire In 2027",
+        "url": "https://www.thespruce.com/outdated-living-room-trends-in-2027-12258645",
+        "timestamp": 1798197360000,
+        "photo": true,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Mexico: Prosecutors Move To Drop Case Against Novelist Accused Of Inspiring Killing",
+        "url": "https://kfgo.com/2026/12/23/mexico-prosecutors-move-to-drop-case-against-novelist-accused-of-inspiring-killing/",
+        "timestamp": 1798052200000,
+        "photo": true,
+        "postedAt": 1798289803608,
+        "image": "/img/life-culture-7.jpg"
+      },
+      {
+        "headline": "'Cherry Pie' Star Bobbie Jean Brown On Trading Hollywood Excess For Faith",
+        "url": "https://pagesix.com/2026/12/25/celebrity-news/cherry-pie-star-bobbie-jean-brown-says-people-were-repulsed-after-she-traded-hollywood-excess-for-jesus/",
+        "timestamp": 1798175340000,
+        "photo": true,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "'Doomsday,' 'Dune 3' And 'Jumanji' Vie For Christmas Box-Office Record",
+        "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+        "timestamp": 1798042500000,
+        "photo": true,
+        "feature": true,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "Navy Researchers Target Bacterial Resistance To Improve Ship Coatings",
+        "url": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/",
+        "timestamp": 1797963916000,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "Planetary Society Picks Its 2026 Book Club Favorites",
+        "url": "https://www.planetary.org/articles/2026-book-club-review",
+        "timestamp": 1797953400000,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "UC San Diego Researchers Discover How Immune Cells Tame Harmful Bacteria",
+        "url": "https://today.ucsd.edu/story/uc-san-diego-researchers-discover-how-immune-cells-turn-the-volume-down-on-harmful-bacteria",
+        "timestamp": 1797965909000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Live-Action Legend Of Zelda Movie Debuts Its First Trailer",
+        "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+        "timestamp": 1797967818000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "It Looks Like Motorola Is Making An AI Pin",
+        "url": "https://www.phonearena.com/news/razr-2026-deal-beats-black-friday_id185747",
+        "timestamp": 1798026200000,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "A Server's Guide To Hosting Holiday Guests",
+        "url": "https://www.insidehook.com/take-it-from-a-woman/take-woman-server-holiday-hosting-guide",
+        "timestamp": 1798023720000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "30-Minute Dinners For The Days Between Christmas And New Year's",
+        "url": "https://www.seriouseats.com/30-minute-dinners-for-christmas-to-new-years-12408949",
+        "timestamp": 1798023600000,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "This $99 Phone Has A Vibe-Codable Operating System",
+        "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+        "timestamp": 1798022396000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "William Kennedy, Author Who Made Albany A Literary Center, Dies At 98",
+        "url": "https://www.timesunion.com/news/article/william-kennedy-dies-98-author-made-albany-18703788.php",
+        "timestamp": 1797974732000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "National Urban League Opens New York's First Civil Rights Museum In Harlem",
+        "url": "https://nul.org/news/national-urban-league-opens-new-yorks-first-civil-rights-museum",
+        "timestamp": 1797868800000,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "One Special Christmas Tree In Boston Captures The Holiday Spirit",
+        "url": "https://www.facebook.com/Boston25News/videos/santa-traded-his-sleigh-for-a-fire-truck-with-help-from-the-boston-fire-departme/1022405190933613/",
+        "timestamp": 1798110000000,
+        "postedAt": 1798116756205
+      }
+    ],
+    "center": [
+      {
+        "headline": "New Year's Eve Party Essentials, According To Serious Eats",
+        "url": "https://www.seriouseats.com/new-years-eve-party-essentials-12390442",
+        "timestamp": 1798286400000,
+        "photo": true,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Joan Burdeus: 'My Generation Feels Nostalgia For The Life Of The Boomers'",
+        "url": "https://en.ara.cat/culture/my-generation-feels-nostalgia-for-the-life-of-the-boomers_128_5954029.html",
+        "timestamp": 1798270571000,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Francesca Eastwood Joins Siblings In Tribute To Father Clint",
+        "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+        "timestamp": 1798267800000,
+        "photo": true,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Frankie Valli's 'Grease' Reclaims Billboard's Forever No. 1 Spot",
+        "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
+        "timestamp": 1798211591000,
+        "photo": true,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "DOMESTIC BOX OFFICE CROSSES $10 BILLION FOR FIRST TIME THIS DECADE",
+        "url": "https://www.avclub.com/domestic-box-office-breaks-10-billion-first-time-2020s",
+        "timestamp": 1798116756205,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "2028 Honda Civic Review: Pricing, Trims And Expert Verdict",
+        "url": "https://www.motortrend.com/cars/honda/civic/2028",
+        "timestamp": 1798193383000,
+        "photo": true,
+        "postedAt": 1798203363796,
+        "image": "/img/life-culture-4.jpg"
+      },
+      {
+        "headline": "Inside The Art Of Manga Exhibit",
+        "url": "https://www.thebroad.org/art/special-exhibitions/art-manga",
+        "timestamp": 1798126365000,
+        "photo": true,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "The Best Poetry Books Of 2026",
+        "url": "https://www.independent.com/posts/the-best-poetry-books-of-2026",
+        "timestamp": 1797974850000,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "Meta Ordered To Stop Selling Smart Glasses In The Netherlands",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "timestamp": 1798115695000,
+        "photo": true,
+        "postedAt": 1798116756205,
+        "image": "/img/life-culture-5.jpg"
+      },
+      {
+        "headline": "Amazon Reportedly Dropped Its Sam Altman Movie After CEO Watched It",
+        "url": "https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy",
+        "timestamp": 1798114208000,
+        "photo": true,
+        "postedAt": 1798116756205,
+        "image": "/img/life-culture-6.jpg"
+      },
+      {
+        "headline": "Roblox Will Pay $75 Million To Settle Texas Child Safety Lawsuit",
+        "url": "https://shattered.io/roblox-texas-75-million-child-safety-settlement-dec-24/",
+        "timestamp": 1798113618000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Google Brings More Gemini To Its Smart Home App",
+        "url": "https://www.theverge.com/tech/1062643/google-brings-more-gemini-to-its-smart-home-app",
+        "timestamp": 1798113600000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Skydog: The Duane Allman Story, Reviewed",
+        "url": "https://tryondailybulletin.com/2026/12/22/skydog-the-duane-allman-story-a-book-review/",
+        "timestamp": 1797956952000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "The 11 Rarest Hondas Ever Built",
+        "url": "https://www.motortrend.com/features/rarest-honda-cars-ever-built",
+        "timestamp": 1798027306000,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "Inside An 'AI-Driven' School: 'No Human In The Loop'",
+        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+        "timestamp": 1798027200000,
+        "feature": true,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "Lionsgate Used AI To Retool Its Michael Jackson Biopic",
+        "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+        "timestamp": 1798025172000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "Don't Let Rationalists Ruin Christmas",
+        "url": "https://unherd.com/watch-listen/roundtable-iain-mcgilchrist/",
+        "timestamp": 1798023742000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "Bam Margera Arrested In Florida On Felony DUI Charge",
+        "url": "https://www.fox35orlando.com/news/bam-margera-arrested-ocala-police-charge-actor-felony-dui",
+        "timestamp": 1797984588000,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "Michael Imperioli Pays Tribute To Sopranos Co-Star Frankie Valli",
+        "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/michael-imperioli-frankie-valli-tribute-sopranos-1235682303/",
+        "timestamp": 1797977819000,
+        "postedAt": 1798030728686
+      }
+    ],
+    "right": [
+      {
+        "headline": "Why Are Children Angry? We Discover Love Through Rage",
+        "url": "https://unherd.com/2026/12/why-are-children-angry/",
+        "timestamp": 1798285725000,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Giving Up Alcohol For Dry January? Here's How To Stick With It",
+        "url": "https://www.npr.org/2026/12/26/g-s1-160748/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter",
+        "timestamp": 1798279260000,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Observer's Curators To Watch In 2027",
+        "url": "https://observer.com/list/10-influential-curators-shaping-art-world-2027/",
+        "timestamp": 1798247143000,
+        "photo": true,
+        "postedAt": 1798289803608,
+        "image": "/img/life-culture-1.jpg"
+      },
+      {
+        "headline": "Chevy Chase Recovering From 'A Small Heart Issue,' Wife Says",
+        "url": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/",
+        "timestamp": 1798213380000,
+        "photo": true,
+        "postedAt": 1798289803608,
+        "image": "/img/life-culture-2.jpg"
+      },
+      {
+        "headline": "How Did NFL's 'Mr. Irrelevant' John Tuggle Really Die? The True Story",
+        "url": "https://www.justjared.com/2026/12/25/how-did-john-tuggle-really-die-the-true-story-of-mr-irrelevant-death-revealed/",
+        "timestamp": 1798183184000,
+        "photo": true,
+        "postedAt": 1798289803608
+      },
+      {
+        "headline": "Why Christmas Feasting Has Long Been Tied To Faith",
+        "url": "https://unherd.com/2026/12/wishing-you-a-goutish-christmas/",
+        "timestamp": 1798193925000,
+        "photo": true,
+        "postedAt": 1798203363796,
+        "image": "/img/life-culture-3.jpg"
+      },
+      {
+        "headline": "Cardinal Dolan: Pride Is The Enemy Of Giving",
+        "url": "https://unherd.com/2026/12/my-fathers-christmas-lesson/",
+        "timestamp": 1798193250000,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "The Art Of Seeing",
+        "url": "https://www.realclearbooks.com/articles/2026/12/23/the_art_of_seeing_1227205.html",
+        "timestamp": 1798031618000,
+        "postedAt": 1798203363796
+      },
+      {
+        "headline": "2027 Nissan Rogue Vs. Toyota RAV4 And Honda CR-V: Crowning The Hybrid SUV King",
+        "url": "https://www.motortrend.com/reviews/a74726214/comparison-test-2027-nissan-rogue-hybrid-vs-honda-cr-v-vs-toyota-rav4",
+        "timestamp": 1798113693000,
+        "photo": true,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Bruce Willis Can No Longer Say Iconic 'Die Hard' Line Amid Dementia Battle, Wife Reveals",
+        "url": "https://pagesix.com/2026/12/24/celebrity-news/bruce-willis-can-no-longer-say-iconic-line-from-die-hard-amid-dementia-battle-wife-emma-reveals/",
+        "timestamp": 1798093560000,
+        "photo": true,
+        "feature": true,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Jon Hamm Reveals Health Scare On 'Mad Men' Set That Led To Surgery",
+        "url": "https://pagesix.com/2026/12/23/entertainment/jon-hamm-reveals-health-scare-on-mad-men-set-that-led-to-surgery/",
+        "timestamp": 1798067580000,
+        "photo": true,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Chiefs Staff Reportedly Receive Holiday Bonus From Taylor Swift",
+        "url": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
+        "timestamp": 1798063320000,
+        "photo": true,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Life Itself Seems A Long Mystical Poem For 95-Year-Old Penny",
+        "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+        "timestamp": 1798023660000,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "In 'Artificial,' Garfield And Guadagnino Explore The Human Story Behind An AI Giant",
+        "url": "https://apnews.com/article/andrew-garfield-artificial-luca-guadagnino-2fadeb4e6dc393218bfdc46bd75ad169",
+        "timestamp": 1797937200000,
+        "photo": true,
+        "postedAt": 1798030728686
+      },
+      {
+        "headline": "Essay: The Night Sky Is Not Your Server Farm",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "timestamp": 1798113600000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Night Sky Would Transform If SpaceX Launches 1 Million AI Data Centers",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+        "timestamp": 1798106460000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "OpenAI Resumes Testing Model That Wrote Poetry And Held A Wedding",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "timestamp": 1798109437000,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "Calls To Rein In AI Grow Louder From Hollywood To Silicon Valley",
+        "url": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
+        "timestamp": 1797976800000,
+        "feature": true,
+        "postedAt": 1798116756205
+      },
+      {
+        "headline": "First Official Festivus Celebration Draws Huge Crowd To Somerville",
+        "url": "https://www.wcvb.com/article/first-official-festivus-celebration-in-somerville/74784867",
+        "timestamp": 1798067880000,
+        "postedAt": 1798116756205
+      }
+    ]
+  }
+}
